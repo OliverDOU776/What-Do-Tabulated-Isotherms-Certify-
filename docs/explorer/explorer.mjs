@@ -96,7 +96,7 @@ async function runScreen() {
   scr.rows.sort((a, b) => rank[a.ans] - rank[b.ans] || b.iv.lo - a.iv.lo);
   const n = (a) => scr.rows.filter((r) => r.ans === a).length, short = scr.rows.filter((r) => r.best >= lnT);
   $('screen-tag').textContent = `${d.pairs.length} real ${gas(d.gasA)}/${gas(d.gasB)} pairs`;
-  $('screen-summary').innerHTML = `<strong>Query complete.</strong> Of ${scr.rows.length} pairs, <strong>${n('YES')}</strong> certainly meet <i>S</i> ≥ ${tau}, <strong>${n('NO')}</strong> certainly do not, and <strong>${n('UNDETERMINED')}</strong> are undetermined. A best-fit screen would shortlist ${short.length}; <strong>${short.filter((r) => r.ans !== 'YES').length}</strong> of those are not certain.`;
+  $('screen-summary').innerHTML = `<strong>Query complete.</strong> Of ${scr.rows.length} pairs, <strong>${n('YES')}</strong> are certified to meet <i>S</i> ≥ ${tau}, <strong>${n('NO')}</strong> are certified not to, and <strong>${n('UNDETERMINED')}</strong> are undetermined. A best-fit screen would shortlist ${short.length}; <strong>${short.filter((r) => r.ans !== 'YES').length}</strong> of those are not certified yes.`;
   $('screen-meta').textContent = `${gas(d.gasA)}/${gas(d.gasB)} · P = ${P} bar · y = ${y} · Henry cap ${cap}× minimum`;
   $('filters').innerHTML = ['ALL', 'YES', 'UNDETERMINED', 'NO'].map((a) => `<button type="button" data-f="${a}" aria-pressed="${scr.filter === a}">${a === 'ALL' ? 'All' : a.charAt(0) + a.slice(1).toLowerCase()} ${a === 'ALL' ? scr.rows.length : n(a)}</button>`).join('');
   $('export').disabled = false; $('export-status').textContent = '';

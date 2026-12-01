@@ -1,0 +1,74 @@
+{
+ "total": {
+  "reversible": 397,
+  "forced_opposite": 45,
+  "certified": 53
+ },
+ "by_pair": {
+  "Carbon Dioxide/Methane": {
+   "reversible": 35,
+   "forced_opposite": 4,
+   "certified": 6
+  },
+  "Methane/Nitrogen": {
+   "reversible": 37,
+   "forced_opposite": 8
+  },
+  "Carbon Dioxide/Nitrogen": {
+   "certified": 2,
+   "reversible": 32,
+   "forced_opposite": 11
+  },
+  "Ethene/Ethane": {
+   "forced_opposite": 9,
+   "reversible": 35,
+   "certified": 1
+  },
+  "Ethane/Methane": {
+   "certified": 9,
+   "reversible": 36
+  },
+  "Oxygen/Nitrogen": {
+   "reversible": 45
+  },
+  "Acetylene/Ethene": {
+   "forced_opposite": 9,
+   "reversible": 33,
+   "certified": 3
+  },
+  "Carbon Dioxide/Carbon monoxide": {
+   "certified": 9,
+   "reversible": 35,
+   "forced_opposite": 1
+  },
+  "Propene/N-propane": {
+   "reversible": 38,
+   "certified": 5,
+   "forced_opposite": 2
+  },
+  "Acetylene/Carbon Dioxide": {
+   "certified": 11,
+   "reversible": 34
+  },
+  "Carbon Dioxide/Hydrogen": {
+   "reversible": 37,
+   "forced_opposite": 1,
+   "certified": 7
+  }
+ },
+ "top_materials": 110,
+ "fits_outside": 29,
+ "fits_above_up": 29,
+ "fits_below_lo": 0,
+ "pairs_with_forced_opposite": 8,
+ "fits_outside_cause": {
+  "henry": 29
+ },
+ "fits_outside_min_henry_ratio": 947182.1040288502,
+ "total_kappa1000": {
+  "reversible": 470,
+  "certified": 21,
+  "forced_opposite": 4
+ },
+ "fits_above_up_kappa1000": 21
+}

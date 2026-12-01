@@ -30,8 +30,8 @@
           "sha256": "ade4c7bb8a7d80d4ae8bf530bc1e1a7e196b827dec20fdd372776802b56f55de"
         },
         "screen-materials.vtt": {
-          "bytes": 921,
-          "sha256": "bf1faa220be7cc411f5f91eccc91e63da812b498daba56800b229991b61a747c"
+          "bytes": 973,
+          "sha256": "8b5cbc03ea7a0ad20d56e7cd4696ac03ff0690bb81371d802b67691bc5d5c27e"
         },
         "screen-materials-poster.png": {
           "bytes": 188240,
@@ -66,8 +66,8 @@
           "sha256": "604909e1ab0921620339c9da52486b5f9441183f8a413ed2d2add7e9cf9946a9"
         },
         "trust-extrapolation.vtt": {
-          "bytes": 673,
-          "sha256": "df86adf5e6bc2979596e32a6b5c0fcd124f66c4efdcb6b692f74b5dfb2c395ac"
+          "bytes": 675,
+          "sha256": "6378c98a3abd7a5b57b115d461c947646cce3bebc9ee68a89c060d33e047b145"
         },
         "trust-extrapolation-poster.png": {
           "bytes": 151294,
@@ -102,8 +102,8 @@
           "sha256": "d244e7f9cd1db1867578d9edb590ddfb8f97aeec32dee8d3d8f9d0432d9c5330"
         },
         "plan-measurement.vtt": {
-          "bytes": 691,
-          "sha256": "7bf8684a62b6bd6196e2803ac0bdb15e3887156c7d53ad7e62b5618a0cdf2059"
+          "bytes": 696,
+          "sha256": "db21351e6877adff63a3a0d9cbf04dca506faf8a9dea7d5a2c975254a83b6feb"
         },
         "plan-measurement-poster.png": {
           "bytes": 151171,

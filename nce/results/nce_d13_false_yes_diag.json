@@ -1,0 +1,1097 @@
+{
+ "2|all": {
+  "cl": {
+   "yes": 1587,
+   "false_yes": 81,
+   "false_share_yes": 0.05103969754253308,
+   "truly_below": 595,
+   "false_yes_rate_below": 0.1361344537815126
+  },
+  "cb": {
+   "yes": 1540,
+   "false_yes": 80,
+   "false_share_yes": 0.05194805194805195,
+   "truly_below": 595,
+   "false_yes_rate_below": 0.13445378151260504
+  },
+  "ce": {
+   "yes": 1427,
+   "false_yes": 70,
+   "false_share_yes": 0.04905395935529082,
+   "truly_below": 517,
+   "false_yes_rate_below": 0.13539651837524178
+  },
+  "cl_enssub": {
+   "yes": 1400,
+   "false_yes": 66,
+   "false_share_yes": 0.047142857142857146,
+   "truly_below": 517,
+   "false_yes_rate_below": 0.1276595744680851
+  },
+  "cl1000": {
+   "yes": 1328,
+   "false_yes": 46,
+   "false_share_yes": 0.03463855421686747,
+   "truly_below": 595,
+   "false_yes_rate_below": 0.0773109243697479
+  }
+ },
+ "2|inside": {
+  "cl": {
+   "yes": 364,
+   "false_yes": 19,
+   "false_share_yes": 0.0521978021978022,
+   "truly_below": 289,
+   "false_yes_rate_below": 0.0657439446366782
+  },
+  "cb": {
+   "yes": 372,
+   "false_yes": 27,
+   "false_share_yes": 0.07258064516129033,
+   "truly_below": 289,
+   "false_yes_rate_below": 0.09342560553633218
+  },
+  "ce": {
+   "yes": 339,
+   "false_yes": 21,
+   "false_share_yes": 0.061946902654867256,
+   "truly_below": 253,
+   "false_yes_rate_below": 0.08300395256916997
+  },
+  "cl_enssub": {
+   "yes": 322,
+   "false_yes": 13,
+   "false_share_yes": 0.040372670807453416,
+   "truly_below": 253,
+   "false_yes_rate_below": 0.05138339920948617
+  },
+  "cl1000": {
+   "yes": 268,
+   "false_yes": 9,
+   "false_share_yes": 0.033582089552238806,
+   "truly_below": 289,
+   "false_yes_rate_below": 0.031141868512110725
+  }
+ },
+ "2|outside": {
+  "cl": {
+   "yes": 1223,
+   "false_yes": 62,
+   "false_share_yes": 0.050695012264922325,
+   "truly_below": 306,
+   "false_yes_rate_below": 0.20261437908496732
+  },
+  "cb": {
+   "yes": 1168,
+   "false_yes": 53,
+   "false_share_yes": 0.045376712328767124,
+   "truly_below": 306,
+   "false_yes_rate_below": 0.17320261437908496
+  },
+  "ce": {
+   "yes": 1088,
+   "false_yes": 49,
+   "false_share_yes": 0.04503676470588235,
+   "truly_below": 264,
+   "false_yes_rate_below": 0.1856060606060606
+  },
+  "cl_enssub": {
+   "yes": 1078,
+   "false_yes": 53,
+   "false_share_yes": 0.04916512059369202,
+   "truly_below": 264,
+   "false_yes_rate_below": 0.20075757575757575
+  },
+  "cl1000": {
+   "yes": 1060,
+   "false_yes": 37,
+   "false_share_yes": 0.03490566037735849,
+   "truly_below": 306,
+   "false_yes_rate_below": 0.12091503267973856
+  }
+ },
+ "5|all": {
+  "cl": {
+   "yes": 922,
+   "false_yes": 105,
+   "false_share_yes": 0.113882863340564,
+   "truly_below": 1287,
+   "false_yes_rate_below": 0.08158508158508158
+  },
+  "cb": {
+   "yes": 878,
+   "false_yes": 120,
+   "false_share_yes": 0.1366742596810934,
+   "truly_below": 1287,
+   "false_yes_rate_below": 0.09324009324009325
+  },
+  "ce": {
+   "yes": 709,
+   "false_yes": 71,
+   "false_share_yes": 0.1001410437235543,
+   "truly_below": 1186,
+   "false_yes_rate_below": 0.05986509274873524
+  },
+  "cl_enssub": {
+   "yes": 764,
+   "false_yes": 84,
+   "false_share_yes": 0.1099476439790576,
+   "truly_below": 1186,
+   "false_yes_rate_below": 0.07082630691399663
+  },
+  "cl1000": {
+   "yes": 758,
+   "false_yes": 61,
+   "false_share_yes": 0.08047493403693931,
+   "truly_below": 1287,
+   "false_yes_rate_below": 0.0473970473970474
+  }
+ },
+ "5|inside": {
+  "cl": {
+   "yes": 172,
+   "false_yes": 15,
+   "false_share_yes": 0.0872093023255814,
+   "truly_below": 510,
+   "false_yes_rate_below": 0.029411764705882353
+  },
+  "cb": {
+   "yes": 181,
+   "false_yes": 41,
+   "false_share_yes": 0.2265193370165746,
+   "truly_below": 510,
+   "false_yes_rate_below": 0.0803921568627451
+  },
+  "ce": {
+   "yes": 127,
+   "false_yes": 9,
+   "false_share_yes": 0.07086614173228346,
+   "truly_below": 470,
+   "false_yes_rate_below": 0.019148936170212766
+  },
+  "cl_enssub": {
+   "yes": 141,
+   "false_yes": 9,
+   "false_share_yes": 0.06382978723404255,
+   "truly_below": 470,
+   "false_yes_rate_below": 0.019148936170212766
+  },
+  "cl1000": {
+   "yes": 98,
+   "false_yes": 7,
+   "false_share_yes": 0.07142857142857142,
+   "truly_below": 510,
+   "false_yes_rate_below": 0.013725490196078431
+  }
+ },
+ "5|outside": {
+  "cl": {
+   "yes": 750,
+   "false_yes": 90,
+   "false_share_yes": 0.12,
+   "truly_below": 777,
+   "false_yes_rate_below": 0.11583011583011583
+  },
+  "cb": {
+   "yes": 697,
+   "false_yes": 79,
+   "false_share_yes": 0.1133428981348637,
+   "truly_below": 777,
+   "false_yes_rate_below": 0.10167310167310167
+  },
+  "ce": {
+   "yes": 582,
+   "false_yes": 62,
+   "false_share_yes": 0.10652920962199312,
+   "truly_below": 716,
+   "false_yes_rate_below": 0.08659217877094973
+  },
+  "cl_enssub": {
+   "yes": 623,
+   "false_yes": 75,
+   "false_share_yes": 0.12038523274478331,
+   "truly_below": 716,
+   "false_yes_rate_below": 0.10474860335195531
+  },
+  "cl1000": {
+   "yes": 660,
+   "false_yes": 54,
+   "false_share_yes": 0.08181818181818182,
+   "truly_below": 777,
+   "false_yes_rate_below": 0.0694980694980695
+  }
+ },
+ "10|all": {
+  "cl": {
+   "yes": 559,
+   "false_yes": 81,
+   "false_share_yes": 0.1449016100178891,
+   "truly_below": 1790,
+   "false_yes_rate_below": 0.045251396648044694
+  },
+  "cb": {
+   "yes": 584,
+   "false_yes": 136,
+   "false_share_yes": 0.2328767123287671,
+   "truly_below": 1790,
+   "false_yes_rate_below": 0.07597765363128492
+  },
+  "ce": {
+   "yes": 429,
+   "false_yes": 57,
+   "false_share_yes": 0.13286713286713286,
+   "truly_below": 1663,
+   "false_yes_rate_below": 0.034275405892964524
+  },
+  "cl_enssub": {
+   "yes": 424,
+   "false_yes": 55,
+   "false_share_yes": 0.12971698113207547,
+   "truly_below": 1663,
+   "false_yes_rate_below": 0.03307276007215875
+  },
+  "cl1000": {
+   "yes": 485,
+   "false_yes": 66,
+   "false_share_yes": 0.1360824742268041,
+   "truly_below": 1790,
+   "false_yes_rate_below": 0.03687150837988827
+  }
+ },
+ "10|inside": {
+  "cl": {
+   "yes": 82,
+   "false_yes": 8,
+   "false_share_yes": 0.0975609756097561,
+   "truly_below": 679,
+   "false_yes_rate_below": 0.011782032400589101
+  },
+  "cb": {
+   "yes": 92,
+   "false_yes": 22,
+   "false_share_yes": 0.2391304347826087,
+   "truly_below": 679,
+   "false_yes_rate_below": 0.03240058910162003
+  },
+  "ce": {
+   "yes": 57,
+   "false_yes": 1,
+   "false_share_yes": 0.017543859649122806,
+   "truly_below": 631,
+   "false_yes_rate_below": 0.001584786053882726
+  },
+  "cl_enssub": {
+   "yes": 57,
+   "false_yes": 3,
+   "false_share_yes": 0.05263157894736842,
+   "truly_below": 631,
+   "false_yes_rate_below": 0.004754358161648178
+  },
+  "cl1000": {
+   "yes": 46,
+   "false_yes": 5,
+   "false_share_yes": 0.10869565217391304,
+   "truly_below": 679,
+   "false_yes_rate_below": 0.007363770250368188
+  }
+ },
+ "10|outside": {
+  "cl": {
+   "yes": 477,
+   "false_yes": 73,
+   "false_share_yes": 0.1530398322851153,
+   "truly_below": 1111,
+   "false_yes_rate_below": 0.06570657065706571
+  },
+  "cb": {
+   "yes": 492,
+   "false_yes": 114,
+   "false_share_yes": 0.23170731707317074,
+   "truly_below": 1111,
+   "false_yes_rate_below": 0.10261026102610261
+  },
+  "ce": {
+   "yes": 372,
+   "false_yes": 56,
+   "false_share_yes": 0.15053763440860216,
+   "truly_below": 1032,
+   "false_yes_rate_below": 0.05426356589147287
+  },
+  "cl_enssub": {
+   "yes": 367,
+   "false_yes": 52,
+   "false_share_yes": 0.14168937329700274,
+   "truly_below": 1032,
+   "false_yes_rate_below": 0.050387596899224806
+  },
+  "cl1000": {
+   "yes": 439,
+   "false_yes": 61,
+   "false_share_yes": 0.13895216400911162,
+   "truly_below": 1111,
+   "false_yes_rate_below": 0.05490549054905491
+  }
+ },
+ "20|all": {
+  "cl": {
+   "yes": 343,
+   "false_yes": 103,
+   "false_share_yes": 0.30029154518950435,
+   "truly_below": 2070,
+   "false_yes_rate_below": 0.049758454106280194
+  },
+  "cb": {
+   "yes": 349,
+   "false_yes": 165,
+   "false_share_yes": 0.47277936962750716,
+   "truly_below": 2070,
+   "false_yes_rate_below": 0.07971014492753623
+  },
+  "ce": {
+   "yes": 200,
+   "false_yes": 58,
+   "false_share_yes": 0.29,
+   "truly_below": 1892,
+   "false_yes_rate_below": 0.0306553911205074
+  },
+  "cl_enssub": {
+   "yes": 225,
+   "false_yes": 51,
+   "false_share_yes": 0.22666666666666666,
+   "truly_below": 1892,
+   "false_yes_rate_below": 0.026955602536997886
+  },
+  "cl1000": {
+   "yes": 309,
+   "false_yes": 91,
+   "false_share_yes": 0.29449838187702265,
+   "truly_below": 2070,
+   "false_yes_rate_below": 0.04396135265700483
+  }
+ },
+ "20|inside": {
+  "cl": {
+   "yes": 30,
+   "false_yes": 5,
+   "false_share_yes": 0.16666666666666666,
+   "truly_below": 745,
+   "false_yes_rate_below": 0.006711409395973154
+  },
+  "cb": {
+   "yes": 50,
+   "false_yes": 23,
+   "false_share_yes": 0.46,
+   "truly_below": 745,
+   "false_yes_rate_below": 0.03087248322147651
+  },
+  "ce": {
+   "yes": 0,
+   "false_yes": 0,
+   "false_share_yes": 0.0,
+   "truly_below": 692,
+   "false_yes_rate_below": 0.0
+  },
+  "cl_enssub": {
+   "yes": 6,
+   "false_yes": 0,
+   "false_share_yes": 0.0,
+   "truly_below": 692,
+   "false_yes_rate_below": 0.0
+  },
+  "cl1000": {
+   "yes": 24,
+   "false_yes": 5,
+   "false_share_yes": 0.20833333333333334,
+   "truly_below": 745,
+   "false_yes_rate_below": 0.006711409395973154
+  }
+ },
+ "20|outside": {
+  "cl": {
+   "yes": 313,
+   "false_yes": 98,
+   "false_share_yes": 0.31309904153354634,
+   "truly_below": 1325,
+   "false_yes_rate_below": 0.0739622641509434
+  },
+  "cb": {
+   "yes": 299,
+   "false_yes": 142,
+   "false_share_yes": 0.47491638795986624,
+   "truly_below": 1325,
+   "false_yes_rate_below": 0.10716981132075472
+  },
+  "ce": {
+   "yes": 200,
+   "false_yes": 58,
+   "false_share_yes": 0.29,
+   "truly_below": 1200,
+   "false_yes_rate_below": 0.04833333333333333
+  },
+  "cl_enssub": {
+   "yes": 219,
+   "false_yes": 51,
+   "false_share_yes": 0.2328767123287671,
+   "truly_below": 1200,
+   "false_yes_rate_below": 0.0425
+  },
+  "cl1000": {
+   "yes": 285,
+   "false_yes": 86,
+   "false_share_yes": 0.3017543859649123,
+   "truly_below": 1325,
+   "false_yes_rate_below": 0.0649056603773585
+  }
+ },
+ "50|all": {
+  "cl": {
+   "yes": 125,
+   "false_yes": 60,
+   "false_share_yes": 0.48,
+   "truly_below": 2296,
+   "false_yes_rate_below": 0.02613240418118467
+  },
+  "cb": {
+   "yes": 198,
+   "false_yes": 130,
+   "false_share_yes": 0.6565656565656566,
+   "truly_below": 2296,
+   "false_yes_rate_below": 0.05662020905923345
+  },
+  "ce": {
+   "yes": 101,
+   "false_yes": 53,
+   "false_share_yes": 0.5247524752475248,
+   "truly_below": 2076,
+   "false_yes_rate_below": 0.025529865125240848
+  },
+  "cl_enssub": {
+   "yes": 71,
+   "false_yes": 31,
+   "false_share_yes": 0.43661971830985913,
+   "truly_below": 2076,
+   "false_yes_rate_below": 0.014932562620423893
+  },
+  "cl1000": {
+   "yes": 115,
+   "false_yes": 50,
+   "false_share_yes": 0.43478260869565216,
+   "truly_below": 2296,
+   "false_yes_rate_below": 0.02177700348432056
+  }
+ },
+ "50|inside": {
+  "cl": {
+   "yes": 13,
+   "false_yes": 11,
+   "false_share_yes": 0.8461538461538461,
+   "truly_below": 807,
+   "false_yes_rate_below": 0.013630731102850062
+  },
+  "cb": {
+   "yes": 29,
+   "false_yes": 27,
+   "false_share_yes": 0.9310344827586207,
+   "truly_below": 807,
+   "false_yes_rate_below": 0.03345724907063197
+  },
+  "ce": {
+   "yes": 0,
+   "false_yes": 0,
+   "false_share_yes": 0.0,
+   "truly_below": 736,
+   "false_yes_rate_below": 0.0
+  },
+  "cl_enssub": {
+   "yes": 0,
+   "false_yes": 0,
+   "false_share_yes": 0.0,
+   "truly_below": 736,
+   "false_yes_rate_below": 0.0
+  },
+  "cl1000": {
+   "yes": 5,
+   "false_yes": 3,
+   "false_share_yes": 0.6,
+   "truly_below": 807,
+   "false_yes_rate_below": 0.0037174721189591076
+  }
+ },
+ "50|outside": {
+  "cl": {
+   "yes": 112,
+   "false_yes": 49,
+   "false_share_yes": 0.4375,
+   "truly_below": 1489,
+   "false_yes_rate_below": 0.03290799194089993
+  },
+  "cb": {
+   "yes": 169,
+   "false_yes": 103,
+   "false_share_yes": 0.6094674556213018,
+   "truly_below": 1489,
+   "false_yes_rate_below": 0.06917394224311618
+  },
+  "ce": {
+   "yes": 101,
+   "false_yes": 53,
+   "false_share_yes": 0.5247524752475248,
+   "truly_below": 1340,
+   "false_yes_rate_below": 0.03955223880597015
+  },
+  "cl_enssub": {
+   "yes": 71,
+   "false_yes": 31,
+   "false_share_yes": 0.43661971830985913,
+   "truly_below": 1340,
+   "false_yes_rate_below": 0.023134328358208955
+  },
+  "cl1000": {
+   "yes": 110,
+   "false_yes": 47,
+   "false_share_yes": 0.42727272727272725,
+   "truly_below": 1489,
+   "false_yes_rate_below": 0.0315648085963734
+  }
+ },
+ "100|all": {
+  "cl": {
+   "yes": 60,
+   "false_yes": 39,
+   "false_share_yes": 0.65,
+   "truly_below": 2413,
+   "false_yes_rate_below": 0.016162453377538334
+  },
+  "cb": {
+   "yes": 157,
+   "false_yes": 134,
+   "false_share_yes": 0.8535031847133758,
+   "truly_below": 2413,
+   "false_yes_rate_below": 0.055532532117695814
+  },
+  "ce": {
+   "yes": 73,
+   "false_yes": 49,
+   "false_share_yes": 0.6712328767123288,
+   "truly_below": 2166,
+   "false_yes_rate_below": 0.022622345337026777
+  },
+  "cl_enssub": {
+   "yes": 34,
+   "false_yes": 15,
+   "false_share_yes": 0.4411764705882353,
+   "truly_below": 2166,
+   "false_yes_rate_below": 0.006925207756232687
+  },
+  "cl1000": {
+   "yes": 58,
+   "false_yes": 39,
+   "false_share_yes": 0.6724137931034483,
+   "truly_below": 2413,
+   "false_yes_rate_below": 0.016162453377538334
+  }
+ },
+ "100|inside": {
+  "cl": {
+   "yes": 0,
+   "false_yes": 0,
+   "false_share_yes": 0.0,
+   "truly_below": 811,
+   "false_yes_rate_below": 0.0
+  },
+  "cb": {
+   "yes": 18,
+   "false_yes": 18,
+   "false_share_yes": 1.0,
+   "truly_below": 811,
+   "false_yes_rate_below": 0.02219482120838471
+  },
+  "ce": {
+   "yes": 0,
+   "false_yes": 0,
+   "false_share_yes": 0.0,
+   "truly_below": 739,
+   "false_yes_rate_below": 0.0
+  },
+  "cl_enssub": {
+   "yes": 0,
+   "false_yes": 0,
+   "false_share_yes": 0.0,
+   "truly_below": 739,
+   "false_yes_rate_below": 0.0
+  },
+  "cl1000": {
+   "yes": 0,
+   "false_yes": 0,
+   "false_share_yes": 0.0,
+   "truly_below": 811,
+   "false_yes_rate_below": 0.0
+  }
+ },
+ "100|outside": {
+  "cl": {
+   "yes": 60,
+   "false_yes": 39,
+   "false_share_yes": 0.65,
+   "truly_below": 1602,
+   "false_yes_rate_below": 0.024344569288389514
+  },
+  "cb": {
+   "yes": 139,
+   "false_yes": 116,
+   "false_share_yes": 0.8345323741007195,
+   "truly_below": 1602,
+   "false_yes_rate_below": 0.07240948813982521
+  },
+  "ce": {
+   "yes": 73,
+   "false_yes": 49,
+   "false_share_yes": 0.6712328767123288,
+   "truly_below": 1427,
+   "false_yes_rate_below": 0.03433777154870357
+  },
+  "cl_enssub": {
+   "yes": 34,
+   "false_yes": 15,
+   "false_share_yes": 0.4411764705882353,
+   "truly_below": 1427,
+   "false_yes_rate_below": 0.01051156271899089
+  },
+  "cl1000": {
+   "yes": 58,
+   "false_yes": 39,
+   "false_share_yes": 0.6724137931034483,
+   "truly_below": 1602,
+   "false_yes_rate_below": 0.024344569288389514
+  }
+ },
+ "false_yes_total": 469,
+ "persist_k1000": 353,
+ "gap_quantiles_ln": [
+  1.3044079474085977,
+  2.6471829002355225,
+  5.261821042605069,
+  6.603096787467051
+ ],
+ "gap_gt_ln10": 135,
+ "by_pub": [
+  [
+   "10.1007/s10450-007-9101-x",
+   43
+  ],
+  [
+   "10.1021/je9702100",
+   38
+  ],
+  [
+   "10.1016/j.micromeso.2018.12.002",
+   35
+  ],
+  [
+   "10.1016/j.seppur.2006.11.004",
+   35
+  ],
+  [
+   "10.1002/cjce.5450730515",
+   30
+  ],
+  [
+   "10.1016/j.micromeso.2014.08.022",
+   26
+  ],
+  [
+   "10.1080/01496395.2014.999789",
+   24
+  ],
+  [
+   "10.1007/s42452-020-2298-y",
+   23
+  ],
+  [
+   "10.1016/j.supflu.2016.01.008",
+   20
+  ],
+  [
+   "10.1021/je00002a020",
+   16
+  ],
+  [
+   "10.1016/0950-4214(94)80005-7",
+   15
+  ],
+  [
+   "10.1021/la990785q",
+   12
+  ]
+ ],
+ "by_gp": [
+  [
+   "Carbon Dioxide/Methane",
+   139
+  ],
+  [
+   "Propene/N-propane",
+   49
+  ],
+  [
+   "N-propane/Ethene",
+   38
+  ],
+  [
+   "Carbon Dioxide/Nitrogen",
+   35
+  ],
+  [
+   "Propene/Ethene",
+   33
+  ],
+  [
+   "Carbon monoxide/Nitrogen",
+   31
+  ],
+  [
+   "Ethane/Methane",
+   30
+  ],
+  [
+   "Methane/Nitrogen",
+   29
+  ],
+  [
+   "Ethene/Methane",
+   26
+  ],
+  [
+   "Ethene/Hydrogen",
+   23
+  ]
+ ],
+ "by_cls": {
+  "zeolite": 290,
+  "carbon": 90,
+  "other": 89
+ },
+ "yes_by_cls": {
+  "other": 716,
+  "zeolite": 1766,
+  "carbon": 1114
+ },
+ "minor_frac_lt_0.05": 57,
+ "yes_minor_frac_lt_0.05": 475,
+ "P_lt_0.1": 71,
+ "yes_P_lt_0.1": 218,
+ "largest_gap_cases": [
+  {
+   "doi": "10.1081/ss-120000320",
+   "gp": "Methane/Nitrogen",
+   "ads": "H-ZSM-5-30",
+   "T": 313,
+   "P": 1.01325,
+   "y": 0.951287,
+   "tau": 2,
+   "S_meas": 0.0010439058415536915,
+   "S_lo": 3.166354144644171,
+   "ext": true
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.055005,
+   "y": 0.5,
+   "tau": 2,
+   "S_meas": 0.045803270880666276,
+   "S_lo": 39.05051080645478,
+   "ext": true
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.055005,
+   "y": 0.5,
+   "tau": 5,
+   "S_meas": 0.045803270880666276,
+   "S_lo": 39.05051080645478,
+   "ext": true
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.055005,
+   "y": 0.5,
+   "tau": 10,
+   "S_meas": 0.045803270880666276,
+   "S_lo": 39.05051080645478,
+   "ext": true
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.055005,
+   "y": 0.5,
+   "tau": 20,
+   "S_meas": 0.045803270880666276,
+   "S_lo": 39.05051080645478,
+   "ext": true
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.027498,
+   "y": 0.5,
+   "tau": 2,
+   "S_meas": 0.05255371398103018,
+   "S_lo": 36.1930527525101,
+   "ext": true
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.027498,
+   "y": 0.5,
+   "tau": 5,
+   "S_meas": 0.05255371398103018,
+   "S_lo": 36.1930527525101,
+   "ext": true
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.027498,
+   "y": 0.5,
+   "tau": 10,
+   "S_meas": 0.05255371398103018,
+   "S_lo": 36.1930527525101,
+   "ext": true
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.027498,
+   "y": 0.5,
+   "tau": 20,
+   "S_meas": 0.05255371398103018,
+   "S_lo": 36.1930527525101,
+   "ext": true
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.008504,
+   "y": 0.5,
+   "tau": 2,
+   "S_meas": 0.051962151530155674,
+   "S_lo": 32.60602444782616,
+   "ext": 0.0
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.008504,
+   "y": 0.5,
+   "tau": 5,
+   "S_meas": 0.051962151530155674,
+   "S_lo": 32.60602444782616,
+   "ext": 0.0
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.008504,
+   "y": 0.5,
+   "tau": 10,
+   "S_meas": 0.051962151530155674,
+   "S_lo": 32.60602444782616,
+   "ext": 0.0
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.008504,
+   "y": 0.5,
+   "tau": 20,
+   "S_meas": 0.051962151530155674,
+   "S_lo": 32.60602444782616,
+   "ext": 0.0
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.013696,
+   "y": 0.5,
+   "tau": 2,
+   "S_meas": 0.05361599708465929,
+   "S_lo": 33.51398755446002,
+   "ext": 0.0
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "gp": "Propene/N-propane",
+   "ads": "36 wt% CuCl/NaX",
+   "T": 318,
+   "P": 0.013696,
+   "y": 0.5,
+   "tau": 5,
+   "S_meas": 0.05361599708465929,
+   "S_lo": 33.51398755446002,
+   "ext": 0.0
+  }
+ ],
+ "inside_tau50_yes": [
+  {
+   "doi": "10.1016/0950-4214(94)80005-7",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.045996,
+   "y": 0.017,
+   "S_meas": 31.752805168310093,
+   "S_lo": 76.44959355921404,
+   "false": true
+  },
+  {
+   "doi": "10.1016/0950-4214(94)80005-7",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.096925,
+   "y": 0.025,
+   "S_meas": 23.739130434782613,
+   "S_lo": 55.02567680985319,
+   "false": true
+  },
+  {
+   "doi": "10.1016/0950-4214(94)80005-7",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.005866,
+   "y": 0.295,
+   "S_meas": 25.868867082961643,
+   "S_lo": 70.45762807866664,
+   "false": true
+  },
+  {
+   "doi": "10.1016/0950-4214(94)80005-7",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.013332,
+   "y": 0.01,
+   "S_meas": 104.46961325966846,
+   "S_lo": 115.77805343790308,
+   "false": false
+  },
+  {
+   "doi": "10.1016/0950-4214(94)80005-7",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.068261,
+   "y": 0.049,
+   "S_meas": 22.438040281614825,
+   "S_lo": 53.62037443992571,
+   "false": true
+  },
+  {
+   "doi": "10.1016/0950-4214(94)80005-7",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.007733,
+   "y": 0.121,
+   "S_meas": 31.01366815003179,
+   "S_lo": 82.7273701568657,
+   "false": true
+  },
+  {
+   "doi": "10.1016/0950-4214(94)80005-7",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.026398,
+   "y": 0.162,
+   "S_meas": 23.856107660455482,
+   "S_lo": 53.11839699971771,
+   "false": true
+  },
+  {
+   "doi": "10.1021/je00002a020",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.0134,
+   "y": 0.014925,
+   "S_meas": 69.67113488404219,
+   "S_lo": 75.23379497608337,
+   "false": false
+  },
+  {
+   "doi": "10.1021/je00002a020",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.046,
+   "y": 0.017391,
+   "S_meas": 31.019199451341656,
+   "S_lo": 55.78143261770682,
+   "false": true
+  },
+  {
+   "doi": "10.1021/je00002a020",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.0055,
+   "y": 0.181818,
+   "S_meas": 28.77741919301198,
+   "S_lo": 61.37445204318016,
+   "false": true
+  },
+  {
+   "doi": "10.1021/je00002a020",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.0078,
+   "y": 0.128205,
+   "S_meas": 28.99072894335378,
+   "S_lo": 61.65248906918563,
+   "false": true
+  },
+  {
+   "doi": "10.1021/je00002a020",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.0127,
+   "y": 0.062992,
+   "S_meas": 31.82265882151901,
+   "S_lo": 63.02117033336142,
+   "false": true
+  },
+  {
+   "doi": "10.1021/je00002a020",
+   "gp": "Propene/Ethene",
+   "ads": "Zeolite 13X",
+   "P": 0.0059,
+   "y": 0.288136,
+   "S_meas": 26.7282039397259,
+   "S_lo": 54.79036457815394,
+   "false": true
+  }
+ ]
+}

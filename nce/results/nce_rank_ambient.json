@@ -1,0 +1,189 @@
+{
+ "Carbon Dioxide/Methane": {
+  "n": 404,
+  "n_dsl": 404,
+  "n_materials": 347,
+  "possible_winners": 33,
+  "dsl_winner": "Mg2(dobdc)",
+  "dsl_winner_S": 31874847.46294569,
+  "dsl_winner_cert": [
+   10.671255352648277,
+   140.95282965724934
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.13333333333333333,
+  "topk_pairwise_reversible": 0.8666666666666667,
+  "median_width_factor": 4.303164085473145
+ },
+ "Methane/Nitrogen": {
+  "n": 202,
+  "n_dsl": 202,
+  "n_materials": 156,
+  "possible_winners": 38,
+  "dsl_winner": "MIL-53(Al)",
+  "dsl_winner_S": 693.5416029560472,
+  "dsl_winner_cert": [
+   1.3614260476594875,
+   26.560335208020604
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.0,
+  "topk_pairwise_reversible": 1.0,
+  "median_width_factor": 3.914131656984063
+ },
+ "Carbon Dioxide/Nitrogen": {
+  "n": 185,
+  "n_dsl": 185,
+  "n_materials": 153,
+  "possible_winners": 35,
+  "dsl_winner": "Zeolite 13X",
+  "dsl_winner_S": 2483035017.5752635,
+  "dsl_winner_cert": [
+   256.90027368464774,
+   4531.762393282923
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.044444444444444446,
+  "topk_pairwise_reversible": 0.9555555555555556,
+  "median_width_factor": 5.928582562846087
+ },
+ "Ethene/Ethane": {
+  "n": 81,
+  "n_dsl": 81,
+  "n_materials": 70,
+  "possible_winners": 9,
+  "dsl_winner": "SAPO-34",
+  "dsl_winner_S": 2174.9040510930595,
+  "dsl_winner_cert": [
+   1.3815155930265763,
+   11.325569853366636
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.022222222222222223,
+  "topk_pairwise_reversible": 0.9777777777777777,
+  "median_width_factor": 2.0687172122154647
+ },
+ "Ethane/Methane": {
+  "n": 49,
+  "n_dsl": 49,
+  "n_materials": 43,
+  "possible_winners": 1,
+  "dsl_winner": "ZIF-8",
+  "dsl_winner_S": 21573.23506152661,
+  "dsl_winner_cert": [
+   9595.085772146012,
+   46168.418890648514
+  ],
+  "dsl_winner_certified": true,
+  "topk": 10,
+  "topk_pairwise_certified": 0.2,
+  "topk_pairwise_reversible": 0.8,
+  "median_width_factor": 3.4765232032355433
+ },
+ "Oxygen/Nitrogen": {
+  "n": 47,
+  "n_dsl": 47,
+  "n_materials": 30,
+  "possible_winners": 16,
+  "dsl_winner": "CuBTC",
+  "dsl_winner_S": 118.457866944618,
+  "dsl_winner_cert": [
+   0.21423640633525323,
+   9.837770652408986
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.0,
+  "topk_pairwise_reversible": 1.0,
+  "median_width_factor": 2.6488381072329314
+ },
+ "Acetylene/Ethene": {
+  "n": 33,
+  "n_dsl": 33,
+  "n_materials": 30,
+  "possible_winners": 7,
+  "dsl_winner": "UTSA-33a",
+  "dsl_winner_S": 23.670016661324897,
+  "dsl_winner_cert": [
+   1.2933854798083997,
+   2.8035424803020708
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.06666666666666667,
+  "topk_pairwise_reversible": 0.9333333333333333,
+  "median_width_factor": 1.8399551768885176
+ },
+ "Carbon Dioxide/Carbon monoxide": {
+  "n": 32,
+  "n_dsl": 32,
+  "n_materials": 23,
+  "possible_winners": 6,
+  "dsl_winner": "13X zeolite with Si/Al = 1.4",
+  "dsl_winner_S": 2550.692740126047,
+  "dsl_winner_cert": [
+   52.10427870860531,
+   14579.946610869327
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.2,
+  "topk_pairwise_reversible": 0.8,
+  "median_width_factor": 4.7984758672919146
+ },
+ "Propene/N-propane": {
+  "n": 31,
+  "n_dsl": 31,
+  "n_materials": 29,
+  "possible_winners": 9,
+  "dsl_winner": "Fe2(m-dobdc)",
+  "dsl_winner_S": 49.00476151265945,
+  "dsl_winner_cert": [
+   13.980091437021462,
+   123.76943135295286
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.1111111111111111,
+  "topk_pairwise_reversible": 0.8888888888888888,
+  "median_width_factor": 3.9519397841632773
+ },
+ "Acetylene/Carbon Dioxide": {
+  "n": 29,
+  "n_dsl": 29,
+  "n_materials": 29,
+  "possible_winners": 2,
+  "dsl_winner": "Zn3(CDC)3[Cu(SalPyCy)]*5DMF*4H2O Desolvated",
+  "dsl_winner_S": 13.336662284875809,
+  "dsl_winner_cert": [
+   7.30475415744706,
+   48.24744019563835
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.24444444444444444,
+  "topk_pairwise_reversible": 0.7555555555555555,
+  "median_width_factor": 1.6290158740288563
+ },
+ "Carbon Dioxide/Hydrogen": {
+  "n": 25,
+  "n_dsl": 25,
+  "n_materials": 23,
+  "possible_winners": 3,
+  "dsl_winner": "Mg2(dobdc)",
+  "dsl_winner_S": 8798162.153898587,
+  "dsl_winner_cert": [
+   187.76126976924408,
+   7068.518415014868
+  ],
+  "dsl_winner_certified": false,
+  "topk": 10,
+  "topk_pairwise_certified": 0.15555555555555556,
+  "topk_pairwise_reversible": 0.8444444444444444,
+  "median_width_factor": 10.401176713882757
+ }
+}

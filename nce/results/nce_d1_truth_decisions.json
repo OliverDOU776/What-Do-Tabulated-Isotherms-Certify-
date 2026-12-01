@@ -1,0 +1,421 @@
+{
+ "all_990": {
+  "C_L": {
+   "n": 990,
+   "missing": 0,
+   "coverage": 0.9505050505050505,
+   "cov_count": 941,
+   "x1.25": {
+    "checks": 1980,
+    "decided": 752,
+    "decided_frac": 0.3797979797979798,
+    "wrong": 36,
+    "wrong_frac_of_decided": 0.047872340425531915
+   },
+   "x2.00": {
+    "checks": 1980,
+    "decided": 1564,
+    "decided_frac": 0.7898989898989899,
+    "wrong": 26,
+    "wrong_frac_of_decided": 0.016624040920716114
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "checks": 616,
+     "wrong": 0
+    },
+    "Sips": {
+     "checks": 844,
+     "wrong": 10
+    },
+    "DSL": {
+     "wrong": 44,
+     "checks": 900
+    },
+    "Toth": {
+     "checks": 840,
+     "wrong": 6
+    },
+    "UNILAN": {
+     "checks": 760,
+     "wrong": 2
+    }
+   }
+  },
+  "C_2": {
+   "n": 958,
+   "missing": 32,
+   "coverage": 0.9342379958246346,
+   "cov_count": 895,
+   "x1.25": {
+    "checks": 1916,
+    "decided": 931,
+    "decided_frac": 0.4859081419624217,
+    "wrong": 41,
+    "wrong_frac_of_decided": 0.04403866809881848
+   },
+   "x2.00": {
+    "checks": 1916,
+    "decided": 1641,
+    "decided_frac": 0.8564718162839249,
+    "wrong": 28,
+    "wrong_frac_of_decided": 0.017062766605728214
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "checks": 616,
+     "wrong": 0
+    },
+    "Sips": {
+     "checks": 780,
+     "wrong": 9
+    },
+    "DSL": {
+     "wrong": 46,
+     "checks": 900
+    },
+    "Toth": {
+     "checks": 792,
+     "wrong": 7
+    },
+    "UNILAN": {
+     "wrong": 7,
+     "checks": 744
+    }
+   }
+  },
+  "ensemble": {
+   "n": 990,
+   "missing": 0,
+   "coverage": 0.7656565656565657,
+   "cov_count": 758,
+   "x1.25": {
+    "checks": 1980,
+    "decided": 1657,
+    "decided_frac": 0.8368686868686869,
+    "wrong": 27,
+    "wrong_frac_of_decided": 0.016294508147254073
+   },
+   "x2.00": {
+    "checks": 1980,
+    "decided": 1871,
+    "decided_frac": 0.944949494949495,
+    "wrong": 17,
+    "wrong_frac_of_decided": 0.009086050240513094
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "wrong": 1,
+     "checks": 616
+    },
+    "Sips": {
+     "wrong": 0,
+     "checks": 844
+    },
+    "DSL": {
+     "wrong": 39,
+     "checks": 900
+    },
+    "Toth": {
+     "checks": 840,
+     "wrong": 1
+    },
+    "UNILAN": {
+     "checks": 760,
+     "wrong": 3
+    }
+   }
+  },
+  "ensemble_LOO": {
+   "n": 906,
+   "missing": 84,
+   "coverage": 0.6401766004415012,
+   "cov_count": 580,
+   "x1.25": {
+    "checks": 1812,
+    "decided": 1570,
+    "decided_frac": 0.8664459161147903,
+    "wrong": 47,
+    "wrong_frac_of_decided": 0.029936305732484077
+   },
+   "x2.00": {
+    "checks": 1812,
+    "decided": 1736,
+    "decided_frac": 0.9580573951434879,
+    "wrong": 20,
+    "wrong_frac_of_decided": 0.01152073732718894
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "wrong": 1,
+     "checks": 616
+    },
+    "Sips": {
+     "wrong": 14,
+     "checks": 812
+    },
+    "Toth": {
+     "checks": 824,
+     "wrong": 7
+    },
+    "UNILAN": {
+     "checks": 748,
+     "wrong": 4
+    },
+    "DSL": {
+     "wrong": 41,
+     "checks": 624
+    }
+   }
+  },
+  "bestfit_LOO": {
+   "n": 990,
+   "missing": 0,
+   "coverage": 0.07777777777777778,
+   "cov_count": 77,
+   "x1.25": {
+    "checks": 1980,
+    "decided": 1980,
+    "decided_frac": 1.0,
+    "wrong": 183,
+    "wrong_frac_of_decided": 0.09242424242424242
+   },
+   "x2.00": {
+    "checks": 1980,
+    "decided": 1980,
+    "decided_frac": 1.0,
+    "wrong": 78,
+    "wrong_frac_of_decided": 0.03939393939393939
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "wrong": 30,
+     "checks": 616
+    },
+    "Sips": {
+     "wrong": 55,
+     "checks": 844
+    },
+    "DSL": {
+     "wrong": 102,
+     "checks": 900
+    },
+    "Toth": {
+     "wrong": 43,
+     "checks": 840
+    },
+    "UNILAN": {
+     "wrong": 31,
+     "checks": 760
+    }
+   }
+  }
+ },
+ "capok_670": {
+  "C_L": {
+   "n": 670,
+   "missing": 0,
+   "coverage": 1.0,
+   "cov_count": 670,
+   "x1.25": {
+    "checks": 1340,
+    "decided": 514,
+    "decided_frac": 0.3835820895522388,
+    "wrong": 0,
+    "wrong_frac_of_decided": 0.0
+   },
+   "x2.00": {
+    "checks": 1340,
+    "decided": 1078,
+    "decided_frac": 0.8044776119402985,
+    "wrong": 0,
+    "wrong_frac_of_decided": 0.0
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "checks": 616,
+     "wrong": 0
+    },
+    "Toth": {
+     "checks": 656,
+     "wrong": 0
+    },
+    "UNILAN": {
+     "checks": 744,
+     "wrong": 0
+    },
+    "DSL": {
+     "checks": 664,
+     "wrong": 0
+    }
+   }
+  },
+  "C_2": {
+   "n": 663,
+   "missing": 7,
+   "coverage": 0.9939668174962293,
+   "cov_count": 659,
+   "x1.25": {
+    "checks": 1326,
+    "decided": 638,
+    "decided_frac": 0.48114630467571645,
+    "wrong": 1,
+    "wrong_frac_of_decided": 0.001567398119122257
+   },
+   "x2.00": {
+    "checks": 1326,
+    "decided": 1145,
+    "decided_frac": 0.8634992458521871,
+    "wrong": 0,
+    "wrong_frac_of_decided": 0.0
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "checks": 616,
+     "wrong": 0
+    },
+    "Toth": {
+     "checks": 640,
+     "wrong": 0
+    },
+    "UNILAN": {
+     "wrong": 1,
+     "checks": 732
+    },
+    "DSL": {
+     "checks": 664,
+     "wrong": 0
+    }
+   }
+  },
+  "ensemble": {
+   "n": 670,
+   "missing": 0,
+   "coverage": 0.7880597014925373,
+   "cov_count": 528,
+   "x1.25": {
+    "checks": 1340,
+    "decided": 1164,
+    "decided_frac": 0.8686567164179104,
+    "wrong": 4,
+    "wrong_frac_of_decided": 0.003436426116838488
+   },
+   "x2.00": {
+    "checks": 1340,
+    "decided": 1292,
+    "decided_frac": 0.9641791044776119,
+    "wrong": 2,
+    "wrong_frac_of_decided": 0.0015479876160990713
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "wrong": 1,
+     "checks": 616
+    },
+    "Toth": {
+     "checks": 656,
+     "wrong": 0
+    },
+    "UNILAN": {
+     "checks": 744,
+     "wrong": 3
+    },
+    "DSL": {
+     "wrong": 2,
+     "checks": 664
+    }
+   }
+  },
+  "ensemble_LOO": {
+   "n": 626,
+   "missing": 44,
+   "coverage": 0.694888178913738,
+   "cov_count": 435,
+   "x1.25": {
+    "checks": 1252,
+    "decided": 1102,
+    "decided_frac": 0.8801916932907349,
+    "wrong": 13,
+    "wrong_frac_of_decided": 0.011796733212341199
+   },
+   "x2.00": {
+    "checks": 1252,
+    "decided": 1216,
+    "decided_frac": 0.9712460063897763,
+    "wrong": 7,
+    "wrong_frac_of_decided": 0.005756578947368421
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "wrong": 1,
+     "checks": 616
+    },
+    "Toth": {
+     "checks": 648,
+     "wrong": 1
+    },
+    "UNILAN": {
+     "checks": 732,
+     "wrong": 3
+    },
+    "DSL": {
+     "wrong": 15,
+     "checks": 508
+    }
+   }
+  },
+  "bestfit_LOO": {
+   "n": 670,
+   "missing": 0,
+   "coverage": 0.09402985074626866,
+   "cov_count": 63,
+   "x1.25": {
+    "checks": 1340,
+    "decided": 1340,
+    "decided_frac": 1.0,
+    "wrong": 84,
+    "wrong_frac_of_decided": 0.0626865671641791
+   },
+   "x2.00": {
+    "checks": 1340,
+    "decided": 1340,
+    "decided_frac": 1.0,
+    "wrong": 29,
+    "wrong_frac_of_decided": 0.02164179104477612
+   },
+   "wrong_by_family": {
+    "Langmuir": {
+     "wrong": 30,
+     "checks": 616
+    },
+    "Toth": {
+     "wrong": 21,
+     "checks": 656
+    },
+    "UNILAN": {
+     "wrong": 25,
+     "checks": 744
+    },
+    "DSL": {
+     "wrong": 37,
+     "checks": 664
+    }
+   }
+  }
+ },
+ "n_all": 990,
+ "n_capok": 670,
+ "capok_by_family": {
+  "Langmuir": 154,
+  "Toth": 164,
+  "UNILAN": 186,
+  "DSL": 166
+ },
+ "all_by_family": {
+  "Langmuir": 154,
+  "Sips": 211,
+  "DSL": 225,
+  "Toth": 210,
+  "UNILAN": 190
+ }
+}

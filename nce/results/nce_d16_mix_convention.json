@@ -1,0 +1,42 @@
+{
+ "points": {
+  "both_unstated": 2393,
+  "both_excess": 112,
+  "both_absolute": 7
+ },
+ "studies": {
+  "both_unstated": 104,
+  "both_excess": 4,
+  "both_absolute": 1
+ },
+ "coverage_k10": {
+  "both_unstated": 0.5929795236105307,
+  "both_excess": 0.7589285714285714,
+  "both_absolute": 0.42857142857142855
+ },
+ "mixture_record_convention": {
+  "unstated": 2420,
+  "excess": 92
+ },
+ "bench": {
+  "both_unstated": {
+   "checks": 13856,
+   "decided": 11343,
+   "wrong": 617,
+   "wrong_share": 0.054394780922154634
+  },
+  "both_absolute": {
+   "checks": 40,
+   "decided": 31,
+   "wrong": 1,
+   "wrong_share": 0.03225806451612903
+  },
+  "both_excess": {
+   "checks": 654,
+   "decided": 469,
+   "wrong": 4,
+   "wrong_share": 0.008528784648187633
+  }
+ },
+ "total_points": 2512
+}

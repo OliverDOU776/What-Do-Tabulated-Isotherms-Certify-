@@ -1,0 +1,913 @@
+{
+ "hidden_points": {
+  "bins": [
+   "1-2",
+   "2-5",
+   "5-10"
+  ],
+  "coverage": {
+   "1-2": {
+    "best_fit": 0.6233695652173913,
+    "ensemble": 0.8005434782608696,
+    "shape_only": 0.9896739130434783,
+    "certified": 0.9831521739130434,
+    "certified_band_ratio": 1.2743667868427822,
+    "shape_band_ratio": 1.505977587132912,
+    "dual_site": 0.9739130434782609,
+    "dual_site_band_ratio": 1.2705547632470562
+   },
+   "2-5": {
+    "best_fit": 0.19475484606613455,
+    "ensemble": 0.6161915621436717,
+    "shape_only": 0.9863169897377423,
+    "certified": 0.9730900798175599,
+    "certified_band_ratio": 2.0002031226437134,
+    "shape_band_ratio": 3.1110342359298855,
+    "dual_site": 0.9562143671607753,
+    "dual_site_band_ratio": 1.9694340492773352
+   },
+   "5-10": {
+    "best_fit": 0.06912740812692246,
+    "ensemble": 0.5881495871782418,
+    "shape_only": 0.9907722195240408,
+    "certified": 0.9645458960660515,
+    "certified_band_ratio": 3.6767036723090003,
+    "shape_band_ratio": 6.850152328223565,
+    "dual_site": 0.9454427715719605,
+    "dual_site_band_ratio": 3.6072093741499853
+   }
+  },
+  "n_records": 607,
+  "target": 0.95
+ },
+ "known_truth": {
+  "TruthCertDecisionsCap": "1{,}592",
+  "TruthCertWrongCap": "0",
+  "TruthCertDecCapNear": "38.4\\%",
+  "TruthCertDecCapFar": "80.4\\%",
+  "TruthPtWrongCapNear": "6.3\\%",
+  "TruthPtWrongCapFar": "2.2\\%",
+  "TruthCovCapTen": "100.0\\%",
+  "TruthEnsCov": "76.6\\%",
+  "TruthLooCov": "58.6\\%",
+  "TruthCapN": "670"
+ },
+ "mixtures": {
+  "strata": {
+   "all": {
+    "n": 2512,
+    "dois": 109,
+    "cov10": 0.5999203821656051,
+    "cov1000": 0.7484076433121019,
+    "cov_ens": 0.23686305732484075,
+    "below10": 0.25995222929936307,
+    "above10": 0.14012738853503184,
+    "cov10_ci": [
+     0.5267597346215542,
+     0.6733082744399287
+    ],
+    "cov1000_ci": [
+     0.6721718853863753,
+     0.8170121616255793
+    ]
+   },
+   "in_window": {
+    "n": 823,
+    "dois": 61,
+    "cov10": 0.724179829890644,
+    "cov1000": 0.8821385176184691,
+    "cov_ens": 0.31713244228432563,
+    "below10": 0.12515188335358446,
+    "above10": 0.15066828675577157,
+    "cov10_ci": [
+     0.6309704608277239,
+     0.8080031327760944
+    ],
+    "cov1000_ci": [
+     0.8079858509614286,
+     0.9441522775737471
+    ]
+   },
+   "extrapolated": {
+    "n": 1689,
+    "dois": 102,
+    "cov10": 0.5393724097098875,
+    "cov1000": 0.6832445233866193,
+    "cov_ens": 0.19775014801657786,
+    "below10": 0.3256364712847839,
+    "above10": 0.1349911190053286,
+    "cov10_ci": [
+     0.4544998673925182,
+     0.6267434104136596
+    ],
+    "cov1000_ci": [
+     0.592360452629294,
+     0.7709022092182565
+    ]
+   }
+  },
+  "per_gas_pair": {
+   "Carbon Dioxide/Methane": {
+    "n_in": 176,
+    "n_ext": 355,
+    "dois_in": 24,
+    "dois_ext": 33,
+    "cov10_in": 0.6931818181818182,
+    "cov10_ext": 0.5352112676056338,
+    "cov1000_in": 0.8920454545454546,
+    "cov1000_ext": 0.676056338028169
+   },
+   "Methane/Nitrogen": {
+    "n_in": 192,
+    "n_ext": 328,
+    "dois_in": 13,
+    "dois_ext": 24,
+    "cov10_in": 0.7864583333333334,
+    "cov10_ext": 0.6951219512195121,
+    "cov1000_in": 0.9479166666666666,
+    "cov1000_ext": 0.8567073170731707
+   },
+   "Carbon Dioxide/Nitrogen": {
+    "n_in": 23,
+    "n_ext": 244,
+    "dois_in": 6,
+    "dois_ext": 22,
+    "cov10_in": 0.782608695652174,
+    "cov10_ext": 0.46311475409836067,
+    "cov1000_in": 0.9565217391304348,
+    "cov1000_ext": 0.5614754098360656
+   },
+   "Carbon Dioxide/Ethene": {
+    "n_in": 100,
+    "n_ext": 57,
+    "dois_in": 3,
+    "dois_ext": 4,
+    "cov10_in": 0.92,
+    "cov10_ext": 0.8771929824561403,
+    "cov1000_in": 1.0,
+    "cov1000_ext": 1.0
+   },
+   "N-propane/Ethene": {
+    "n_in": 40,
+    "n_ext": 98,
+    "dois_in": 1,
+    "dois_ext": 2,
+    "cov10_in": 0.7,
+    "cov10_ext": 0.4387755102040816,
+    "cov1000_in": 1.0,
+    "cov1000_ext": 0.8367346938775511
+   },
+   "Ethane/Methane": {
+    "n_in": 53,
+    "n_ext": 79,
+    "dois_in": 7,
+    "dois_ext": 11,
+    "cov10_in": 0.8679245283018868,
+    "cov10_ext": 0.46835443037974683,
+    "cov1000_in": 0.9245283018867925,
+    "cov1000_ext": 0.5822784810126582
+   },
+   "Oxygen/Nitrogen": {
+    "n_in": 60,
+    "n_ext": 31,
+    "dois_in": 4,
+    "dois_ext": 3,
+    "cov10_in": 0.6333333333333333,
+    "cov10_ext": 0.3225806451612903,
+    "cov1000_in": 0.85,
+    "cov1000_ext": 0.3225806451612903
+   },
+   "Propene/Ethene": {
+    "n_in": 24,
+    "n_ext": 67,
+    "dois_in": 3,
+    "dois_ext": 5,
+    "cov10_in": 0.20833333333333334,
+    "cov10_ext": 0.373134328358209,
+    "cov1000_in": 0.2916666666666667,
+    "cov1000_ext": 0.43283582089552236
+   },
+   "Carbon Dioxide/N-propane": {
+    "n_in": 31,
+    "n_ext": 49,
+    "dois_in": 2,
+    "dois_ext": 2,
+    "cov10_in": 0.7741935483870968,
+    "cov10_ext": 0.5102040816326531,
+    "cov1000_in": 0.9032258064516129,
+    "cov1000_ext": 1.0
+   },
+   "Carbon Dioxide/Propene": {
+    "n_in": 30,
+    "n_ext": 32,
+    "dois_in": 2,
+    "dois_ext": 2,
+    "cov10_in": 0.0,
+    "cov10_ext": 0.03125,
+    "cov1000_in": 0.1,
+    "cov1000_ext": 0.0625
+   },
+   "Ethene/Ethane": {
+    "n_in": 23,
+    "n_ext": 27,
+    "dois_in": 4,
+    "dois_ext": 9,
+    "cov10_in": 0.8260869565217391,
+    "cov10_ext": 0.5555555555555556,
+    "cov1000_in": 1.0,
+    "cov1000_ext": 0.8888888888888888
+   }
+  },
+  "pooled_gap": {
+   "k10": {
+    "est": 0.15715685341621177,
+    "ci": [
+     0.07138487238447991,
+     0.24884249568028244
+    ]
+   },
+   "k1000": {
+    "est": 0.155627270306167,
+    "ci": [
+     0.09251224111084876,
+     0.22427206177224002
+    ]
+   }
+  }
+ },
+ "decisions": {
+  "thresholds": [
+   2,
+   5,
+   10,
+   20,
+   50,
+   100
+  ],
+  "near_band_factor": 1.1,
+  "note": "threshold checks from pure-gas data only, scored against measured binary selectivity; error among decided with 95% publication-bootstrap intervals (Amendment 11)",
+  "strata": {
+   "inside_window": {
+    "points": 823,
+    "publications": 61,
+    "methods": {
+     "C_L k10": {
+      "decided": 0.834902699309479,
+      "error": 0.02180451127819549,
+      "error_ci": [
+       0.012305322940677349,
+       0.03628052640614604
+      ],
+      "decided_ci": [
+       0.800699376374162,
+       0.8640719779220651
+      ]
+     },
+     "C_L k1000": {
+      "decided": 0.6260724000836995,
+      "error": 0.014371657754010695,
+      "error_ci": [
+       0.003695909213316727,
+       0.03266027233369495
+      ],
+      "decided_ci": [
+       0.5398868545630283,
+       0.7125117721887305
+      ]
+     },
+     "C_2": {
+      "decided": 0.8596023278370514,
+      "error": 0.021156558533145273,
+      "error_ci": [
+       0.0140027383239065,
+       0.0287018653471377
+      ],
+      "decided_ci": [
+       0.8176527974798159,
+       0.8952683917006337
+      ]
+     },
+     "ensemble": {
+      "decided": 0.9204231830726771,
+      "error": 0.031234382808595702,
+      "error_ci": [
+       0.021700017144637828,
+       0.04194982020956578
+      ],
+      "decided_ci": [
+       0.8673315548549918,
+       0.9646539498396555
+      ]
+     },
+     "best fit": {
+      "decided": 1.0,
+      "error": 0.07491106926135174,
+      "error_ci": [
+       0.04535725336514202,
+       0.10449450505515426
+      ],
+      "decided_ci": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "matched": {
+     "best fit + margin": {
+      "decided": 0.834902699309479,
+      "error": 0.0481203007518797,
+      "error_ci": [
+       0.016478105298881208,
+       0.08367576049092645
+      ],
+      "factor": 1.9068053902371769
+     },
+     "ensemble + margin": {
+      "decided": 0.8348666053357866,
+      "error": 0.019008264462809916,
+      "error_ci": [
+       0.010336383644156144,
+       0.028757079343966152
+      ],
+      "factor": 1.3509266379331564
+     }
+    },
+    "crossfit": {
+     "C_L k10": {
+      "decided": 0.834902699309479,
+      "error": 0.02180451127819549,
+      "error_ci": [
+       0.012305322940677349,
+       0.03628052640614604
+      ],
+      "checks": 4779
+     },
+     "best fit + margin": {
+      "decided": 0.8363674408872149,
+      "error": 0.04778583937953465,
+      "error_ci": [
+       0.01624997343291718,
+       0.08346264374483724
+      ],
+      "checks": 4779
+     },
+     "ensemble + margin": {
+      "decided": 0.81278748850046,
+      "error": 0.017543859649122806,
+      "error_ci": [
+       0.00918190609755248,
+       0.02700488517054238
+      ],
+      "checks": 4348
+     },
+     "C_L k10 on ensemble subset": {
+      "decided": 0.8330266789328427,
+      "error": 0.014908890115958034,
+      "error_ci": [
+       0.008974869559909882,
+       0.022890546534044716
+      ],
+      "checks": 4348
+     }
+    }
+   },
+   "outside_window": {
+    "points": 1689,
+    "publications": 102,
+    "methods": {
+     "C_L k10": {
+      "decided": 0.8037048408555931,
+      "error": 0.06812683051063288,
+      "error_ci": [
+       0.04900220946862738,
+       0.09158812725082074
+      ],
+      "decided_ci": [
+       0.7704275794506991,
+       0.8345532512692734
+      ]
+     },
+     "C_L k1000": {
+      "decided": 0.6249104492887115,
+      "error": 0.06632820176875205,
+      "error_ci": [
+       0.04522163069653438,
+       0.09147388345982684
+      ],
+      "decided_ci": [
+       0.5524883840724145,
+       0.7021740004430941
+      ]
+     },
+     "C_2": {
+      "decided": 0.8235986811116345,
+      "error": 0.06905919359450959,
+      "error_ci": [
+       0.04809129704896137,
+       0.09021157434155812
+      ],
+      "decided_ci": [
+       0.7844399137289463,
+       0.8634029466692723
+      ]
+     },
+     "ensemble": {
+      "decided": 0.9186646782149822,
+      "error": 0.0924075924075924,
+      "error_ci": [
+       0.06792361748144567,
+       0.12065993634483889
+      ],
+      "decided_ci": [
+       0.8817024281615465,
+       0.949440940886521
+      ]
+     },
+     "best fit": {
+      "decided": 1.0,
+      "error": 0.13591239381844233,
+      "error_ci": [
+       0.10791825457033812,
+       0.16393274880279676
+      ],
+      "decided_ci": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "matched": {
+     "best fit + margin": {
+      "decided": 0.8037048408555931,
+      "error": 0.09397682414363938,
+      "error_ci": [
+       0.06060987136575744,
+       0.1270301463435266
+      ],
+      "factor": 1.9169926275866216
+     },
+     "ensemble + margin": {
+      "decided": 0.8036021567052886,
+      "error": 0.06466809421841542,
+      "error_ci": [
+       0.04203107474623754,
+       0.09312714776632297
+      ],
+      "factor": 1.4495745082520437
+     }
+    },
+    "crossfit": {
+     "C_L k10": {
+      "decided": 0.8037048408555931,
+      "error": 0.06812683051063288,
+      "error_ci": [
+       0.04900220946862738,
+       0.09158812725082074
+      ],
+      "checks": 9771
+     },
+     "best fit + margin": {
+      "decided": 0.802374373145021,
+      "error": 0.0941326530612245,
+      "error_ci": [
+       0.060834369802139965,
+       0.12710243967569265
+      ],
+      "checks": 9771
+     },
+     "ensemble + margin": {
+      "decided": 0.8031432832396467,
+      "error": 0.06570489930009998,
+      "error_ci": [
+       0.042700184771841856,
+       0.09456746870306136
+      ],
+      "checks": 8717
+     },
+     "C_L k10 on ensemble subset": {
+      "decided": 0.7978662383847654,
+      "error": 0.057656362329259525,
+      "error_ci": [
+       0.03955306458169886,
+       0.07869161934157701
+      ],
+      "checks": 8717
+     }
+    }
+   }
+  },
+  "yes_no_by_tau": {
+   "2": {
+    "cl": {
+     "yes": 1587,
+     "false_yes": 81,
+     "truly_below": 595,
+     "false_share_yes": 0.05103969754253308,
+     "false_yes_rate_below": 0.1361344537815126
+    },
+    "cb": {
+     "yes": 1540,
+     "false_yes": 80,
+     "truly_below": 595,
+     "false_share_yes": 0.05194805194805195,
+     "false_yes_rate_below": 0.13445378151260504
+    },
+    "ce": {
+     "yes": 1427,
+     "false_yes": 70,
+     "truly_below": 517,
+     "false_share_yes": 0.04905395935529082,
+     "false_yes_rate_below": 0.13539651837524178
+    }
+   },
+   "5": {
+    "cl": {
+     "yes": 922,
+     "false_yes": 105,
+     "truly_below": 1287,
+     "false_share_yes": 0.113882863340564,
+     "false_yes_rate_below": 0.08158508158508158
+    },
+    "cb": {
+     "yes": 878,
+     "false_yes": 120,
+     "truly_below": 1287,
+     "false_share_yes": 0.1366742596810934,
+     "false_yes_rate_below": 0.09324009324009325
+    },
+    "ce": {
+     "yes": 709,
+     "false_yes": 71,
+     "truly_below": 1186,
+     "false_share_yes": 0.1001410437235543,
+     "false_yes_rate_below": 0.05986509274873524
+    }
+   },
+   "10": {
+    "cl": {
+     "yes": 559,
+     "false_yes": 81,
+     "truly_below": 1790,
+     "false_share_yes": 0.1449016100178891,
+     "false_yes_rate_below": 0.045251396648044694
+    },
+    "cb": {
+     "yes": 584,
+     "false_yes": 136,
+     "truly_below": 1790,
+     "false_share_yes": 0.2328767123287671,
+     "false_yes_rate_below": 0.07597765363128492
+    },
+    "ce": {
+     "yes": 429,
+     "false_yes": 57,
+     "truly_below": 1663,
+     "false_share_yes": 0.13286713286713286,
+     "false_yes_rate_below": 0.034275405892964524
+    }
+   },
+   "20": {
+    "cl": {
+     "yes": 343,
+     "false_yes": 103,
+     "truly_below": 2070,
+     "false_share_yes": 0.30029154518950435,
+     "false_yes_rate_below": 0.049758454106280194
+    },
+    "cb": {
+     "yes": 349,
+     "false_yes": 165,
+     "truly_below": 2070,
+     "false_share_yes": 0.47277936962750716,
+     "false_yes_rate_below": 0.07971014492753623
+    },
+    "ce": {
+     "yes": 200,
+     "false_yes": 58,
+     "truly_below": 1892,
+     "false_share_yes": 0.29,
+     "false_yes_rate_below": 0.0306553911205074
+    }
+   },
+   "50": {
+    "cl": {
+     "yes": 125,
+     "false_yes": 60,
+     "truly_below": 2296,
+     "false_share_yes": 0.48,
+     "false_yes_rate_below": 0.02613240418118467
+    },
+    "cb": {
+     "yes": 198,
+     "false_yes": 130,
+     "truly_below": 2296,
+     "false_share_yes": 0.6565656565656566,
+     "false_yes_rate_below": 0.05662020905923345
+    },
+    "ce": {
+     "yes": 101,
+     "false_yes": 53,
+     "truly_below": 2076,
+     "false_share_yes": 0.5247524752475248,
+     "false_yes_rate_below": 0.025529865125240848
+    }
+   },
+   "100": {
+    "cl": {
+     "yes": 60,
+     "false_yes": 39,
+     "truly_below": 2413,
+     "false_share_yes": 0.65,
+     "false_yes_rate_below": 0.016162453377538334
+    },
+    "cb": {
+     "yes": 157,
+     "false_yes": 134,
+     "truly_below": 2413,
+     "false_share_yes": 0.8535031847133758,
+     "false_yes_rate_below": 0.055532532117695814
+    },
+    "ce": {
+     "yes": 73,
+     "false_yes": 49,
+     "truly_below": 2166,
+     "false_share_yes": 0.6712328767123288,
+     "false_yes_rate_below": 0.022622345337026777
+    }
+   }
+  },
+  "yes_no_note": "publication-disjoint benchmark, all checks: cl = C_L kappa 10; cb = best fit with margin from other publications; ce = ensemble with margin from other publications (on its own checks); false_share_yes = false yes / yes calls; false_yes_rate_below = false yes / checks with measured S < tau",
+  "crossfit_note": "best fit and ensemble margins bisected on one half of the publications (sha256 fold) to match C_L decided share there, applied to the other half; every check scored once as held-out (Amendment 12 A)",
+  "positives_by_tau": {
+   "2": {
+    "all_checks": {
+     "cl": {
+      "positives": 1770,
+      "recovered": 1506,
+      "discarded": 17,
+      "undetermined": 247,
+      "yes": 1587
+     },
+     "cb": {
+      "positives": 1770,
+      "recovered": 1460,
+      "discarded": 29,
+      "undetermined": 281,
+      "yes": 1540
+     }
+    },
+    "ensemble_common": {
+     "cl": {
+      "positives": 1598,
+      "recovered": 1334,
+      "discarded": 17,
+      "undetermined": 247,
+      "yes": 1400
+     },
+     "ce": {
+      "positives": 1598,
+      "recovered": 1357,
+      "discarded": 18,
+      "undetermined": 223,
+      "yes": 1427
+     }
+    }
+   },
+   "5": {
+    "all_checks": {
+     "cl": {
+      "positives": 1066,
+      "recovered": 817,
+      "discarded": 19,
+      "undetermined": 230,
+      "yes": 922
+     },
+     "cb": {
+      "positives": 1066,
+      "recovered": 758,
+      "discarded": 15,
+      "undetermined": 293,
+      "yes": 878
+     }
+    },
+    "ensemble_common": {
+     "cl": {
+      "positives": 917,
+      "recovered": 680,
+      "discarded": 19,
+      "undetermined": 218,
+      "yes": 764
+     },
+     "ce": {
+      "positives": 917,
+      "recovered": 638,
+      "discarded": 12,
+      "undetermined": 267,
+      "yes": 709
+     }
+    }
+   },
+   "10": {
+    "all_checks": {
+     "cl": {
+      "positives": 626,
+      "recovered": 478,
+      "discarded": 10,
+      "undetermined": 138,
+      "yes": 559
+     },
+     "cb": {
+      "positives": 626,
+      "recovered": 448,
+      "discarded": 13,
+      "undetermined": 165,
+      "yes": 584
+     }
+    },
+    "ensemble_common": {
+     "cl": {
+      "positives": 515,
+      "recovered": 369,
+      "discarded": 10,
+      "undetermined": 136,
+      "yes": 424
+     },
+     "ce": {
+      "positives": 515,
+      "recovered": 372,
+      "discarded": 15,
+      "undetermined": 128,
+      "yes": 429
+     }
+    }
+   },
+   "20": {
+    "all_checks": {
+     "cl": {
+      "positives": 378,
+      "recovered": 240,
+      "discarded": 24,
+      "undetermined": 114,
+      "yes": 343
+     },
+     "cb": {
+      "positives": 378,
+      "recovered": 184,
+      "discarded": 14,
+      "undetermined": 180,
+      "yes": 349
+     }
+    },
+    "ensemble_common": {
+     "cl": {
+      "positives": 309,
+      "recovered": 174,
+      "discarded": 24,
+      "undetermined": 111,
+      "yes": 225
+     },
+     "ce": {
+      "positives": 309,
+      "recovered": 142,
+      "discarded": 26,
+      "undetermined": 141,
+      "yes": 200
+     }
+    }
+   },
+   "50": {
+    "all_checks": {
+     "cl": {
+      "positives": 177,
+      "recovered": 65,
+      "discarded": 52,
+      "undetermined": 60,
+      "yes": 125
+     },
+     "cb": {
+      "positives": 177,
+      "recovered": 68,
+      "discarded": 46,
+      "undetermined": 63,
+      "yes": 198
+     }
+    },
+    "ensemble_common": {
+     "cl": {
+      "positives": 148,
+      "recovered": 40,
+      "discarded": 52,
+      "undetermined": 56,
+      "yes": 71
+     },
+     "ce": {
+      "positives": 148,
+      "recovered": 48,
+      "discarded": 62,
+      "undetermined": 38,
+      "yes": 101
+     }
+    }
+   },
+   "100": {
+    "all_checks": {
+     "cl": {
+      "positives": 82,
+      "recovered": 21,
+      "discarded": 31,
+      "undetermined": 30,
+      "yes": 60
+     },
+     "cb": {
+      "positives": 82,
+      "recovered": 23,
+      "discarded": 47,
+      "undetermined": 12,
+      "yes": 157
+     }
+    },
+    "ensemble_common": {
+     "cl": {
+      "positives": 78,
+      "recovered": 19,
+      "discarded": 31,
+      "undetermined": 28,
+      "yes": 34
+     },
+     "ce": {
+      "positives": 78,
+      "recovered": 24,
+      "discarded": 31,
+      "undetermined": 23,
+      "yes": 73
+     }
+    }
+   },
+   "all": {
+    "all_checks": {
+     "cl": {
+      "positives": 4099,
+      "recovered": 3127,
+      "discarded": 153,
+      "undetermined": 819,
+      "yes": 3596
+     },
+     "cb": {
+      "positives": 4099,
+      "recovered": 2941,
+      "discarded": 164,
+      "undetermined": 994,
+      "yes": 3706
+     }
+    },
+    "ensemble_common": {
+     "cl": {
+      "positives": 3565,
+      "recovered": 2616,
+      "discarded": 153,
+      "undetermined": 796,
+      "yes": 2918
+     },
+     "ce": {
+      "positives": 3565,
+      "recovered": 2581,
+      "discarded": 164,
+      "undetermined": 820,
+      "yes": 2939
+     }
+    }
+   }
+  },
+  "positives_note": "measured positives: S_meas above tau beyond the 1.1x set-aside; recovered = yes, discarded = no; cl = C_L kappa 10, cb = best fit with margin from other publications (all checks), ce = ensemble with margin (its 13,065 common checks)"
+ },
+ "record_level": {
+  "n_records": 607,
+  "pointwise_coverage": 0.97,
+  "one_curve_frozen": {
+   "share": 0.7545304777594728,
+   "lo": 0.7066246056782335,
+   "hi": 0.8023275793175098,
+   "n": 458
+  },
+  "one_curve_tolerance_x2": {
+   "share": 0.8912685337726524,
+   "n": 541
+  },
+  "one_curve_H_relaxed": {
+   "share": 0.7545304777594728,
+   "restored": 0
+  },
+  "whole_record_admitted": {
+   "share": 0.9489291598023064,
+   "n": 576
+  },
+  "external_one_curve_frozen": {
+   "share": 0.7320574162679426,
+   "lo": 0.6033046622349982,
+   "hi": 0.8491896453858332,
+   "n": 153,
+   "records": 209
+  },
+  "note": "pointwise: each hidden point in its band; one curve: one C_L curve through prefix and all hidden points at the frozen prefix tolerance e and H; tolerance x2 and H x1e6 relax one constraint; whole record: tolerance set on the whole record (eps* <= 3%)"
+ }
+}

@@ -1,0 +1,2183 @@
+{
+ "summary": {
+  "joint": {
+   "n": 149,
+   "status": {
+    "certified": 149
+   },
+   "fine_witness": 0
+  },
+  "joint_ext": {
+   "n": 56,
+   "status": {
+    "certified": 56
+   },
+   "fine_witness": 0
+  },
+  "whole": {
+   "n": 31,
+   "status": {
+    "ok": 31
+   },
+   "certified_above_cutoff": 31,
+   "lb_min": 0.03268805348789432
+  }
+ },
+ "records": [
+  {
+   "kind": "joint",
+   "filename": "10.1002adfm.200800058.Isotherm76",
+   "status": "certified",
+   "obj": -0.031215361768037964,
+   "deficit": 3.4386929769408295e-07,
+   "repaired_obj": -0.03121501569098626,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002aic.690470520.Isotherm5",
+   "status": "certified",
+   "obj": -0.027565998368999367,
+   "deficit": 5.116218385251991e-07,
+   "repaired_obj": -0.02756548120440052,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002aic.690470520.Isotherm15",
+   "status": "certified",
+   "obj": -0.017006940811435278,
+   "deficit": 2.6005463970048497e-07,
+   "repaired_obj": -0.01700667915633956,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002anie.201105966.Isotherm4",
+   "status": "certified",
+   "obj": -0.001062759672193908,
+   "deficit": 1.2608643682161122e-06,
+   "repaired_obj": -0.0010614879746814606,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002anie.201607745.Isotherm3",
+   "status": "certified",
+   "obj": -0.0038664929173124318,
+   "deficit": 1.451767016328871e-05,
+   "repaired_obj": -0.0038519426281924942,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002anie.201607745.Isotherm4",
+   "status": "certified",
+   "obj": -0.003268922849997538,
+   "deficit": 1.65817306746632e-06,
+   "repaired_obj": -0.00326726103683608,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002anie.201905591.Isotherm4",
+   "status": "certified",
+   "obj": -0.02004075135595479,
+   "deficit": 1.4922086172542547e-07,
+   "repaired_obj": -0.02004060187775814,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201102734.Isotherm16",
+   "status": "certified",
+   "obj": -0.008054320434948414,
+   "deficit": 1.1618773182434068e-07,
+   "repaired_obj": -0.008054203257386275,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201103927.Isotherm66",
+   "status": "certified",
+   "obj": -0.009325064203883848,
+   "deficit": 9.927074570737203e-08,
+   "repaired_obj": -0.009324964234179677,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201502615.Isotherm12",
+   "status": "certified",
+   "obj": -0.002992922368063977,
+   "deficit": 2.294760117706939e-07,
+   "repaired_obj": -0.0029926923497553366,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201502615.Isotherm15",
+   "status": "certified",
+   "obj": -0.0008229622439886813,
+   "deficit": 3.61102011399439e-05,
+   "repaired_obj": -0.0007865434284878195,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201103927.Isotherm57",
+   "status": "certified",
+   "obj": -0.0017131905364632938,
+   "deficit": 1.0474614209277906e-07,
+   "repaired_obj": -0.001713084755438943,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201102734.Isotherm22",
+   "status": "certified",
+   "obj": -0.006459070726720205,
+   "deficit": 2.5538039696277378e-05,
+   "repaired_obj": -0.006433227002633712,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201503078.Isotherm17",
+   "status": "certified",
+   "obj": -0.0007974407110233894,
+   "deficit": 1.5421437089194747e-05,
+   "repaired_obj": -0.0007819700928402559,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201503078.Isotherm32",
+   "status": "certified",
+   "obj": -0.009872710772265824,
+   "deficit": 5.200312828291355e-06,
+   "repaired_obj": -0.009867482249545355,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002cplu.201600259.Isotherm6",
+   "status": "certified",
+   "obj": -0.02592058895327956,
+   "deficit": 1.448343573041971e-05,
+   "repaired_obj": -0.025906129930896755,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002cssc.201403230.Isotherm11",
+   "status": "certified",
+   "obj": -0.0010636240334820357,
+   "deficit": 1.871857399258037e-06,
+   "repaired_obj": -0.0010617368805523875,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002slct.201601095.Isotherm33",
+   "status": "certified",
+   "obj": -0.031321025242051936,
+   "deficit": 4.85111124949655e-07,
+   "repaired_obj": -0.031320530228685375,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201503078.Isotherm28",
+   "status": "certified",
+   "obj": -0.0028189788546257033,
+   "deficit": 7.660177398430979e-08,
+   "repaired_obj": -0.002818901653547786,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002cssc.201403230.Isotherm13",
+   "status": "certified",
+   "obj": -0.009678767946612292,
+   "deficit": 5.438971988426701e-07,
+   "repaired_obj": -0.009678221887492091,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10450-007-9101-x.Isotherm45",
+   "status": "certified",
+   "obj": -0.0009540067978078236,
+   "deficit": 6.315371625455353e-06,
+   "repaired_obj": -0.0009476222401239336,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10450-007-9101-x.Isotherm47",
+   "status": "certified",
+   "obj": -0.004791511849338126,
+   "deficit": 0.00014120289821262035,
+   "repaired_obj": -0.004648659677222193,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10450-007-9101-x.Isotherm34",
+   "status": "certified",
+   "obj": -0.10678839653913619,
+   "deficit": 0.000163328046952454,
+   "repaired_obj": -0.106665415904543,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10450-007-9101-x.Isotherm22",
+   "status": "certified",
+   "obj": -0.0024673522446044607,
+   "deficit": 2.4069231663422085e-07,
+   "repaired_obj": -0.002467109840569533,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201503078.Isotherm37",
+   "status": "certified",
+   "obj": -0.021987260732011737,
+   "deficit": 6.157462505184546e-06,
+   "repaired_obj": -0.021981023269395678,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1002chem.201503078.Isotherm38",
+   "status": "certified",
+   "obj": -0.01573658741047751,
+   "deficit": 4.437148970201716e-08,
+   "repaired_obj": -0.015736542972550085,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s1045001596588.Isotherm4",
+   "status": "certified",
+   "obj": -0.0014623140616383812,
+   "deficit": 4.3998605466812386e-07,
+   "repaired_obj": -0.0014618643284232994,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s1045001698505.Isotherm20",
+   "status": "certified",
+   "obj": -0.00012042431726250896,
+   "deficit": 4.3778450668397335e-05,
+   "repaired_obj": -7.643334347868319e-05,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s1045001698452.Isotherm9",
+   "status": "certified",
+   "obj": -0.0034264730706645707,
+   "deficit": 3.339115622703927e-07,
+   "repaired_obj": -0.0034261371371123233,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s1045001900162x.Isotherm5",
+   "status": "certified",
+   "obj": -0.0006355305725517513,
+   "deficit": 9.440483178291128e-08,
+   "repaired_obj": -0.000635435693697816,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10450020002829.Isotherm20",
+   "status": "certified",
+   "obj": -0.018613877625105534,
+   "deficit": 1.9042275627371985e-05,
+   "repaired_obj": -0.018594754419607576,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10450020002058.Isotherm11",
+   "status": "certified",
+   "obj": -0.006825450792769151,
+   "deficit": 3.116435997065417e-05,
+   "repaired_obj": -0.006794009262985302,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10450020002829.Isotherm9",
+   "status": "certified",
+   "obj": -0.017319546150647347,
+   "deficit": 1.7781843795367067e-07,
+   "repaired_obj": -0.017319366187934684,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10450020002058.Isotherm2",
+   "status": "certified",
+   "obj": -0.0029372686478989682,
+   "deficit": 2.5034787440742987e-05,
+   "repaired_obj": -0.002911969223890801,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10450020002058.Isotherm3",
+   "status": "certified",
+   "obj": -0.005501665409863854,
+   "deficit": 1.0663221486229186e-07,
+   "repaired_obj": -0.005501557894192082,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s1045002100322y.Isotherm9",
+   "status": "certified",
+   "obj": -0.005939433662475374,
+   "deficit": 3.534734979960332e-06,
+   "repaired_obj": -0.005935873053307748,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s10934-014-9823-6.Isotherm1",
+   "status": "certified",
+   "obj": -0.14587776996181906,
+   "deficit": 0.0004598356287841795,
+   "repaired_obj": -0.14541551350952092,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1007s11224-012-0120-1.isotherm36",
+   "status": "certified",
+   "obj": -0.0018317160986187162,
+   "deficit": 1.3161627944337307e-05,
+   "repaired_obj": -0.001818424054713416,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016S0009-2509(00)00531-5.Isotherm6",
+   "status": "certified",
+   "obj": -0.007769628346749047,
+   "deficit": 3.32867375851885e-05,
+   "repaired_obj": -0.007736146983769424,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016S0009-2509(00)00531-5.Isotherm7",
+   "status": "certified",
+   "obj": -0.002166215557514395,
+   "deficit": 2.3917513022786404e-05,
+   "repaired_obj": -0.002142123929111013,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016S0040-6031(03)00133-3.Isotherm3",
+   "status": "certified",
+   "obj": -0.02568657762193921,
+   "deficit": 5.3401828996942905e-08,
+   "repaired_obj": -0.02568652380213287,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.carbon.2013.10.081.Isotherm11",
+   "status": "certified",
+   "obj": -0.006346067453500137,
+   "deficit": 0.0002668889431957595,
+   "repaired_obj": -0.006077318807958721,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.carbon.2013.10.081.Isotherm8",
+   "status": "certified",
+   "obj": -0.002605462824325888,
+   "deficit": 0.000425484749049423,
+   "repaired_obj": -0.0021780935190944505,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.cej.2014.09.123.Isotherm12",
+   "status": "certified",
+   "obj": -0.0004766511678443181,
+   "deficit": 2.2188906534262378e-07,
+   "repaired_obj": -0.00047642822723013893,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.cej.2018.11.118.Isotherm5",
+   "status": "certified",
+   "obj": -0.031007667723541438,
+   "deficit": 2.0365127577299593e-07,
+   "repaired_obj": -0.03100745881476242,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-9",
+   "status": "certified",
+   "obj": -0.04085588303817228,
+   "deficit": 3.868120667833485e-07,
+   "repaired_obj": -0.040855488988411515,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.cej.2018.07.104.Isotherm3",
+   "status": "certified",
+   "obj": -0.0002589730486778907,
+   "deficit": 1.780199694046317e-07,
+   "repaired_obj": -0.0002587933793938863,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.ces.2014.06.048.Isotherm9",
+   "status": "certified",
+   "obj": -0.006456830177941547,
+   "deficit": 6.62288186432778e-07,
+   "repaired_obj": -0.006456157459897524,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-12",
+   "status": "certified",
+   "obj": -0.027409479733203235,
+   "deficit": 8.146498824890393e-07,
+   "repaired_obj": -0.0274086327054965,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-13",
+   "status": "certified",
+   "obj": -0.02895837976226173,
+   "deficit": 2.6617716674154422e-05,
+   "repaired_obj": -0.028931662401866134,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-15",
+   "status": "certified",
+   "obj": -0.041464649993795843,
+   "deficit": 3.264751469584165e-07,
+   "repaired_obj": -0.04146432063581187,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.ijggc.2013.01.009.Isotherm13",
+   "status": "certified",
+   "obj": -0.0019560509702317985,
+   "deficit": 6.913014629423636e-08,
+   "repaired_obj": -0.001955981630209246,
+   "rounds": 1
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.jcou.2017.05.003.Isotherm3",
+   "status": "certified",
+   "obj": -0.006099511871962851,
+   "deficit": 1.4096722514911974e-07,
+   "repaired_obj": -0.006099369544326296,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.jcis.2015.06.036.Isotherm9",
+   "status": "certified",
+   "obj": -0.0014953044870096022,
+   "deficit": 6.700805297258315e-07,
+   "repaired_obj": -0.0014946333381638318,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.jcis.2016.09.026.Isotherm1",
+   "status": "certified",
+   "obj": -0.2482483179745164,
+   "deficit": 2.119417545119562e-09,
+   "repaired_obj": -0.2482483158416385,
+   "rounds": 1
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.micromeso.2014.08.022.Isotherm6",
+   "status": "certified",
+   "obj": -0.0015090423712257883,
+   "deficit": 9.263279259251735e-05,
+   "repaired_obj": -0.0014157314637115075,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.micromeso.2011.12.043.Isotherm28",
+   "status": "certified",
+   "obj": -0.001242864744079697,
+   "deficit": 1.8459650728838384e-07,
+   "repaired_obj": -0.0012426784148583607,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.poly.2015.01.031.Isotherm7",
+   "status": "certified",
+   "obj": -0.009897218697705379,
+   "deficit": 3.6960777556654144e-07,
+   "repaired_obj": -0.009896843328080836,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.seppur.2015.06.012.Isotherm1",
+   "status": "certified",
+   "obj": -0.005651535758687015,
+   "deficit": 9.5480100478579e-05,
+   "repaired_obj": -0.005555218721137913,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.micromeso.2015.05.030.Isotherm11",
+   "status": "certified",
+   "obj": -0.02285413229494231,
+   "deficit": 7.063195026410175e-07,
+   "repaired_obj": -0.022853424273457292,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1016j.micromeso.2015.05.030.Isotherm12",
+   "status": "certified",
+   "obj": -0.04392024678791758,
+   "deficit": 4.926692741619371e-06,
+   "repaired_obj": -0.043915302964431656,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Cg100078b.Isotherm1",
+   "status": "certified",
+   "obj": -0.0001500554662289197,
+   "deficit": 7.432132937227535e-07,
+   "repaired_obj": -0.0001493067558994021,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Cg3013574.Isotherm6",
+   "status": "certified",
+   "obj": -0.006134325062338186,
+   "deficit": 7.733973060342716e-07,
+   "repaired_obj": -0.006133550866868539,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Ic4020256.Isotherm6",
+   "status": "certified",
+   "obj": -0.0002527869814470396,
+   "deficit": 8.636384550506302e-08,
+   "repaired_obj": -0.00025269993978719555,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Ic5020829.Isotherm1",
+   "status": "certified",
+   "obj": -0.0010817896466907007,
+   "deficit": 7.094461997386864e-08,
+   "repaired_obj": -0.0010817178219912895,
+   "rounds": 3
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Ie500310c.Isotherm7",
+   "status": "certified",
+   "obj": -0.015137317236532477,
+   "deficit": 3.4524065992255805e-05,
+   "repaired_obj": -0.015102551646776824,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Ie500310c.Isotherm15",
+   "status": "certified",
+   "obj": -0.010981413382479875,
+   "deficit": 2.4166774205609668e-05,
+   "repaired_obj": -0.010957209176784315,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Ie500310c.Isotherm18",
+   "status": "certified",
+   "obj": -0.016439373570767968,
+   "deficit": 7.351248520767287e-07,
+   "repaired_obj": -0.01643863345632958,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Ie500310c.Isotherm69",
+   "status": "certified",
+   "obj": -0.015013724206906248,
+   "deficit": 3.943046317722418e-07,
+   "repaired_obj": -0.015013319775721536,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Ie500310c.Isotherm13",
+   "status": "certified",
+   "obj": -0.04339850133234874,
+   "deficit": 4.0281538228798075e-07,
+   "repaired_obj": -0.04339809107346174,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Ie500310c.Isotherm14",
+   "status": "certified",
+   "obj": -0.031126311742049773,
+   "deficit": 2.583386119733077e-07,
+   "repaired_obj": -0.031126051432975435,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Je800900a.Isotherm11",
+   "status": "certified",
+   "obj": -0.005803953697027686,
+   "deficit": 1.691939540512649e-06,
+   "repaired_obj": -0.005802248216935233,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Jp101744k.isotherm6",
+   "status": "certified",
+   "obj": -0.008284228883178035,
+   "deficit": 0.00013163859405906523,
+   "repaired_obj": -0.008151309853492297,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Jp101744k.isotherm8",
+   "status": "certified",
+   "obj": -0.004023342123913448,
+   "deficit": 7.379130183832466e-07,
+   "repaired_obj": -0.004022597866392572,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Je800900a.Isotherm50",
+   "status": "certified",
+   "obj": -0.0001164904177154702,
+   "deficit": 1.3956947780783103e-07,
+   "repaired_obj": -0.00011635044504271033,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Je800900a.Isotherm7",
+   "status": "certified",
+   "obj": -0.0006430094137040059,
+   "deficit": 0.00011122836809901486,
+   "repaired_obj": -0.0005306815098833275,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Je800900a.Isotherm13",
+   "status": "certified",
+   "obj": -0.009257231574826386,
+   "deficit": 1.753395137199918e-06,
+   "repaired_obj": -0.009255472096311005,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Je800900a.Isotherm48",
+   "status": "certified",
+   "obj": -0.002950023320287709,
+   "deficit": 4.333309646953268e-06,
+   "repaired_obj": -0.0029456789663926727,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Jp3046356.Isotherm10",
+   "status": "certified",
+   "obj": -0.0007027810025448528,
+   "deficit": 4.265759580595501e-07,
+   "repaired_obj": -0.0007023506499683808,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Jp3046356.Isotherm9",
+   "status": "certified",
+   "obj": -0.012317930170254093,
+   "deficit": 2.5054458260880747e-06,
+   "repaired_obj": -0.012315405367201587,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.chemmater.0c03218.Isotherm4",
+   "status": "certified",
+   "obj": -0.006149628592363577,
+   "deficit": 4.779137907370143e-07,
+   "repaired_obj": -0.006149149017404304,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021La205152f.Isotherm4",
+   "status": "certified",
+   "obj": -0.0035085307107123875,
+   "deficit": 0.00018469056976529584,
+   "repaired_obj": -0.0033228432320964083,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021Jz3008485.Isotherm37",
+   "status": "certified",
+   "obj": -0.002473111553601595,
+   "deficit": 1.662395071860144e-07,
+   "repaired_obj": -0.002472942463413725,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.chemmater.8b04683.Isotherm4",
+   "status": "certified",
+   "obj": -0.005647738442304047,
+   "deficit": 2.712978815348769e-07,
+   "repaired_obj": -0.005647465574543367,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.iecr.7b03341.Isotherm38",
+   "status": "certified",
+   "obj": -0.026869938709955465,
+   "deficit": 1.5996986193512966e-07,
+   "repaired_obj": -0.02686977483243858,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.iecr.7b05260.Isotherm3",
+   "status": "certified",
+   "obj": -0.00023223564466223756,
+   "deficit": 1.3509162685434667e-06,
+   "repaired_obj": -0.0002308829842312515,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.iecr.7b03341.Isotherm19",
+   "status": "certified",
+   "obj": -0.03803777726523742,
+   "deficit": 0.0006899128867391244,
+   "repaired_obj": -0.0373421596572355,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.inorgchem.5b00435.Isotherm23",
+   "status": "certified",
+   "obj": -0.0028925205858955708,
+   "deficit": 1.1096549270701468e-05,
+   "repaired_obj": -0.002881357738232651,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.inorgchem.5b00435.Isotherm22",
+   "status": "certified",
+   "obj": -0.012441007876168891,
+   "deficit": 8.222094510261381e-08,
+   "repaired_obj": -0.012440925134577757,
+   "rounds": 1
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.jced.1c00787.Isotherm1",
+   "status": "certified",
+   "obj": -0.012821620447859061,
+   "deficit": 7.018884771177492e-08,
+   "repaired_obj": -0.012821550084253275,
+   "rounds": 3
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.jced.6b00604.Isotherm4",
+   "status": "certified",
+   "obj": -0.006722541966779183,
+   "deficit": 1.6311607039501613e-05,
+   "repaired_obj": -0.006706195928094185,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.inorgchem.5b00435.Isotherm33",
+   "status": "certified",
+   "obj": -0.0384341804078792,
+   "deficit": 9.271882467813048e-08,
+   "repaired_obj": -0.03843408702744848,
+   "rounds": 1
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.jced.1c00787.Isotherm7",
+   "status": "certified",
+   "obj": -0.0009878484061992543,
+   "deficit": 7.795148104939132e-08,
+   "repaired_obj": -0.0009877703358980466,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.jced.1c00904.Isotherm6",
+   "status": "certified",
+   "obj": -0.0011873820828841308,
+   "deficit": 6.586937786108712e-07,
+   "repaired_obj": -0.0011867216842882226,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.jpcc.5b03700.Isotherm51",
+   "status": "certified",
+   "obj": -0.018274752534535865,
+   "deficit": 2.2233015181942219e-07,
+   "repaired_obj": -0.018274528716971942,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.jpcc.5b03700.Isotherm49",
+   "status": "certified",
+   "obj": -0.007948300528715119,
+   "deficit": 2.8909495109061073e-07,
+   "repaired_obj": -0.007948005579181771,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.jpcc.5b03700.Isotherm50",
+   "status": "certified",
+   "obj": -0.007948300528715119,
+   "deficit": 2.8909495109061073e-07,
+   "repaired_obj": -0.007948005579181771,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021acs.jced.1c00787.Isotherm3",
+   "status": "certified",
+   "obj": -0.005928945359303023,
+   "deficit": 9.573876479255205e-08,
+   "repaired_obj": -0.0059288494810116835,
+   "rounds": 3
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ic502116k.Isotherm9",
+   "status": "certified",
+   "obj": -0.025624462039405216,
+   "deficit": 1.913296872430243e-07,
+   "repaired_obj": -0.025624272309721068,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ie5046044.Isotherm8",
+   "status": "certified",
+   "obj": -0.005219032704462556,
+   "deficit": 3.0793272372089297e-07,
+   "repaired_obj": -0.00521872372098365,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ie020133o.Isotherm6",
+   "status": "certified",
+   "obj": -0.0017375835090823744,
+   "deficit": 2.2109622193327429e-07,
+   "repaired_obj": -0.0017373607290266497,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ie5046044.Isotherm1",
+   "status": "certified",
+   "obj": -0.008450516505215217,
+   "deficit": 1.8037065088544374e-05,
+   "repaired_obj": -0.0084323972259845,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ie5046044.Isotherm3",
+   "status": "certified",
+   "obj": -0.0048195483280978335,
+   "deficit": 2.0295518589095996e-07,
+   "repaired_obj": -0.004819343146579717,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ie020133o.Isotherm7",
+   "status": "certified",
+   "obj": -0.0017375835090823744,
+   "deficit": 2.2109622193327429e-07,
+   "repaired_obj": -0.0017373607290266497,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ja408121p.Isotherm15",
+   "status": "certified",
+   "obj": -0.004094904623283713,
+   "deficit": 2.8380906381571093e-07,
+   "repaired_obj": -0.004094615233462241,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ie5046044.Isotherm5",
+   "status": "certified",
+   "obj": -0.000977937662770545,
+   "deficit": 4.153906318578973e-06,
+   "repaired_obj": -0.0009737540828663604,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ie5046044.Isotherm7",
+   "status": "certified",
+   "obj": -0.012550073626083291,
+   "deficit": 7.491901068170363e-07,
+   "repaired_obj": -0.012549320855095107,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021jacs.6b10316.Isotherm8",
+   "status": "certified",
+   "obj": -0.0022337593188092066,
+   "deficit": 2.1174557989159895e-06,
+   "repaired_obj": -0.0022316176957765986,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021jacs.9b00913.Isotherm3",
+   "status": "certified",
+   "obj": -0.0009384926001789196,
+   "deficit": 7.398524024217099e-08,
+   "repaired_obj": -0.000938418345472043,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021ja408121p.Isotherm10",
+   "status": "certified",
+   "obj": -0.008491674748524414,
+   "deficit": 2.7222582835671734e-06,
+   "repaired_obj": -0.008488926653116279,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021je00028a029.Isotherm17",
+   "status": "certified",
+   "obj": -0.025882250945727214,
+   "deficit": 4.5712742332145577e-07,
+   "repaired_obj": -0.02588178806339149,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021jp304631m.Isotherm25",
+   "status": "certified",
+   "obj": -0.008648355590729573,
+   "deficit": 3.401856154816324e-07,
+   "repaired_obj": -0.008648013813302366,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021jacs.7b06397.Isotherm7",
+   "status": "certified",
+   "obj": -0.008049686610010293,
+   "deficit": 2.2176095269948093e-07,
+   "repaired_obj": -0.008049462595399393,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021jp3046356.Isotherm62",
+   "status": "certified",
+   "obj": -0.005013942996366275,
+   "deficit": 1.8862796573440991e-06,
+   "repaired_obj": -0.00501202876360483,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1021jp3046356.Isotherm63",
+   "status": "certified",
+   "obj": -0.0033526737911565574,
+   "deficit": 9.354862943021372e-07,
+   "repaired_obj": -0.0033517226215076684,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C0cc04089d.Isotherm9",
+   "status": "certified",
+   "obj": -0.007612815340115736,
+   "deficit": 7.93727411961909e-08,
+   "repaired_obj": -0.007612735512181113,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C1cc12278a.Isotherm1",
+   "status": "certified",
+   "obj": -0.01344518973728509,
+   "deficit": 2.8452136666975e-07,
+   "repaired_obj": -0.013444900779651764,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C1sc00354b.Isotherm18",
+   "status": "certified",
+   "obj": -0.0025354933735274865,
+   "deficit": 3.412239909303537e-05,
+   "repaired_obj": -0.0025013273547973025,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C1sc00354b.Isotherm14",
+   "status": "certified",
+   "obj": -0.008238237170149099,
+   "deficit": 9.675712068066356e-08,
+   "repaired_obj": -0.008238140218732518,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C1sc00354b.Isotherm16",
+   "status": "certified",
+   "obj": -0.003684882221447472,
+   "deficit": 1.8357163187761826e-07,
+   "repaired_obj": -0.0036846984459243267,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C1sc00354b.Isotherm25",
+   "status": "certified",
+   "obj": -0.0055206284559429775,
+   "deficit": 2.905917782382531e-06,
+   "repaired_obj": -0.005517711078484808,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C1sc00354b.Isotherm22",
+   "status": "certified",
+   "obj": -0.002617174317404186,
+   "deficit": 3.2839475976194715e-08,
+   "repaired_obj": -0.002617141425184626,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C2cc31792c.Isotherm8",
+   "status": "certified",
+   "obj": -0.0031116835953969857,
+   "deficit": 9.980301360253566e-07,
+   "repaired_obj": -0.003110678565067041,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C3cc46597g.isotherm11",
+   "status": "certified",
+   "obj": -0.004762238328402307,
+   "deficit": 4.957880173861224e-07,
+   "repaired_obj": -0.004761734124465214,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039C3cc46597g.isotherm12",
+   "status": "certified",
+   "obj": -0.012188296825772549,
+   "deficit": 1.5183933793701502e-07,
+   "repaired_obj": -0.012188144125994461,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c3sc52348a.Isotherm30",
+   "status": "certified",
+   "obj": -0.00982607408809183,
+   "deficit": 2.2765990405499945e-07,
+   "repaired_obj": -0.009825840827851668,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c4cc09999k.Isotherm1",
+   "status": "certified",
+   "obj": -0.006177740565036338,
+   "deficit": 1.2406976868096743e-06,
+   "repaired_obj": -0.006176491462320578,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c4cc09999k.Isotherm2",
+   "status": "certified",
+   "obj": -0.0051506517044306865,
+   "deficit": 3.1068166342633696e-07,
+   "repaired_obj": -0.005150335092904464,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c4dt03594a.Isotherm5",
+   "status": "certified",
+   "obj": -0.006428165970475103,
+   "deficit": 3.840627853679602e-07,
+   "repaired_obj": -0.00642777650683704,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c4ce01400f.Isotherm1",
+   "status": "certified",
+   "obj": -0.000802842625179336,
+   "deficit": 1.0839241454112914e-07,
+   "repaired_obj": -0.000802733644675993,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c4ta07115h.Isotherm3",
+   "status": "certified",
+   "obj": -0.0079559406539767,
+   "deficit": 4.418287376858169e-08,
+   "repaired_obj": -0.007955895952817857,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c4ta07115h.Isotherm15",
+   "status": "certified",
+   "obj": -0.0033029476832859006,
+   "deficit": 2.8702809076937337e-07,
+   "repaired_obj": -0.0033026585445226114,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c5ce01047k.Isotherm4",
+   "status": "certified",
+   "obj": -0.025477581541239212,
+   "deficit": 1.0529538172774147e-05,
+   "repaired_obj": -0.025466938790524883,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c5ra12700a.Isotherm6",
+   "status": "certified",
+   "obj": -0.012486332150838109,
+   "deficit": 4.116591135622083e-06,
+   "repaired_obj": -0.01248215335905534,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c5dt00421g.Isotherm6",
+   "status": "certified",
+   "obj": -0.0089778452935796,
+   "deficit": 1.560029375609779e-05,
+   "repaired_obj": -0.008962495294889718,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c6ra04859e.Isotherm69",
+   "status": "certified",
+   "obj": -0.019819382553215303,
+   "deficit": 3.3051309709266236e-07,
+   "repaired_obj": -0.01981904934982627,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c5ta05997f.Isotherm1",
+   "status": "certified",
+   "obj": -0.0006349503739960793,
+   "deficit": 8.009549858072658e-08,
+   "repaired_obj": -0.0006348699312586139,
+   "rounds": 3
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c8ce01397g.Isotherm33",
+   "status": "certified",
+   "obj": -0.011199607292028957,
+   "deficit": 1.0083157779319938e-09,
+   "repaired_obj": -0.011199606280155067,
+   "rounds": 1
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c8ce01397g.Isotherm34",
+   "status": "certified",
+   "obj": -0.005353822113451312,
+   "deficit": 2.3831805859820984e-06,
+   "repaired_obj": -0.005351425477903687,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c8ce01397g.Isotherm49",
+   "status": "certified",
+   "obj": -0.011199607292028957,
+   "deficit": 1.0083157779319938e-09,
+   "repaired_obj": -0.011199606280155067,
+   "rounds": 1
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c6ra04859e.Isotherm34",
+   "status": "certified",
+   "obj": -0.0008574521137775792,
+   "deficit": 4.533628006700019e-06,
+   "repaired_obj": -0.0008528837142081941,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c8ce01397g.Isotherm41",
+   "status": "certified",
+   "obj": -0.010795100864348872,
+   "deficit": 1.3876515089803272e-09,
+   "repaired_obj": -0.010795099466800507,
+   "rounds": 1
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c8ce01397g.Isotherm36",
+   "status": "certified",
+   "obj": -0.0002015160395769655,
+   "deficit": 1.4908134196778754e-05,
+   "repaired_obj": -0.00018650169330335266,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1039c8ce01397g.Isotherm37",
+   "status": "certified",
+   "obj": -0.0123163349073801,
+   "deficit": 5.5700013262465285e-09,
+   "repaired_obj": -0.012316329300930622,
+   "rounds": 1
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1126science.1217544.Isotherm40",
+   "status": "certified",
+   "obj": -0.006561506335367633,
+   "deficit": 6.313589934397968e-05,
+   "repaired_obj": -0.006497146554244957,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1126science.1217544.Isotherm39",
+   "status": "certified",
+   "obj": -0.018397614212415814,
+   "deficit": 1.0645732758685797e-07,
+   "repaired_obj": -0.01839750582715401,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1126sciadv.ade1473.Isotherm8",
+   "status": "certified",
+   "obj": -0.07054546065020945,
+   "deficit": 4.766082711890305e-08,
+   "repaired_obj": -0.07054541327555669,
+   "rounds": 2
+  },
+  {
+   "kind": "joint",
+   "filename": "10.8888Ja909263x.Isotherm2",
+   "status": "certified",
+   "obj": -0.0019706312060817632,
+   "deficit": 1.2414407656828535e-07,
+   "repaired_obj": -0.0019705055214655496,
+   "rounds": 40
+  },
+  {
+   "kind": "joint",
+   "filename": "10.1126sciadv.ade1473.Isotherm3",
+   "status": "certified",
+   "obj": -0.008186435599061459,
+   "deficit": 5.697066398828149e-07,
+   "repaired_obj": -0.008185849425635284,
+   "rounds": 40
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1002adfm.200800058.Isotherm76",
+   "eps_grid": 0.03656595518436699,
+   "status": "ok",
+   "grid_lb": 0.03654467340930578,
+   "deficit": 4.5393363040222857e-08,
+   "lb": 0.03654462635705925,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1002aic.690470520.Isotherm5",
+   "eps_grid": 0.03845214732913678,
+   "status": "ok",
+   "grid_lb": 0.03839950554278365,
+   "deficit": 3.416083320425088e-08,
+   "lb": 0.03839947007019255,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1002cplu.201600259.Isotherm6",
+   "eps_grid": 0.06706499232839803,
+   "status": "ok",
+   "grid_lb": 0.06706407244160295,
+   "deficit": 6.230190155655182e-08,
+   "lb": 0.06706400862986585,
+   "rounds": 3
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1002slct.201601095.Isotherm33",
+   "eps_grid": 0.05176404909389823,
+   "status": "ok",
+   "grid_lb": 0.05173317159820656,
+   "deficit": 5.7073087994809494e-08,
+   "lb": 0.05173311157255014,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1007s10450-007-9101-x.Isotherm34",
+   "eps_grid": 0.14092553766063856,
+   "status": "ok",
+   "grid_lb": 0.14092553520992418,
+   "deficit": 5.287003407809162e-09,
+   "lb": 0.14092553066799457,
+   "rounds": 1
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1002chem.201503078.Isotherm37",
+   "eps_grid": 0.03469398820468291,
+   "status": "ok",
+   "grid_lb": 0.03469398651129468,
+   "deficit": 2.4244111723702228e-08,
+   "lb": 0.03469396142605868,
+   "rounds": 1
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1007s10934-014-9823-6.Isotherm1",
+   "eps_grid": 0.1509690771655304,
+   "status": "ok",
+   "grid_lb": 0.15096907678815596,
+   "deficit": 1.1425074388535225e-09,
+   "lb": 0.15096907547316524,
+   "rounds": 1
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1016S0040-6031(03)00133-3.Isotherm3",
+   "eps_grid": 0.03351524691462719,
+   "status": "ok",
+   "grid_lb": 0.03351362649836004,
+   "deficit": 5.355060518469467e-08,
+   "lb": 0.03351357115308283,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1016j.cej.2018.11.118.Isotherm5",
+   "eps_grid": 0.056923707858723104,
+   "status": "ok",
+   "grid_lb": 0.056823799509178596,
+   "deficit": 8.835590743535398e-08,
+   "lb": 0.05682370613256104,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-9",
+   "eps_grid": 0.0644214500634848,
+   "status": "ok",
+   "grid_lb": 0.06427271587923472,
+   "deficit": 3.5914470632747036e-08,
+   "lb": 0.06427267786025925,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-12",
+   "eps_grid": 0.06730049278559709,
+   "status": "ok",
+   "grid_lb": 0.06715319441218315,
+   "deficit": 6.376639433726801e-08,
+   "lb": 0.06715312636367608,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-13",
+   "eps_grid": 0.0327367277459971,
+   "status": "ok",
+   "grid_lb": 0.03268809988560867,
+   "deficit": 4.492907049426531e-08,
+   "lb": 0.03268805348789432,
+   "rounds": 5
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-15",
+   "eps_grid": 0.05037242746252639,
+   "status": "ok",
+   "grid_lb": 0.05029478708963803,
+   "deficit": 4.8445022923049656e-08,
+   "lb": 0.05029473620808546,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1016j.jcis.2016.09.026.Isotherm1",
+   "eps_grid": 0.25248008411479533,
+   "status": "ok",
+   "grid_lb": 0.2524800841147953,
+   "deficit": 1.7055971331852447e-09,
+   "lb": 0.25248008197856886,
+   "rounds": 1
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1016j.micromeso.2015.05.030.Isotherm12",
+   "eps_grid": 0.047348952171960744,
+   "status": "ok",
+   "grid_lb": 0.047348813976199944,
+   "deficit": 5.093700167401251e-08,
+   "lb": 0.04734876062739437,
+   "rounds": 1
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021Ie500310c.Isotherm55",
+   "eps_grid": 0.03450741861624395,
+   "status": "ok",
+   "grid_lb": 0.03436087623839093,
+   "deficit": 3.865247396229972e-08,
+   "lb": 0.03436083625778564,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021Ie500310c.Isotherm69",
+   "eps_grid": 0.041110383718829545,
+   "status": "ok",
+   "grid_lb": 0.04103520567549601,
+   "deficit": 5.79978113379819e-08,
+   "lb": 0.041035145317434296,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021Ie500310c.Isotherm13",
+   "eps_grid": 0.06507132694704815,
+   "status": "ok",
+   "grid_lb": 0.06498218757468616,
+   "deficit": 5.815692404364996e-08,
+   "lb": 0.06498212581919051,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021Ie500310c.Isotherm14",
+   "eps_grid": 0.0387595421692469,
+   "status": "ok",
+   "grid_lb": 0.03875351168545155,
+   "deficit": 3.8329723270916594e-08,
+   "lb": 0.038753471870318426,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021Jp102212w.Isotherm4",
+   "eps_grid": 0.03877874589111534,
+   "status": "ok",
+   "grid_lb": 0.038713694205047666,
+   "deficit": 8.221526768118275e-08,
+   "lb": 0.03871360880693027,
+   "rounds": 5
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021acs.iecr.7b03341.Isotherm38",
+   "eps_grid": 0.05143402419651789,
+   "status": "ok",
+   "grid_lb": 0.051297267540116986,
+   "deficit": 5.8611610412935494e-08,
+   "lb": 0.051297205921894726,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021acs.iecr.7b03341.Isotherm19",
+   "eps_grid": 0.0460851601056324,
+   "status": "ok",
+   "grid_lb": 0.04602509829750773,
+   "deficit": 6.386823698340174e-08,
+   "lb": 0.04602503148973313,
+   "rounds": 5
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021acs.inorgchem.5b00435.Isotherm33",
+   "eps_grid": 0.04098922851788091,
+   "status": "ok",
+   "grid_lb": 0.040989232681523685,
+   "deficit": 3.0572629116978826e-08,
+   "lb": 0.040989200855746935,
+   "rounds": 1
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021ic502116k.Isotherm9",
+   "eps_grid": 0.03526484433578256,
+   "status": "ok",
+   "grid_lb": 0.03525607240149731,
+   "deficit": 2.220620423531711e-08,
+   "lb": 0.03525604981197589,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1021je00028a029.Isotherm17",
+   "eps_grid": 0.03851987482116115,
+   "status": "ok",
+   "grid_lb": 0.038471224558193795,
+   "deficit": 8.241552906761572e-08,
+   "lb": 0.03847113897204545,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1039C3sc52348a.Isotherm3",
+   "eps_grid": 0.03531205424279035,
+   "status": "ok",
+   "grid_lb": 0.03518307650345698,
+   "deficit": 1.0333385634489093e-07,
+   "lb": 0.03518296957865187,
+   "rounds": 40
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1039c3sc52348a.Isotherm30",
+   "eps_grid": 0.03453689935430208,
+   "status": "ok",
+   "grid_lb": 0.034425578134995666,
+   "deficit": 5.777551456829498e-08,
+   "lb": 0.03442551837052906,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1039c5ce01047k.Isotherm4",
+   "eps_grid": 0.036205832420601367,
+   "status": "ok",
+   "grid_lb": 0.0362058323701564,
+   "deficit": 1.890676671438791e-09,
+   "lb": 0.03620583041102621,
+   "rounds": 1
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1126science.1217544.Isotherm39",
+   "eps_grid": 0.036586502630748335,
+   "status": "ok",
+   "grid_lb": 0.0365075374659187,
+   "deficit": 5.816595937507969e-08,
+   "lb": 0.036507477176466886,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1126sciadv.ade1473.Isotherm8",
+   "eps_grid": 0.07495913608996495,
+   "status": "ok",
+   "grid_lb": 0.07495659213132211,
+   "deficit": 5.058096307649509e-08,
+   "lb": 0.07495653775918668,
+   "rounds": 2
+  },
+  {
+   "kind": "whole",
+   "filename": "10.1126sciadv.ade1473.Isotherm3",
+   "eps_grid": 0.03646041301541899,
+   "status": "ok",
+   "grid_lb": 0.036372791517115144,
+   "deficit": 3.836492242745007e-08,
+   "lb": 0.03637275175675492,
+   "rounds": 2
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-023-41227-4|r2kcha e-field pre-activated|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.2953784878173378,
+   "deficit": 1.0668662146899777e-09,
+   "repaired_obj": -0.2953784867489708,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-023-41227-4|r2kcha|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.3507300272943572,
+   "deficit": 1.085970270869843e-09,
+   "repaired_obj": -0.3507300262071162,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-66346-y|zn2(datrz)2co3-200|Nitrogen|298|unstated",
+   "status": "certified",
+   "obj": -0.0030232048090448687,
+   "deficit": 3.750797467007907e-05,
+   "repaired_obj": -0.0029856408720746446,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-66346-y|zn2(datrz)2co3-220|Nitrogen|298|unstated",
+   "status": "certified",
+   "obj": -0.015634337176229973,
+   "deficit": 5.866168346028274e-09,
+   "repaired_obj": -0.015634331262643252,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 pellet|Carbon Dioxide|273|unstated",
+   "status": "certified",
+   "obj": -0.005666951489372185,
+   "deficit": 5.954662611746607e-05,
+   "repaired_obj": -0.0056067644515458296,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5|Nitrogen|78|unstated",
+   "status": "certified",
+   "obj": -0.2732462529461912,
+   "deficit": 1.3707446782947048e-09,
+   "repaired_obj": -0.27324625157114774,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.jced.3c00401|lewatit vp oc 1065|Carbon Dioxide|393|unstated",
+   "status": "certified",
+   "obj": -0.007836871217647007,
+   "deficit": 8.715427750403423e-08,
+   "repaired_obj": -0.00783678339412975,
+   "rounds": 2
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.jced.3c00401|purolite a110|Carbon Dioxide|393|unstated",
+   "status": "certified",
+   "obj": -0.006234740214727724,
+   "deficit": 6.598481460437907e-08,
+   "repaired_obj": -0.00623467414851941,
+   "rounds": 2
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-66346-y|zn2(datrz)2co3-180|Nitrogen|298|unstated",
+   "status": "certified",
+   "obj": -0.013092115713668973,
+   "deficit": 7.087751408110881e-09,
+   "repaired_obj": -0.013092108599356807,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|2-amino-zif-7|Carbon Dioxide|298|unstated",
+   "status": "certified",
+   "obj": -0.08502641632891961,
+   "deficit": 2.7901811981028646e-07,
+   "repaired_obj": -0.0850261328709141,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|benzotriazole-zif-7|Carbon Dioxide|298|unstated",
+   "status": "certified",
+   "obj": -0.000676786528422883,
+   "deficit": 1.886061219860433e-05,
+   "repaired_obj": -0.0006575435356047976,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 ground powder|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.3033493736709106,
+   "deficit": 1.343861237106549e-09,
+   "repaired_obj": -0.30334937232220416,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 pellet (cycling study, as synthesized)|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.32793385176375855,
+   "deficit": 9.262515689180343e-10,
+   "repaired_obj": -0.3279338508366919,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 1|Nitrogen|78|unstated",
+   "status": "certified",
+   "obj": -0.31709154900082187,
+   "deficit": 1.3395636434099575e-09,
+   "repaired_obj": -0.31709154765971986,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 2|Nitrogen|78|unstated",
+   "status": "certified",
+   "obj": -0.30846710477056194,
+   "deficit": 9.623541628567431e-10,
+   "repaired_obj": -0.3084671038068753,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 3|Nitrogen|78|unstated",
+   "status": "certified",
+   "obj": -0.3259848168623215,
+   "deficit": 6.364829041074716e-10,
+   "repaired_obj": -0.3259848162249618,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.jced.3c00401|purolite a110|Carbon Dioxide|353|unstated",
+   "status": "certified",
+   "obj": -0.000812553392880961,
+   "deficit": 1.4160386480101234e-06,
+   "repaired_obj": -0.0008111305020942112,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|2-amino-zif-7|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.19957450319706946,
+   "deficit": 1.2929558584870945e-09,
+   "repaired_obj": -0.19957450190197965,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (10%)|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.25334658536868226,
+   "deficit": 9.781992870806426e-10,
+   "repaired_obj": -0.2533465843892904,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (6.5%)|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.26381616291478216,
+   "deficit": 9.253332960951432e-10,
+   "repaired_obj": -0.26381616198801655,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|benzotriazole-zif-7|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.281306459500837,
+   "deficit": 1.255841357813279e-09,
+   "repaired_obj": -0.28130645824362416,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|zif-7|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.26279908616916914,
+   "deficit": 9.109523414215938e-10,
+   "repaired_obj": -0.2627990852563068,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 after h2o to 48% rh|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.32142673337467503,
+   "deficit": 4.294622222633972e-10,
+   "repaired_obj": -0.321426732944736,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1039/d5ta04831a|zif-8|Carbon Dioxide|299|unstated",
+   "status": "certified",
+   "obj": -0.0017021225231985682,
+   "deficit": 2.532658399721234e-07,
+   "repaired_obj": -0.0017018679144284476,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.5281/zenodo.18207966|k-uzm-9|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.06082654242320906,
+   "deficit": 0.00026976498754104235,
+   "repaired_obj": -0.06055516987363219,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (24%)|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.16034491409339202,
+   "deficit": 9.152222401263057e-10,
+   "repaired_obj": -0.16034491317243563,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 after h2o to 77% rh|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.2298213082441698,
+   "deficit": 4.213218589472625e-10,
+   "repaired_obj": -0.22982130782210156,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 pellet|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.36428420423294505,
+   "deficit": 6.577963131311599e-10,
+   "repaired_obj": -0.3642842035744617,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (10%)|Carbon Dioxide|298|unstated",
+   "status": "certified",
+   "obj": -0.07261511250968367,
+   "deficit": 2.7592030273882166e-07,
+   "repaired_obj": -0.07261483203258888,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 3 after 90% rh air (40 \u00b0c, 14 days)|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.19742912735761786,
+   "deficit": 6.10203202693739e-10,
+   "repaired_obj": -0.19742912674615448,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 4|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.349326011010788,
+   "deficit": 4.140235016672398e-10,
+   "repaired_obj": -0.34932601059609963,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 pellet (cycling study, postcyclic)|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.1499280231924256,
+   "deficit": 9.019378986845986e-10,
+   "repaired_obj": -0.14992802228947852,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|zif-7|Carbon Dioxide|298|unstated",
+   "status": "certified",
+   "obj": -0.1052199889317661,
+   "deficit": 1.3616309231446288e-07,
+   "repaired_obj": -0.10521985114631897,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 3 after 75% rh air (40 \u00b0c, 14 days)|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.16284985196387225,
+   "deficit": 9.540729067323946e-10,
+   "repaired_obj": -0.1628498510081127,
+   "rounds": 1
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.jced.3c00368|c569|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.2291468683987881,
+   "deficit": 0.0004812011550891065,
+   "repaired_obj": -0.22866412986019846,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.jced.3c00368|c564|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.20635787141302442,
+   "deficit": 0.00046149878557399834,
+   "repaired_obj": -0.20589462267261918,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (24%)|Carbon Dioxide|298|unstated",
+   "status": "certified",
+   "obj": -0.033571645321630594,
+   "deficit": 1.2430362304255351e-07,
+   "repaired_obj": -0.0335715187438319,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (6.5%)|Carbon Dioxide|298|unstated",
+   "status": "certified",
+   "obj": -0.10264043094673442,
+   "deficit": 2.602323804137154e-07,
+   "repaired_obj": -0.10264016691396051,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-023-41227-4|zsm-25-na|Carbon Dioxide|294|unstated",
+   "status": "certified",
+   "obj": -0.018483501600227464,
+   "deficit": 9.702646716018185e-07,
+   "repaired_obj": -0.01848252776831604,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.jpcc.2c06518|pristine mil-125-nh2(ti)|Carbon Dioxide|299|unstated",
+   "status": "certified",
+   "obj": -0.0015105392955717112,
+   "deficit": 1.5396071147717648e-07,
+   "repaired_obj": -0.0015103851634544808,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-58426-w|tamof1(syn)|Nitrogen|298|unstated",
+   "status": "certified",
+   "obj": -0.0006326622739961096,
+   "deficit": 8.042146532309903e-08,
+   "repaired_obj": -0.0006325817568245398,
+   "rounds": 2
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.5281/zenodo.13126536|tamof-4 run 2|Nitrogen|298|excess",
+   "status": "certified",
+   "obj": -0.0014303557969009926,
+   "deficit": 1.5618765294002322e-07,
+   "repaired_obj": -0.0014301994270410545,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.5281/zenodo.13126536|tamof-4|Nitrogen|298|excess",
+   "status": "certified",
+   "obj": -0.0007695939478031821,
+   "deficit": 6.570237447428385e-08,
+   "repaired_obj": -0.0007695281671929912,
+   "rounds": 2
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.5281/zenodo.13126536|tamof-4|Nitrogen|303|excess",
+   "status": "certified",
+   "obj": -0.0014986559101412555,
+   "deficit": 6.599815878859511e-08,
+   "repaired_obj": -0.0014985898131258714,
+   "rounds": 2
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.5281/zenodo.13126536|tamof-4|Nitrogen|323|excess",
+   "status": "certified",
+   "obj": -0.0034746394108872147,
+   "deficit": 8.05528272973189e-08,
+   "repaired_obj": -0.003474558778719935,
+   "rounds": 2
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-023-41227-4|zsm-25-na e-field pre-activated|Carbon Dioxide|294|unstated",
+   "status": "certified",
+   "obj": -0.020878681341549687,
+   "deficit": 0.00011035648833789243,
+   "repaired_obj": -0.02076792823881478,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-023-41227-4|zsm-25-na|Carbon Dioxide|273|unstated",
+   "status": "certified",
+   "obj": -0.0011734134631539994,
+   "deficit": 1.8600341807944336e-05,
+   "repaired_obj": -0.0011543693808624053,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-023-41227-4|r2kcha e-field pre-activated|Methane|323|unstated",
+   "status": "certified",
+   "obj": -0.007459957737868506,
+   "deficit": 7.829699412503892e-08,
+   "repaired_obj": -0.007459878638313677,
+   "rounds": 4
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-190|Nitrogen|298|unstated",
+   "status": "certified",
+   "obj": -0.0017472022083855898,
+   "deficit": 1.4584742404769552e-07,
+   "repaired_obj": -0.0017470561318768652,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-250|Nitrogen|298|unstated",
+   "status": "certified",
+   "obj": -0.002978217002965633,
+   "deficit": 1.1065955010606637e-07,
+   "repaired_obj": -0.0029781061826971798,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-023-41227-4|r2kcha e-field pre-activated repeat 1|Methane|273|unstated",
+   "status": "certified",
+   "obj": -0.017210632965391034,
+   "deficit": 4.018748091190611e-07,
+   "repaired_obj": -0.017210226957786245,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-150|Nitrogen|273|unstated",
+   "status": "certified",
+   "obj": -0.0024933795648303114,
+   "deficit": 2.0727523911102725e-07,
+   "repaired_obj": -0.002493168784068943,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-190|Methane|273|unstated",
+   "status": "certified",
+   "obj": -0.07647040675292122,
+   "deficit": 1.0397359742220574e-07,
+   "repaired_obj": -0.07647030211105961,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-im|Nitrogen|273|unstated",
+   "status": "certified",
+   "obj": -0.0016214055296542296,
+   "deficit": 4.086024093824787e-06,
+   "repaired_obj": -0.0016173117781315416,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-im|Nitrogen|298|unstated",
+   "status": "certified",
+   "obj": -0.0017088436623440145,
+   "deficit": 1.0944787387895813e-07,
+   "repaired_obj": -0.001708733922380865,
+   "rounds": 40
+  },
+  {
+   "kind": "joint_ext",
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 3 after 6 months ambient air|Nitrogen|77|unstated",
+   "status": "certified",
+   "obj": -0.17068368065786677,
+   "deficit": 6.07720534039909e-10,
+   "repaired_obj": -0.17068368004904663,
+   "rounds": 1
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "pairs": 185,
+ "with_fit": 185,
+ "outside": 29,
+ "cause": {
+  "henry": 27,
+  "tolerance+henry": 2
+ }
+}

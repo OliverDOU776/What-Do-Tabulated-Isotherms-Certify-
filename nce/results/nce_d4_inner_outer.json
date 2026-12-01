@@ -1,0 +1,70 @@
+{
+ "by_pair": {
+  "Carbon Dioxide/Nitrogen": {
+   "certified": 2,
+   "reversal_attained": 43,
+   "max_outer_reproduction_dev": 0.000858306884765625
+  },
+  "Carbon Dioxide/Methane": {
+   "reversal_attained": 39,
+   "certified": 6,
+   "max_outer_reproduction_dev": 0.00080108642578125
+  },
+  "Methane/Nitrogen": {
+   "reversal_attained": 45,
+   "max_outer_reproduction_dev": 0.0006866455078125
+  },
+  "Ethene/Ethane": {
+   "reversal_attained": 44,
+   "certified": 1,
+   "max_outer_reproduction_dev": 0.000858306884765625
+  },
+  "Propene/N-propane": {
+   "reversal_attained": 40,
+   "certified": 5,
+   "max_outer_reproduction_dev": 0.000858306884765625
+  },
+  "Carbon Dioxide/Hydrogen": {
+   "reversal_attained": 38,
+   "certified": 7,
+   "max_outer_reproduction_dev": 0.000858306884765625
+  },
+  "Acetylene/Ethene": {
+   "reversal_attained": 42,
+   "certified": 3,
+   "max_outer_reproduction_dev": 0.000743865966796875
+  },
+  "Acetylene/Carbon Dioxide": {
+   "certified": 11,
+   "reversal_attained": 34,
+   "max_outer_reproduction_dev": 0.000858306884765625
+  },
+  "Ethane/Methane": {
+   "certified": 9,
+   "reversal_attained": 36,
+   "max_outer_reproduction_dev": 0.000858306884765625
+  },
+  "Oxygen/Nitrogen": {
+   "reversal_attained": 45,
+   "max_outer_reproduction_dev": 0.00080108642578125
+  },
+  "Carbon Dioxide/Carbon monoxide": {
+   "certified": 9,
+   "reversal_attained": 36,
+   "max_outer_reproduction_dev": 0.000858306884765625
+  }
+ },
+ "total": {
+  "certified": 53,
+  "reversal_attained": 442,
+  "unresolved_numerical": 0,
+  "missing": 0
+ },
+ "gap_lnS_median": 5.7220458984375e-05,
+ "gap_lnS_max": 0.00011444091796875,
+ "gap_n": 220,
+ "node_violation_max": 1.5447705817655233e-15,
+ "henry_over_H_max": 1.0000000000004272,
+ "witness_vs_inner_max": 5.7159102023085495e-05,
+ "errors": []
+}

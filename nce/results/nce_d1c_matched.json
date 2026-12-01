@@ -1,0 +1,114 @@
+{
+ "capok_670": {
+  "C_L": {
+   "decided": 0.5940298507462687,
+   "wrong": 0,
+   "checks": 2680
+  },
+  "ensemble + margin": {
+   "factor": 1.243140699393063,
+   "decided": 0.5940298507462687,
+   "wrong": 4,
+   "checks": 2680,
+   "wrong_frac": 0.002512562814070352,
+   "by_family": {
+    "UNILAN": 2,
+    "DSL": 2
+   }
+  },
+  "ensemble_LOO + margin": {
+   "factor": 1.247174027553748,
+   "decided": 0.5938498402555911,
+   "wrong": 13,
+   "checks": 2504,
+   "wrong_frac": 0.008742434431741762,
+   "by_family": {
+    "DSL": 10,
+    "UNILAN": 2,
+    "Toth": 1
+   }
+  },
+  "bestfit_LOO + margin": {
+   "factor": 1.3074937365623656,
+   "decided": 0.5940298507462687,
+   "wrong": 63,
+   "checks": 2680,
+   "wrong_frac": 0.03957286432160804,
+   "by_family": {
+    "DSL": 24,
+    "UNILAN": 11,
+    "Langmuir": 20,
+    "Toth": 8
+   }
+  },
+  "C_2 + margin": {
+   "factor": 1.0575358059446998,
+   "decided": 0.5938914027149321,
+   "wrong": 1,
+   "checks": 2652,
+   "wrong_frac": 0.0006349206349206349,
+   "by_family": {
+    "UNILAN": 1
+   }
+  }
+ },
+ "all_990": {
+  "C_L": {
+   "decided": 0.5848484848484848,
+   "wrong": 62,
+   "checks": 3960
+  },
+  "ensemble + margin": {
+   "factor": 1.242938431149887,
+   "decided": 0.5848484848484848,
+   "wrong": 37,
+   "checks": 3960,
+   "wrong_frac": 0.015975820379965457,
+   "by_family": {
+    "DSL": 34,
+    "UNILAN": 2,
+    "Toth": 1
+   }
+  },
+  "ensemble_LOO + margin": {
+   "factor": 1.2488656053626908,
+   "decided": 0.5847130242825607,
+   "wrong": 41,
+   "checks": 3624,
+   "wrong_frac": 0.019348749410099102,
+   "by_family": {
+    "DSL": 32,
+    "Toth": 5,
+    "UNILAN": 2,
+    "Sips": 2
+   }
+  },
+  "bestfit_LOO + margin": {
+   "factor": 1.369188943961726,
+   "decided": 0.5848484848484848,
+   "wrong": 150,
+   "checks": 3960,
+   "wrong_frac": 0.06476683937823834,
+   "by_family": {
+    "DSL": 72,
+    "Sips": 24,
+    "UNILAN": 15,
+    "Toth": 21,
+    "Langmuir": 18
+   }
+  },
+  "C_2 + margin": {
+   "factor": 1.0699305682460332,
+   "decided": 0.5848121085594989,
+   "wrong": 66,
+   "checks": 3832,
+   "wrong_frac": 0.029451137884872823,
+   "by_family": {
+    "DSL": 44,
+    "Sips": 8,
+    "Toth": 7,
+    "UNILAN": 7
+   }
+  }
+ }
+}

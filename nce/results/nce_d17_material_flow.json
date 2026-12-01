@@ -1,0 +1,112 @@
+{
+ "Carbon Dioxide/Methane": {
+  "matched": 552,
+  "admitted": 352,
+  "evaluated": 347,
+  "contenders": 24,
+  "unevaluated": 205,
+  "unevaluated_not_admitted": 200,
+  "unevaluated_admitted": 5,
+  "to_consider": 229
+ },
+ "Methane/Nitrogen": {
+  "matched": 261,
+  "admitted": 160,
+  "evaluated": 156,
+  "contenders": 34,
+  "unevaluated": 105,
+  "unevaluated_not_admitted": 101,
+  "unevaluated_admitted": 4,
+  "to_consider": 139
+ },
+ "Carbon Dioxide/Nitrogen": {
+  "matched": 424,
+  "admitted": 159,
+  "evaluated": 153,
+  "contenders": 25,
+  "unevaluated": 271,
+  "unevaluated_not_admitted": 265,
+  "unevaluated_admitted": 6,
+  "to_consider": 296
+ },
+ "Ethene/Ethane": {
+  "matched": 98,
+  "admitted": 70,
+  "evaluated": 70,
+  "contenders": 9,
+  "unevaluated": 28,
+  "unevaluated_not_admitted": 28,
+  "unevaluated_admitted": 0,
+  "to_consider": 37
+ },
+ "Ethane/Methane": {
+  "matched": 77,
+  "admitted": 43,
+  "evaluated": 43,
+  "contenders": 1,
+  "unevaluated": 34,
+  "unevaluated_not_admitted": 34,
+  "unevaluated_admitted": 0,
+  "to_consider": 35
+ },
+ "Oxygen/Nitrogen": {
+  "matched": 54,
+  "admitted": 30,
+  "evaluated": 30,
+  "contenders": 13,
+  "unevaluated": 24,
+  "unevaluated_not_admitted": 24,
+  "unevaluated_admitted": 0,
+  "to_consider": 37
+ },
+ "Acetylene/Ethene": {
+  "matched": 41,
+  "admitted": 30,
+  "evaluated": 30,
+  "contenders": 6,
+  "unevaluated": 11,
+  "unevaluated_not_admitted": 11,
+  "unevaluated_admitted": 0,
+  "to_consider": 17
+ },
+ "Carbon Dioxide/Carbon monoxide": {
+  "matched": 46,
+  "admitted": 23,
+  "evaluated": 23,
+  "contenders": 5,
+  "unevaluated": 23,
+  "unevaluated_not_admitted": 23,
+  "unevaluated_admitted": 0,
+  "to_consider": 28
+ },
+ "Propene/N-propane": {
+  "matched": 51,
+  "admitted": 30,
+  "evaluated": 29,
+  "contenders": 9,
+  "unevaluated": 22,
+  "unevaluated_not_admitted": 21,
+  "unevaluated_admitted": 1,
+  "to_consider": 31
+ },
+ "Acetylene/Carbon Dioxide": {
+  "matched": 36,
+  "admitted": 29,
+  "evaluated": 29,
+  "contenders": 2,
+  "unevaluated": 7,
+  "unevaluated_not_admitted": 7,
+  "unevaluated_admitted": 0,
+  "to_consider": 9
+ },
+ "Carbon Dioxide/Hydrogen": {
+  "matched": 96,
+  "admitted": 24,
+  "evaluated": 23,
+  "contenders": 3,
+  "unevaluated": 73,
+  "unevaluated_not_admitted": 72,
+  "unevaluated_admitted": 1,
+  "to_consider": 76
+ }
+}

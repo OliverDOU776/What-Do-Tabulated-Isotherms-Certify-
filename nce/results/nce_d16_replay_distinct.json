@@ -1,0 +1,16 @@
+{
+ "scorable_checks": 1043,
+ "specimen_pairs": 74,
+ "distinct_added_points": 125,
+ "distinct_opposite_points": 143,
+ "pairs_with_both_gases_chosen": 30,
+ "mixture_conditions": 479,
+ "checks_per_added_point_median": 4.0,
+ "checks_per_added_point_max": 112,
+ "checks_per_pair_median": 10.0,
+ "checks_per_pair_max": 120,
+ "added_by_gas": {
+  "W": 73,
+  "S": 52
+ }
+}

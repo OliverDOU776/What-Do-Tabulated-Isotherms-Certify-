@@ -1,0 +1,1247 @@
+{
+ "A_pairs": [
+  {
+   "material": "MCM-41-methylaminopyridine",
+   "co2": "10.1039c5cp00581g.Isotherm8",
+   "ch4": "10.1039c5cp00581g.Isotherm17",
+   "T": 303.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "MIL-47(V)",
+   "co2": "10.1021Jp308525k.isotherm1",
+   "ch4": "10.1021Jp308525k.isotherm25",
+   "T": 303.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "310 \u03bcm NaX laminate",
+   "co2": "10.1038s41598017105184.Isotherm1",
+   "ch4": "10.1038s41598017105184.Isotherm2",
+   "T": 298.0,
+   "res": {
+    "base": [
+     34.92355818434125,
+     4549.859182204395
+    ],
+    "k100": [
+     34.89159934371098,
+     5657.554837308962
+    ],
+    "k1000": [
+     34.89159934371098,
+     7290.651168443698
+    ],
+    "m2": [
+     37.09886684113322,
+     1055.3945128877467
+    ],
+    "fix2": [
+     38.3419811763215,
+     533.5762853045502
+    ]
+   }
+  },
+  {
+   "material": "Mg-MOF-74 (4)",
+   "co2": "10.1016j.micromeso.2013.06.023.Isotherm12",
+   "ch4": "10.1016j.micromeso.2013.06.023.Isotherm8",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "Zeolite LS-Ca-KFI",
+   "co2": "10.1021La400352r.isotherm36",
+   "ch4": "10.1021La400352r.isotherm40",
+   "T": 303.0,
+   "res": {
+    "base": [
+     14.79659331205412,
+     281.8794485667792
+    ],
+    "k100": [
+     13.9417466517396,
+     3338.9221366594506
+    ],
+    "k1000": [
+     12.468349077341449,
+     42868.54223452884
+    ],
+    "m2": [
+     21.088039990633717,
+     279.05494318342494
+    ],
+    "fix2": [
+     18.33167377482275,
+     206.47930620815978
+    ]
+   }
+  },
+  {
+   "material": "Amino-MIL-53(Al)",
+   "co2": "10.1007s10450-013-9564-x.isotherm1",
+   "ch4": "10.1007s10450-013-9564-x.isotherm4",
+   "T": 303.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "Zeolite 4A",
+   "co2": "10.1021Jp911733e.Isotherm1",
+   "ch4": "10.1021Jp911733e.Isotherm4",
+   "T": 303.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "Cu(1,3-BDC)(H2O)",
+   "co2": "10.1039C3ce40838h.Isotherm5",
+   "ch4": "10.1039C3ce40838h.Isotherm6",
+   "T": 298.0,
+   "res": {
+    "base": [
+     26.07842641623998,
+     45.66860734269833
+    ],
+    "k100": [
+     24.437185229570687,
+     50.83208918503012
+    ],
+    "k1000": [
+     22.504347124766173,
+     59.33812122222916
+    ],
+    "m2": [
+     28.370132353216896,
+     40.73021559193164
+    ],
+    "fix2": [
+     27.25000517282022,
+     44.553552586013744
+    ]
+   }
+  },
+  {
+   "material": "MOF-1M'-Li",
+   "co2": "10.1016j.micromeso.2010.10.048.isotherm6",
+   "ch4": "10.1016j.micromeso.2010.10.048.isotherm8",
+   "T": 298.0,
+   "res": {
+    "base": [
+     22.52495990425398,
+     106.61129395075895
+    ],
+    "k100": [
+     19.190334451255342,
+     154.74971687995676
+    ],
+    "k1000": [
+     15.306406777466398,
+     238.83406998451127
+    ],
+    "m2": [
+     32.220252512187855,
+     87.80317451985198
+    ],
+    "fix2": [
+     39.086278987761126,
+     75.42359198998096
+    ]
+   }
+  },
+  {
+   "material": "MCM-41-N3",
+   "co2": "10.1039c5cp00581g.Isotherm5",
+   "ch4": "10.1039c5cp00581g.Isotherm15",
+   "T": 303.0,
+   "res": {
+    "base": [
+     15.194708855287905,
+     125.13669981527552
+    ],
+    "k100": [
+     9.746580484026675,
+     394.44433487193777
+    ],
+    "k1000": [
+     5.306891970801817,
+     1013.7247714424614
+    ],
+    "m2": [
+     23.429401293808134,
+     132.6879974221909
+    ],
+    "fix2": [
+     31.693630264251414,
+     135.01629944939089
+    ]
+   }
+  },
+  {
+   "material": "Rho-ZMOF",
+   "co2": "10.1039B909861e.isotherm1",
+   "ch4": "10.1039B909861e.isotherm3",
+   "T": 298.0,
+   "res": {
+    "base": [
+     364.57878583267086,
+     146866.2858931471
+    ],
+    "k100": [
+     101.56170084664814,
+     9023292.288957646
+    ],
+    "k1000": [
+     21.301486424509587,
+     734300358.7171376
+    ],
+    "m2": [
+     447.9745076034069,
+     104858.15064292782
+    ],
+    "fix2": [
+     492.274084910861,
+     141844.65983552104
+    ]
+   }
+  },
+  {
+   "material": "Rho-ZMOF",
+   "co2": "10.1021Ja901061j.isotherm5",
+   "ch4": "10.1021Ja901061j.isotherm4",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "Zeolite NaX",
+   "co2": "10.1021Jp3046356.Isotherm25",
+   "ch4": "10.1021Jp3046356.Isotherm29",
+   "T": 298.0,
+   "res": {
+    "base": [
+     39.01477535691076,
+     110.89204149716328
+    ],
+    "k100": [
+     31.118583340025285,
+     171.93125669782765
+    ],
+    "k1000": [
+     21.379637809765565,
+     260.06018524452963
+    ],
+    "m2": [
+     44.88107049352509,
+     97.3733195072899
+    ],
+    "fix2": [
+     45.12828795844807,
+     95.16993303991029
+    ]
+   }
+  },
+  {
+   "material": "TPA-Activated at 90C",
+   "co2": "10.1021ie5046044.Isotherm2",
+   "ch4": "10.1021ie5046044.Isotherm3",
+   "T": 298.0,
+   "res": {
+    "base": [
+     100.72829645433264,
+     18685.633656215057
+    ],
+    "k100": [
+     100.08482399703723,
+     59332.10046549201
+    ],
+    "k1000": [
+     98.90068956374756,
+     193464.9353752517
+    ],
+    "m2": [
+     126.40329369191977,
+     9049.027728939487
+    ],
+    "fix2": [
+     166.50931761914518,
+     4065.2954437036365
+    ]
+   }
+  },
+  {
+   "material": "TPA-Activated at 180C",
+   "co2": "10.1021ie5046044.Isotherm1",
+   "ch4": "10.1021ie5046044.Isotherm4",
+   "T": 298.0,
+   "res": {
+    "base": [
+     79.39136811587908,
+     10807.816510939332
+    ],
+    "k100": [
+     77.31124022751042,
+     21574.083749128036
+    ],
+    "k1000": [
+     74.87319119173993,
+     45413.8215599582
+    ],
+    "m2": [
+     97.462508264994,
+     5454.116788608495
+    ],
+    "fix2": "empty"
+   }
+  },
+  {
+   "material": "TBA-Activated at 180C",
+   "co2": "10.1021ie5046044.Isotherm6",
+   "ch4": "10.1021ie5046044.Isotherm8",
+   "T": 298.0,
+   "res": {
+    "base": [
+     50.78557231442395,
+     354.37700351539587
+    ],
+    "k100": [
+     49.864122581118586,
+     499.0810735944413
+    ],
+    "k1000": [
+     48.82510507851982,
+     705.451406362419
+    ],
+    "m2": [
+     60.1586273834214,
+     245.2601137034502
+    ],
+    "fix2": [
+     64.31663837116524,
+     228.56570779643567
+    ]
+   }
+  },
+  {
+   "material": "Sc-MOF",
+   "co2": "10.1007s10450-010-9305-3.Isotherm9",
+   "ch4": "10.1007s10450-010-9305-3.Isotherm36",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "Zeolite Na-A",
+   "co2": "10.1002cssc.201200907.isotherm3",
+   "ch4": "10.1002cssc.201200907.isotherm7",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "Zeolite 4A S5.0",
+   "co2": "10.1021Jp911733e.Isotherm2",
+   "ch4": "10.1021Jp911733e.Isotherm6",
+   "T": 303.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "MCM-41-aminopyridine",
+   "co2": "10.1039c5cp00581g.Isotherm7",
+   "ch4": "10.1039c5cp00581g.Isotherm16",
+   "T": 303.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "MIL-53",
+   "co2": "10.1021Ja900555r.isotherm1",
+   "ch4": "10.1021Ja900555r.isotherm2",
+   "T": 303.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "CMS KP 407",
+   "co2": "10.1016j.ces.2017.01.071.Isotherm1",
+   "ch4": "10.1016j.ces.2017.01.071.Isotherm3",
+   "T": 298.0,
+   "res": {
+    "base": [
+     4.694190515324244,
+     33.884213204921444
+    ],
+    "k100": [
+     3.1636720637513713,
+     42.87289234285882
+    ],
+    "k1000": [
+     2.1360795607977185,
+     56.73498916578883
+    ],
+    "m2": [
+     6.9587679597961225,
+     24.91156195518827
+    ],
+    "fix2": "empty"
+   }
+  },
+  {
+   "material": "CPO-27-Co",
+   "co2": "10.1039C3sc51319j.isotherm13",
+   "ch4": "10.1039C3sc51319j.isotherm49",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "Chabazite",
+   "co2": "10.1016S0009-2509(00)00531-5.Isotherm5",
+   "ch4": "10.1016S0009-2509(00)00531-5.Isotherm12",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "MCM-41-N2",
+   "co2": "10.1039c5cp00581g.Isotherm4",
+   "ch4": "10.1039c5cp00581g.Isotherm14",
+   "T": 303.0,
+   "res": {
+    "base": [
+     11.242921937464468,
+     119.97609090457442
+    ],
+    "k100": [
+     5.464667197250419,
+     400.6314759601868
+    ],
+    "k1000": [
+     2.4438011793774685,
+     1102.8083319339999
+    ],
+    "m2": [
+     19.815217345390057,
+     128.38601962546676
+    ],
+    "fix2": "empty"
+   }
+  },
+  {
+   "material": "Mg-MOF-74 (3)",
+   "co2": "10.1016j.micromeso.2013.06.023.Isotherm11",
+   "ch4": "10.1016j.micromeso.2013.06.023.Isotherm7",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "C10H5MnN3O4",
+   "co2": "10.1039C1cc12278a.Isotherm1",
+   "ch4": "10.1039C1cc12278a.Isotherm7",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "activated {[Zn4(bpydb)3(datz)2(H2O)](DMF)4(EtOH)5(H2O)8}n",
+   "co2": "10.1021cg501758a.Isotherm4",
+   "ch4": "10.1021cg501758a.Isotherm1",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "binderless 5A zeolite",
+   "co2": "10.1016j.jcou.2017.05.003.Isotherm1",
+   "ch4": "10.1016j.jcou.2017.05.003.Isotherm3",
+   "T": 305.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "C43.7H10Mn2N6O8",
+   "co2": "10.1039C1cc12278a.Isotherm2",
+   "ch4": "10.1039C1cc12278a.Isotherm6",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  },
+  {
+   "material": "SNU-110'",
+   "co2": "10.1039C2cc34482c.Isotherm8",
+   "ch4": "10.1039C2cc34482c.Isotherm9",
+   "T": 298.0,
+   "res": {
+    "base": "not_admitted",
+    "k100": "not_admitted",
+    "k1000": "not_admitted",
+    "m2": "not_admitted",
+    "fix2": "not_admitted"
+   }
+  }
+ ],
+ "A_strict": {
+  "base": {
+   "cms_up": 33.884213204921444,
+   "beat_all": [
+    "310 \u03bcm NaX laminate",
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite NaX"
+   ],
+   "beat_all_298": [
+    "310 \u03bcm NaX laminate",
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite NaX"
+   ],
+   "detail": {
+    "310 \u03bcm NaX laminate": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "Zeolite LS-Ca-KFI": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    },
+    "Cu(1,3-BDC)(H2O)": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "MOF-1M'-Li": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "MCM-41-N3": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    },
+    "Rho-ZMOF": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "Zeolite NaX": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TPA-Activated at 90C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TPA-Activated at 180C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TBA-Activated at 180C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "MCM-41-N2": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    }
+   }
+  },
+  "k100": {
+   "cms_up": 42.87289234285882,
+   "beat_all": [
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C"
+   ],
+   "beat_all_298": [
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C"
+   ],
+   "detail": {
+    "310 \u03bcm NaX laminate": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "Zeolite LS-Ca-KFI": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    },
+    "Cu(1,3-BDC)(H2O)": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "MOF-1M'-Li": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "MCM-41-N3": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    },
+    "Rho-ZMOF": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "Zeolite NaX": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "TPA-Activated at 90C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TPA-Activated at 180C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TBA-Activated at 180C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "MCM-41-N2": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    }
+   }
+  },
+  "k1000": {
+   "cms_up": 56.73498916578883,
+   "beat_all": [
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C"
+   ],
+   "beat_all_298": [
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C"
+   ],
+   "detail": {
+    "310 \u03bcm NaX laminate": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "Zeolite LS-Ca-KFI": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    },
+    "Cu(1,3-BDC)(H2O)": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "MOF-1M'-Li": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "MCM-41-N3": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    },
+    "Rho-ZMOF": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "Zeolite NaX": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "TPA-Activated at 90C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TPA-Activated at 180C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TBA-Activated at 180C": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      false
+     ]
+    },
+    "MCM-41-N2": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    }
+   }
+  },
+  "m2": {
+   "cms_up": 24.91156195518827,
+   "beat_all": [
+    "310 \u03bcm NaX laminate",
+    "Cu(1,3-BDC)(H2O)",
+    "MOF-1M'-Li",
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite NaX"
+   ],
+   "beat_all_298": [
+    "310 \u03bcm NaX laminate",
+    "Cu(1,3-BDC)(H2O)",
+    "MOF-1M'-Li",
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite NaX"
+   ],
+   "detail": {
+    "310 \u03bcm NaX laminate": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "Zeolite LS-Ca-KFI": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    },
+    "Cu(1,3-BDC)(H2O)": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "MOF-1M'-Li": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "MCM-41-N3": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    },
+    "Rho-ZMOF": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "Zeolite NaX": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TPA-Activated at 90C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TPA-Activated at 180C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "TBA-Activated at 180C": {
+     "all_pairs_beat": true,
+     "n_pairs": 1,
+     "T": [
+      298.0
+     ],
+     "at298": [
+      true
+     ]
+    },
+    "MCM-41-N2": {
+     "all_pairs_beat": false,
+     "n_pairs": 1,
+     "T": [
+      303.0
+     ],
+     "at298": []
+    }
+   }
+  },
+  "fix2": "CMS not admitted/empty"
+ },
+ "B": {
+  "m2": {
+   "intervals": {
+    "MCM-41-aminopyridine": null,
+    "MCM-41-methylaminopyridine": null,
+    "MOF-1M'-Li": [
+     899.5685953457922,
+     1663.126717107262
+    ],
+    "TPA-Activated at 90C": [
+     863.573929366301,
+     1626.5600755898747
+    ],
+    "MIL-53(Fe)": null,
+    "TPA-Activated at 180C": [
+     572.0209930661999,
+     856.1716402998953
+    ],
+    "CMS KP 407": [
+     503.82882910243904,
+     904.0816449154372
+    ],
+    "Amino-MIL-53(Al)": null,
+    "MIL-53": null,
+    "Cu(BDC) (60mL DMF 100W Microwave)": null
+   },
+   "adjacent": [
+    "undecidable",
+    "undecidable",
+    "reversible",
+    "undecidable",
+    "undecidable",
+    "reversible",
+    "undecidable",
+    "undecidable",
+    "undecidable"
+   ],
+   "n_rev": 2
+  },
+  "fix2": {
+   "intervals": {
+    "MCM-41-aminopyridine": null,
+    "MCM-41-methylaminopyridine": null,
+    "MOF-1M'-Li": [
+     1114.7142965938565,
+     1400.98900115048
+    ],
+    "TPA-Activated at 90C": [
+     1069.3584322366564,
+     1334.522254120577
+    ],
+    "MIL-53(Fe)": null,
+    "TPA-Activated at 180C": null,
+    "CMS KP 407": null,
+    "Amino-MIL-53(Al)": null,
+    "MIL-53": null,
+    "Cu(BDC) (60mL DMF 100W Microwave)": null
+   },
+   "adjacent": [
+    "undecidable",
+    "undecidable",
+    "reversible",
+    "undecidable",
+    "undecidable",
+    "undecidable",
+    "undecidable",
+    "undecidable",
+    "undecidable"
+   ],
+   "n_rev": 1
+  }
+ },
+ "C": {
+  "0.01": {
+   "intervals": {
+    "MCM-41-aminopyridine": [
+     818.9183057657583,
+     Infinity
+    ],
+    "MCM-41-methylaminopyridine": [
+     647.9295130818235,
+     18368.782219135697
+    ],
+    "MOF-1M'-Li": [
+     462.6032758287088,
+     4316.444315033303
+    ],
+    "TPA-Activated at 90C": [
+     534.1520665941028,
+     2239.2360133131974
+    ],
+    "MIL-53(Fe)": [
+     192.34770186043448,
+     Infinity
+    ],
+    "TPA-Activated at 180C": [
+     243.12115649245396,
+     1067.2223852146183
+    ],
+    "CMS KP 407": [
+     432.9461872455818,
+     766.7462168922934
+    ],
+    "Amino-MIL-53(Al)": [
+     13.791960212773464,
+     Infinity
+    ],
+    "MIL-53": null,
+    "Cu(BDC) (60mL DMF 100W Microwave)": null
+   },
+   "adjacent": [
+    "reversible",
+    "reversible",
+    "reversible",
+    "reversible",
+    "reversible",
+    "reversible",
+    "reversible",
+    "undecidable",
+    "undecidable"
+   ],
+   "n_rev": 7
+  },
+  "0.02": {
+   "intervals": {
+    "MCM-41-aminopyridine": [
+     291.87655088037235,
+     Infinity
+    ],
+    "MCM-41-methylaminopyridine": [
+     466.53157017626194,
+     Infinity
+    ],
+    "MOF-1M'-Li": [
+     391.3981646261248,
+     5439.753195487938
+    ],
+    "TPA-Activated at 90C": [
+     444.85212031884885,
+     2543.225666594201
+    ],
+    "MIL-53(Fe)": [
+     139.20710978665238,
+     Infinity
+    ],
+    "TPA-Activated at 180C": [
+     195.1824970715684,
+     1199.9242784005567
+    ],
+    "CMS KP 407": [
+     383.32159296007177,
+     866.1842770255014
+    ],
+    "Amino-MIL-53(Al)": [
+     0.0,
+     Infinity
+    ],
+    "MIL-53": null,
+    "Cu(BDC) (60mL DMF 100W Microwave)": null
+   },
+   "adjacent": [
+    "reversible",
+    "reversible",
+    "reversible",
+    "reversible",
+    "reversible",
+    "reversible",
+    "reversible",
+    "undecidable",
+    "undecidable"
+   ],
+   "n_rev": 7
+  }
+ }
+}

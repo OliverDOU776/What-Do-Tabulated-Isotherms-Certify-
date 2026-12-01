@@ -1,0 +1,51 @@
+{
+ "A": {
+  "file": "10.1039C4dt02300e.Isotherm16",
+  "n": 20,
+  "p1": 0.597419,
+  "Pmax": 63.3426,
+  "eps_star": 0.00929862009716505,
+  "eps": 0.027895860291495152,
+  "Kmin": 0.014318696809148544,
+  "envelope_feasible_8": true,
+  "feasible_by_per_decade": {
+   "8": true,
+   "16": true,
+   "32": true
+  },
+  "witness_henry_mass": 0.014318696809148544,
+  "witness_max_violation_rel": 5.205970475721393e-17,
+  "witness_support": [
+   0.0
+  ],
+  "envelope_grid_range": [
+   0.0,
+   3392969.3071668167
+  ]
+ },
+ "B": {
+  "file": "10.1039C4dt02300e.Isotherm27",
+  "n": 19,
+  "p1": 7.10543e-15,
+  "Pmax": 81.4747,
+  "eps_star": 0.009761509069813629,
+  "eps": 0.029284527209440886,
+  "Kmin": 0.41516425994406453,
+  "envelope_feasible_8": false,
+  "feasible_by_per_decade": {
+   "8": false,
+   "16": false,
+   "32": false
+  },
+  "witness_henry_mass": 0.41516425994406453,
+  "witness_max_violation_rel": 3.82839059599204e-17,
+  "witness_support": [
+   0.010615427710397037,
+   0.012258311837800287
+  ],
+  "envelope_grid_range": [
+   0.0,
+   2.7359435019086505e+21
+  ]
+ }
+}

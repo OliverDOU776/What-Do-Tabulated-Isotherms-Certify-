@@ -1,0 +1,655 @@
+{
+ "mid_k10": {
+  "total": {
+   "reversible": 451,
+   "certified": 44
+  },
+  "orders": 495,
+  "certified_share": 0.08888888888888889,
+  "median_share": 0.08888888888888889,
+  "min_share": 0.0,
+  "max_share": 0.2,
+  "overlap_total": 73,
+  "overlap_median": 8.0,
+  "gas_pairs": 11,
+  "by_pair": {
+   "Carbon Dioxide/Methane": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 3
+   },
+   "Methane/Nitrogen": {
+    "reversible": 44,
+    "certified": 1,
+    "n": 45,
+    "overlap_with_fit_top10": 2
+   },
+   "Carbon Dioxide/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 4
+   },
+   "Ethene/Ethane": {
+    "reversible": 39,
+    "certified": 6,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Ethane/Methane": {
+    "certified": 9,
+    "reversible": 36,
+    "n": 45,
+    "overlap_with_fit_top10": 5
+   },
+   "Oxygen/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Acetylene/Ethene": {
+    "reversible": 41,
+    "certified": 4,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Carbon Dioxide/Carbon monoxide": {
+    "reversible": 37,
+    "certified": 8,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Propene/N-propane": {
+    "reversible": 44,
+    "certified": 1,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Acetylene/Carbon Dioxide": {
+    "reversible": 37,
+    "certified": 8,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Carbon Dioxide/Hydrogen": {
+    "reversible": 38,
+    "certified": 7,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   }
+  },
+  "leader_width_median": 1.8914794921875,
+  "population_width_median": 1.329345703125
+ },
+ "mid_k100": {
+  "total": {
+   "reversible": 480,
+   "certified": 15
+  },
+  "orders": 495,
+  "certified_share": 0.030303030303030304,
+  "median_share": 0.0,
+  "min_share": 0.0,
+  "max_share": 0.2,
+  "overlap_total": 74,
+  "overlap_median": 8.0,
+  "gas_pairs": 11,
+  "by_pair": {
+   "Carbon Dioxide/Methane": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 4
+   },
+   "Methane/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 2
+   },
+   "Carbon Dioxide/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 4
+   },
+   "Ethene/Ethane": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Ethane/Methane": {
+    "certified": 9,
+    "reversible": 36,
+    "n": 45,
+    "overlap_with_fit_top10": 6
+   },
+   "Oxygen/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Acetylene/Ethene": {
+    "reversible": 42,
+    "certified": 3,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Carbon Dioxide/Carbon monoxide": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Propene/N-propane": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Acetylene/Carbon Dioxide": {
+    "reversible": 42,
+    "certified": 3,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Carbon Dioxide/Hydrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 7
+   }
+  },
+  "leader_width_median": 2.728271484375,
+  "population_width_median": 1.875457763671875
+ },
+ "mid_k1000": {
+  "total": {
+   "reversible": 481,
+   "certified": 14
+  },
+  "orders": 495,
+  "certified_share": 0.028282828282828285,
+  "median_share": 0.0,
+  "min_share": 0.0,
+  "max_share": 0.2,
+  "overlap_total": 74,
+  "overlap_median": 8.0,
+  "gas_pairs": 11,
+  "by_pair": {
+   "Carbon Dioxide/Methane": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 4
+   },
+   "Methane/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 1
+   },
+   "Carbon Dioxide/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 4
+   },
+   "Ethene/Ethane": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Ethane/Methane": {
+    "certified": 9,
+    "reversible": 36,
+    "n": 45,
+    "overlap_with_fit_top10": 6
+   },
+   "Oxygen/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Acetylene/Ethene": {
+    "reversible": 43,
+    "certified": 2,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Carbon Dioxide/Carbon monoxide": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Propene/N-propane": {
+    "reversible": 43,
+    "certified": 2,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Acetylene/Carbon Dioxide": {
+    "reversible": 44,
+    "certified": 1,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Carbon Dioxide/Hydrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 7
+   }
+  },
+  "leader_width_median": 3.24462890625,
+  "population_width_median": 2.3419189453125
+ },
+ "lo_k10": {
+  "total": {
+   "reversible": 422,
+   "certified": 73
+  },
+  "orders": 495,
+  "certified_share": 0.14747474747474748,
+  "median_share": 0.15555555555555556,
+  "min_share": 0.0,
+  "max_share": 0.26666666666666666,
+  "overlap_total": 70,
+  "overlap_median": 8.0,
+  "gas_pairs": 11,
+  "by_pair": {
+   "Carbon Dioxide/Methane": {
+    "reversible": 42,
+    "certified": 3,
+    "n": 45,
+    "overlap_with_fit_top10": 4
+   },
+   "Methane/Nitrogen": {
+    "reversible": 35,
+    "certified": 10,
+    "n": 45,
+    "overlap_with_fit_top10": 2
+   },
+   "Carbon Dioxide/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 5
+   },
+   "Ethene/Ethane": {
+    "reversible": 39,
+    "certified": 6,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Ethane/Methane": {
+    "certified": 9,
+    "reversible": 36,
+    "n": 45,
+    "overlap_with_fit_top10": 5
+   },
+   "Oxygen/Nitrogen": {
+    "reversible": 41,
+    "certified": 4,
+    "n": 45,
+    "overlap_with_fit_top10": 3
+   },
+   "Acetylene/Ethene": {
+    "reversible": 39,
+    "certified": 6,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Carbon Dioxide/Carbon monoxide": {
+    "reversible": 33,
+    "certified": 12,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Propene/N-propane": {
+    "reversible": 38,
+    "certified": 7,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Acetylene/Carbon Dioxide": {
+    "certified": 8,
+    "reversible": 37,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Carbon Dioxide/Hydrogen": {
+    "reversible": 37,
+    "certified": 8,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   }
+  },
+  "leader_width_median": 1.208953857421875,
+  "population_width_median": 1.329345703125
+ },
+ "dsl_k10": {
+  "total": {
+   "reversible": 397,
+   "forced_opposite": 45,
+   "certified": 53
+  },
+  "orders": 495,
+  "certified_share": 0.10707070707070707,
+  "median_share": 0.1111111111111111,
+  "min_share": 0.0,
+  "max_share": 0.24444444444444444,
+  "overlap_total": 110,
+  "overlap_median": 10.0,
+  "gas_pairs": 11,
+  "by_pair": {
+   "Carbon Dioxide/Methane": {
+    "reversible": 35,
+    "forced_opposite": 4,
+    "certified": 6,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Methane/Nitrogen": {
+    "reversible": 37,
+    "forced_opposite": 8,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Carbon Dioxide/Nitrogen": {
+    "certified": 2,
+    "reversible": 32,
+    "forced_opposite": 11,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Ethene/Ethane": {
+    "forced_opposite": 9,
+    "reversible": 35,
+    "certified": 1,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Ethane/Methane": {
+    "certified": 9,
+    "reversible": 36,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Oxygen/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Acetylene/Ethene": {
+    "forced_opposite": 9,
+    "reversible": 33,
+    "certified": 3,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Carbon Dioxide/Carbon monoxide": {
+    "certified": 9,
+    "reversible": 35,
+    "forced_opposite": 1,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Propene/N-propane": {
+    "reversible": 38,
+    "certified": 5,
+    "forced_opposite": 2,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Acetylene/Carbon Dioxide": {
+    "certified": 11,
+    "reversible": 34,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Carbon Dioxide/Hydrogen": {
+    "reversible": 37,
+    "forced_opposite": 1,
+    "certified": 7,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   }
+  },
+  "leader_width_median": 1.9024658203125,
+  "population_width_median": 1.329345703125
+ },
+ "proj_k10": {
+  "total": {
+   "reversible": 445,
+   "certified": 50
+  },
+  "orders": 495,
+  "certified_share": 0.10101010101010101,
+  "median_share": 0.08888888888888889,
+  "min_share": 0.0,
+  "max_share": 0.2222222222222222,
+  "overlap_total": 99,
+  "overlap_median": 9.0,
+  "gas_pairs": 11,
+  "by_pair": {
+   "Carbon Dioxide/Methane": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Methane/Nitrogen": {
+    "reversible": 43,
+    "certified": 2,
+    "n": 45,
+    "overlap_with_fit_top10": 6
+   },
+   "Carbon Dioxide/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Ethene/Ethane": {
+    "reversible": 43,
+    "certified": 2,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Ethane/Methane": {
+    "certified": 9,
+    "reversible": 36,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Oxygen/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Acetylene/Ethene": {
+    "reversible": 41,
+    "certified": 4,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Carbon Dioxide/Carbon monoxide": {
+    "reversible": 35,
+    "certified": 10,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Propene/N-propane": {
+    "reversible": 38,
+    "certified": 7,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   },
+   "Acetylene/Carbon Dioxide": {
+    "certified": 8,
+    "reversible": 37,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Carbon Dioxide/Hydrogen": {
+    "reversible": 37,
+    "certified": 8,
+    "n": 45,
+    "overlap_with_fit_top10": 10
+   }
+  },
+  "leader_width_median": 1.889190673828125,
+  "population_width_median": 1.329345703125
+ },
+ "lo_k100": {
+  "total": {
+   "reversible": 451,
+   "certified": 44
+  },
+  "orders": 495,
+  "certified_share": 0.08888888888888889,
+  "median_share": 0.08888888888888889,
+  "min_share": 0.0,
+  "max_share": 0.26666666666666666,
+  "overlap_total": 67,
+  "overlap_median": 7.0,
+  "gas_pairs": 11,
+  "by_pair": {
+   "Carbon Dioxide/Methane": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 4
+   },
+   "Methane/Nitrogen": {
+    "reversible": 40,
+    "certified": 5,
+    "n": 45,
+    "overlap_with_fit_top10": 2
+   },
+   "Carbon Dioxide/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 5
+   },
+   "Ethene/Ethane": {
+    "reversible": 41,
+    "certified": 4,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Ethane/Methane": {
+    "certified": 9,
+    "reversible": 36,
+    "n": 45,
+    "overlap_with_fit_top10": 4
+   },
+   "Oxygen/Nitrogen": {
+    "reversible": 41,
+    "certified": 4,
+    "n": 45,
+    "overlap_with_fit_top10": 2
+   },
+   "Acetylene/Ethene": {
+    "reversible": 41,
+    "certified": 4,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Carbon Dioxide/Carbon monoxide": {
+    "reversible": 43,
+    "certified": 2,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Propene/N-propane": {
+    "reversible": 33,
+    "certified": 12,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Acetylene/Carbon Dioxide": {
+    "reversible": 42,
+    "certified": 3,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Carbon Dioxide/Hydrogen": {
+    "reversible": 44,
+    "certified": 1,
+    "n": 45,
+    "overlap_with_fit_top10": 7
+   }
+  },
+  "leader_width_median": 1.45477294921875,
+  "population_width_median": 1.875457763671875
+ },
+ "lo_k1000": {
+  "total": {
+   "reversible": 460,
+   "certified": 35
+  },
+  "orders": 495,
+  "certified_share": 0.0707070707070707,
+  "median_share": 0.044444444444444446,
+  "min_share": 0.0,
+  "max_share": 0.2,
+  "overlap_total": 67,
+  "overlap_median": 8.0,
+  "gas_pairs": 11,
+  "by_pair": {
+   "Carbon Dioxide/Methane": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 4
+   },
+   "Methane/Nitrogen": {
+    "reversible": 40,
+    "certified": 5,
+    "n": 45,
+    "overlap_with_fit_top10": 2
+   },
+   "Carbon Dioxide/Nitrogen": {
+    "reversible": 45,
+    "n": 45,
+    "overlap_with_fit_top10": 5
+   },
+   "Ethene/Ethane": {
+    "reversible": 41,
+    "certified": 4,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Ethane/Methane": {
+    "certified": 9,
+    "reversible": 36,
+    "n": 45,
+    "overlap_with_fit_top10": 3
+   },
+   "Oxygen/Nitrogen": {
+    "reversible": 43,
+    "certified": 2,
+    "n": 45,
+    "overlap_with_fit_top10": 2
+   },
+   "Acetylene/Ethene": {
+    "reversible": 42,
+    "certified": 3,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Carbon Dioxide/Carbon monoxide": {
+    "reversible": 44,
+    "certified": 1,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Propene/N-propane": {
+    "reversible": 37,
+    "certified": 8,
+    "n": 45,
+    "overlap_with_fit_top10": 9
+   },
+   "Acetylene/Carbon Dioxide": {
+    "reversible": 43,
+    "certified": 2,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   },
+   "Carbon Dioxide/Hydrogen": {
+    "reversible": 44,
+    "certified": 1,
+    "n": 45,
+    "overlap_with_fit_top10": 8
+   }
+  },
+  "leader_width_median": 1.71661376953125,
+  "population_width_median": 2.3419189453125
+ }
+}

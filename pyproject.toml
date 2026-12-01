@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "isocert"
 version = "0.1.0"
-description = "Certain answers to mixture-adsorption screening queries over tabulated pure-gas isotherms"
+description = "Certified IAST selectivity intervals and threshold checks from tabulated pure-gas isotherms"
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{name = "Zijia Wang"}, {name = "Haoliang Hong"}, {name = "Xuhui Li"}, {name = "Jingyang Bai"}, {name = "Binjian Nie"}]

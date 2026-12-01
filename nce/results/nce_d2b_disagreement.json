@@ -1,0 +1,160 @@
+{
+ "common_points": 2130,
+ "common_pubs": 102,
+ "C2_empty_points": 329,
+ "C2_empty_pubs": 16,
+ "all_points": 2512,
+ "common|C_L k10": {
+  "checks": 12780,
+  "scored": 12309,
+  "no_interval": 0,
+  "near": 471,
+  "decided": 9899,
+  "decided_frac": 0.8042083028678203,
+  "false_yes": 294,
+  "false_no": 153,
+  "error_among_decided": 0.04515607637135064,
+  "error_ci95_pub": [
+   0.031025056410046447,
+   0.061048136330913806
+  ]
+ },
+ "common|C_L k1000": {
+  "checks": 12780,
+  "scored": 12309,
+  "no_interval": 0,
+  "near": 471,
+  "decided": 7573,
+  "decided_frac": 0.6152408806564302,
+  "false_yes": 197,
+  "false_no": 95,
+  "error_among_decided": 0.03855803512478542,
+  "error_ci95_pub": [
+   0.02397874742170187,
+   0.05492677187075936
+  ]
+ },
+ "common|C_2": {
+  "checks": 12780,
+  "scored": 12309,
+  "no_interval": 0,
+  "near": 471,
+  "decided": 10257,
+  "decided_frac": 0.8332927126492811,
+  "false_yes": 345,
+  "false_no": 185,
+  "error_among_decided": 0.05167202885834064,
+  "error_ci95_pub": [
+   0.03659034834622363,
+   0.06773202257119167
+  ]
+ },
+ "common|ensemble": {
+  "checks": 12780,
+  "scored": 12309,
+  "no_interval": 0,
+  "near": 471,
+  "decided": 11495,
+  "decided_frac": 0.9338695263628239,
+  "false_yes": 541,
+  "false_no": 282,
+  "error_among_decided": 0.07159634623749456,
+  "error_ci95_pub": [
+   0.05325228462812356,
+   0.09263896671511515
+  ]
+ },
+ "common|best fit": {
+  "checks": 12780,
+  "scored": 12309,
+  "no_interval": 0,
+  "near": 471,
+  "decided": 12309,
+  "decided_frac": 1.0,
+  "false_yes": 765,
+  "false_no": 409,
+  "error_among_decided": 0.09537736615484604,
+  "error_ci95_pub": [
+   0.07687865368963723,
+   0.11701155778259476
+  ]
+ },
+ "disagreement": {
+  "both_decide": 10121,
+  "both_wrong": 461,
+  "CL_wrong_both": 461,
+  "C2_wrong_both": 461,
+  "C2_decides_CL_abstains": 418,
+  "C2_wrong_there": 97,
+  "C2_wrong_there_ext": 78,
+  "C2_decides_CL_abstains_ext": 263
+ },
+ "d1_wrong_by_family_all990": {
+  "C_L": {
+   "Langmuir": {
+    "checks": 616,
+    "wrong": 0
+   },
+   "Sips": {
+    "checks": 844,
+    "wrong": 10
+   },
+   "DSL": {
+    "wrong": 44,
+    "checks": 900
+   },
+   "Toth": {
+    "checks": 840,
+    "wrong": 6
+   },
+   "UNILAN": {
+    "checks": 760,
+    "wrong": 2
+   }
+  },
+  "C_2": {
+   "Langmuir": {
+    "checks": 616,
+    "wrong": 0
+   },
+   "Sips": {
+    "checks": 780,
+    "wrong": 9
+   },
+   "DSL": {
+    "wrong": 46,
+    "checks": 900
+   },
+   "Toth": {
+    "checks": 792,
+    "wrong": 7
+   },
+   "UNILAN": {
+    "wrong": 7,
+    "checks": 744
+   }
+  },
+  "ensemble": {
+   "Langmuir": {
+    "wrong": 1,
+    "checks": 616
+   },
+   "Sips": {
+    "wrong": 0,
+    "checks": 844
+   },
+   "DSL": {
+    "wrong": 39,
+    "checks": 900
+   },
+   "Toth": {
+    "checks": 840,
+    "wrong": 1
+   },
+   "UNILAN": {
+    "checks": 760,
+    "wrong": 3
+   }
+  }
+ }
+}

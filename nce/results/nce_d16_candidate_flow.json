@@ -1,0 +1,134 @@
+{
+ "flow": {
+  "Carbon Dioxide/Nitrogen": {
+   "matched": 538,
+   "not_admitted": 345,
+   "admitted": 193,
+   "evaluated": 185,
+   "finite_CL_hinge_degenerate": 5,
+   "CL_degenerate": 3
+  },
+  "Carbon Dioxide/Methane": {
+   "matched": 695,
+   "not_admitted": 285,
+   "admitted": 410,
+   "evaluated": 404,
+   "CL_degenerate": 4,
+   "finite_CL_hinge_degenerate": 1,
+   "empty_numerical": 1
+  },
+  "Methane/Nitrogen": {
+   "matched": 340,
+   "not_admitted": 132,
+   "admitted": 208,
+   "evaluated": 202,
+   "CL_degenerate": 6
+  },
+  "Ethene/Ethane": {
+   "matched": 118,
+   "not_admitted": 37,
+   "admitted": 81,
+   "evaluated": 81
+  },
+  "Propene/N-propane": {
+   "matched": 67,
+   "not_admitted": 35,
+   "admitted": 32,
+   "evaluated": 31,
+   "CL_degenerate": 1
+  },
+  "Carbon Dioxide/Hydrogen": {
+   "matched": 120,
+   "not_admitted": 94,
+   "admitted": 26,
+   "evaluated": 25,
+   "finite_CL_hinge_degenerate": 1
+  },
+  "Acetylene/Ethene": {
+   "matched": 45,
+   "not_admitted": 12,
+   "admitted": 33,
+   "evaluated": 33
+  },
+  "Acetylene/Carbon Dioxide": {
+   "matched": 36,
+   "admitted": 29,
+   "evaluated": 29,
+   "not_admitted": 7
+  },
+  "Xenon/Krypton": {
+   "matched": 16,
+   "not_admitted": 10,
+   "admitted": 6,
+   "evaluated": 6
+  },
+  "Ethane/Methane": {
+   "matched": 89,
+   "admitted": 49,
+   "evaluated": 49,
+   "not_admitted": 40
+  },
+  "Oxygen/Nitrogen": {
+   "matched": 76,
+   "not_admitted": 29,
+   "admitted": 47,
+   "evaluated": 47
+  },
+  "Carbon Dioxide/Carbon monoxide": {
+   "matched": 66,
+   "not_admitted": 34,
+   "admitted": 32,
+   "evaluated": 32
+  }
+ },
+ "extra_by_pair": {
+  "Carbon Dioxide/Nitrogen": 5,
+  "Carbon Dioxide/Methane": 1,
+  "Carbon Dioxide/Hydrogen": 1
+ },
+ "with_extra": {
+  "dsl": {
+   "certified": 53,
+   "reversible": 395,
+   "forced_opposite": 47,
+   "leaders_changed": 4,
+   "gas_pairs": 11
+  },
+  "lo": {
+   "reversible": 423,
+   "certified": 72,
+   "leaders_changed": 1,
+   "gas_pairs": 11
+  },
+  "mid": {
+   "reversible": 452,
+   "certified": 43,
+   "leaders_changed": 7,
+   "gas_pairs": 11
+  }
+ },
+ "primary": {
+  "dsl": {
+   "certified": 53,
+   "reversible": 397,
+   "forced_opposite": 45
+  },
+  "lo": {
+   "reversible": 422,
+   "certified": 73
+  },
+  "mid": {
+   "reversible": 451,
+   "certified": 44
+  }
+ },
+ "co2n2": {
+  "matched": 538,
+  "not_admitted": 345,
+  "admitted": 193,
+  "evaluated": 185,
+  "finite_CL_hinge_degenerate": 5,
+  "CL_degenerate": 3,
+  "in_top10_screen": 10
+ }
+}

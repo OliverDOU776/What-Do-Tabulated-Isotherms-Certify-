@@ -1,0 +1,52 @@
+{
+ "n_scorable": 1043,
+ "fullrecord_frozen": {
+  "decided": 543,
+  "wrong": 119,
+  "share": 21.9
+ },
+ "fullrecord_frozen_status": {
+  "undetermined": 500,
+  "yes": 225,
+  "no": 318
+ },
+ "Mstar": {
+  "decided": 446,
+  "wrong": 89,
+  "share": 20.0
+ },
+ "Full_fixed": {
+  "decided": 518,
+  "wrong": 103,
+  "share": 19.9
+ },
+ "without_top3_wrong_pubs": {
+  "pubs_removed": [
+   "10.1007/s10450-007-9101-x",
+   "10.1021/je700183y",
+   "10.1016/j.micromeso.2014.08.022"
+  ],
+  "n_scorable": 869,
+  "Mstar": {
+   "decided": 368,
+   "wrong": 44,
+   "share": 12.0
+  },
+  "fullrecord_frozen": {
+   "decided": 441,
+   "wrong": 46,
+   "share": 10.4
+  },
+  "Full_fixed": {
+   "decided": 444,
+   "wrong": 51,
+   "share": 11.5
+  }
+ },
+ "Mstar_vs_fullrecord_frozen": {
+  "yes|yes": 161,
+  "no|no": 254,
+  "no|undetermined": 25,
+  "yes|undetermined": 6
+ }
+}

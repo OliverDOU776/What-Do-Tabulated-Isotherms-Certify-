@@ -1,0 +1,361 @@
+{
+ "per_pair": {
+  "Carbon Dioxide/Methane": {
+   "n_in": 176,
+   "n_ext": 355,
+   "dois_in": 24,
+   "dois_ext": 33,
+   "cov10_in": 0.6931818181818182,
+   "cov10_ext": 0.5352112676056338,
+   "cov1000_in": 0.8920454545454546,
+   "cov1000_ext": 0.676056338028169
+  },
+  "Methane/Nitrogen": {
+   "n_in": 192,
+   "n_ext": 328,
+   "dois_in": 13,
+   "dois_ext": 24,
+   "cov10_in": 0.7864583333333334,
+   "cov10_ext": 0.6951219512195121,
+   "cov1000_in": 0.9479166666666666,
+   "cov1000_ext": 0.8567073170731707
+  },
+  "Carbon Dioxide/Nitrogen": {
+   "n_in": 23,
+   "n_ext": 244,
+   "dois_in": 6,
+   "dois_ext": 22,
+   "cov10_in": 0.782608695652174,
+   "cov10_ext": 0.46311475409836067,
+   "cov1000_in": 0.9565217391304348,
+   "cov1000_ext": 0.5614754098360656
+  },
+  "Carbon Dioxide/Ethene": {
+   "n_in": 100,
+   "n_ext": 57,
+   "dois_in": 3,
+   "dois_ext": 4,
+   "cov10_in": 0.92,
+   "cov10_ext": 0.8771929824561403,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 1.0
+  },
+  "N-propane/Ethene": {
+   "n_in": 40,
+   "n_ext": 98,
+   "dois_in": 1,
+   "dois_ext": 2,
+   "cov10_in": 0.7,
+   "cov10_ext": 0.4387755102040816,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 0.8367346938775511
+  },
+  "Ethane/Methane": {
+   "n_in": 53,
+   "n_ext": 79,
+   "dois_in": 7,
+   "dois_ext": 11,
+   "cov10_in": 0.8679245283018868,
+   "cov10_ext": 0.46835443037974683,
+   "cov1000_in": 0.9245283018867925,
+   "cov1000_ext": 0.5822784810126582
+  },
+  "Oxygen/Nitrogen": {
+   "n_in": 60,
+   "n_ext": 31,
+   "dois_in": 4,
+   "dois_ext": 3,
+   "cov10_in": 0.6333333333333333,
+   "cov10_ext": 0.3225806451612903,
+   "cov1000_in": 0.85,
+   "cov1000_ext": 0.3225806451612903
+  },
+  "Propene/Ethene": {
+   "n_in": 24,
+   "n_ext": 67,
+   "dois_in": 3,
+   "dois_ext": 5,
+   "cov10_in": 0.20833333333333334,
+   "cov10_ext": 0.373134328358209,
+   "cov1000_in": 0.2916666666666667,
+   "cov1000_ext": 0.43283582089552236
+  },
+  "Carbon Dioxide/N-propane": {
+   "n_in": 31,
+   "n_ext": 49,
+   "dois_in": 2,
+   "dois_ext": 2,
+   "cov10_in": 0.7741935483870968,
+   "cov10_ext": 0.5102040816326531,
+   "cov1000_in": 0.9032258064516129,
+   "cov1000_ext": 1.0
+  },
+  "Ethene/Methane": {
+   "n_in": 17,
+   "n_ext": 46,
+   "dois_in": 3,
+   "dois_ext": 4,
+   "cov10_in": 0.7058823529411765,
+   "cov10_ext": 0.30434782608695654,
+   "cov1000_in": 0.9411764705882353,
+   "cov1000_ext": 0.41304347826086957
+  },
+  "Carbon Dioxide/Propene": {
+   "n_in": 30,
+   "n_ext": 32,
+   "dois_in": 2,
+   "dois_ext": 2,
+   "cov10_in": 0.0,
+   "cov10_ext": 0.03125,
+   "cov1000_in": 0.1,
+   "cov1000_ext": 0.0625
+  },
+  "Ethene/Ethane": {
+   "n_in": 23,
+   "n_ext": 27,
+   "dois_in": 4,
+   "dois_ext": 9,
+   "cov10_in": 0.8260869565217391,
+   "cov10_ext": 0.5555555555555556,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 0.8888888888888888
+  },
+  "Propene/N-propane": {
+   "n_in": 9,
+   "n_ext": 36,
+   "dois_in": 1,
+   "dois_ext": 6,
+   "cov10_in": 0.0,
+   "cov10_ext": 0.6944444444444444,
+   "cov1000_in": 0.3333333333333333,
+   "cov1000_ext": 0.7222222222222222
+  },
+  "Methane/Hydrogen": {
+   "n_in": 0,
+   "n_ext": 40,
+   "dois_in": 0,
+   "dois_ext": 2,
+   "cov10_in": null,
+   "cov10_ext": 0.65,
+   "cov1000_in": null,
+   "cov1000_ext": 0.7
+  },
+  "Carbon Dioxide/Carbon monoxide": {
+   "n_in": 4,
+   "n_ext": 32,
+   "dois_in": 1,
+   "dois_ext": 4,
+   "cov10_in": 0.25,
+   "cov10_ext": 0.46875,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 0.59375
+  },
+  "Carbon monoxide/Nitrogen": {
+   "n_in": 0,
+   "n_ext": 31,
+   "dois_in": 0,
+   "dois_ext": 3,
+   "cov10_in": null,
+   "cov10_ext": 0.45161290322580644,
+   "cov1000_in": null,
+   "cov1000_ext": 0.45161290322580644
+  },
+  "N-propane/Methane": {
+   "n_in": 0,
+   "n_ext": 28,
+   "dois_in": 0,
+   "dois_ext": 3,
+   "cov10_in": null,
+   "cov10_ext": 0.6428571428571429,
+   "cov1000_in": null,
+   "cov1000_ext": 0.6428571428571429
+  },
+  "N-propane/Ethane": {
+   "n_in": 1,
+   "n_ext": 22,
+   "dois_in": 1,
+   "dois_ext": 2,
+   "cov10_in": 0.0,
+   "cov10_ext": 0.5454545454545454,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 0.7272727272727273
+  },
+  "Carbon Dioxide/Hydrogen": {
+   "n_in": 2,
+   "n_ext": 18,
+   "dois_in": 1,
+   "dois_ext": 2,
+   "cov10_in": 1.0,
+   "cov10_ext": 0.8888888888888888,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 0.9444444444444444
+  },
+  "Ethene/Hydrogen": {
+   "n_in": 0,
+   "n_ext": 20,
+   "dois_in": 0,
+   "dois_ext": 1,
+   "cov10_in": null,
+   "cov10_ext": 0.2,
+   "cov1000_in": null,
+   "cov1000_ext": 0.2
+  },
+  "Nitrogen/Hydrogen": {
+   "n_in": 7,
+   "n_ext": 11,
+   "dois_in": 1,
+   "dois_ext": 1,
+   "cov10_in": 1.0,
+   "cov10_ext": 0.7272727272727273,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 1.0
+  },
+  "Methane/Carbon monoxide": {
+   "n_in": 6,
+   "n_ext": 8,
+   "dois_in": 2,
+   "dois_ext": 2,
+   "cov10_in": 1.0,
+   "cov10_ext": 0.75,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 0.875
+  },
+  "Carbon monoxide/Hydrogen": {
+   "n_in": 0,
+   "n_ext": 10,
+   "dois_in": 0,
+   "dois_ext": 1,
+   "cov10_in": null,
+   "cov10_ext": 0.0,
+   "cov1000_in": null,
+   "cov1000_ext": 0.0
+  },
+  "Propene/Ethane": {
+   "n_in": 7,
+   "n_ext": 1,
+   "dois_in": 1,
+   "dois_ext": 1,
+   "cov10_in": 1.0,
+   "cov10_ext": 0.0,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 1.0
+  },
+  "Carbon monoxide/Oxygen": {
+   "n_in": 0,
+   "n_ext": 7,
+   "dois_in": 0,
+   "dois_ext": 1,
+   "cov10_in": null,
+   "cov10_ext": 0.8571428571428571,
+   "cov1000_in": null,
+   "cov1000_ext": 1.0
+  },
+  "Argon/Oxygen": {
+   "n_in": 6,
+   "n_ext": 0,
+   "dois_in": 1,
+   "dois_ext": 0,
+   "cov10_in": 1.0,
+   "cov10_ext": null,
+   "cov1000_in": 1.0,
+   "cov1000_ext": null
+  },
+  "Krypton/Argon": {
+   "n_in": 5,
+   "n_ext": 1,
+   "dois_in": 1,
+   "dois_ext": 1,
+   "cov10_in": 1.0,
+   "cov10_ext": 1.0,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 1.0
+  },
+  "Krypton/Oxygen": {
+   "n_in": 5,
+   "n_ext": 1,
+   "dois_in": 1,
+   "dois_ext": 1,
+   "cov10_in": 1.0,
+   "cov10_ext": 1.0,
+   "cov1000_in": 1.0,
+   "cov1000_ext": 1.0
+  },
+  "Carbon Dioxide/Oxygen": {
+   "n_in": 0,
+   "n_ext": 5,
+   "dois_in": 0,
+   "dois_ext": 1,
+   "cov10_in": null,
+   "cov10_ext": 0.6,
+   "cov1000_in": null,
+   "cov1000_ext": 0.6
+  },
+  "Xenon/Krypton": {
+   "n_in": 2,
+   "n_ext": 0,
+   "dois_in": 1,
+   "dois_ext": 0,
+   "cov10_in": 1.0,
+   "cov10_ext": null,
+   "cov1000_in": 1.0,
+   "cov1000_ext": null
+  },
+  "Xenon/Argon": {
+   "n_in": 0,
+   "n_ext": 2,
+   "dois_in": 0,
+   "dois_ext": 1,
+   "cov10_in": null,
+   "cov10_ext": 1.0,
+   "cov1000_in": null,
+   "cov1000_ext": 1.0
+  },
+  "Xenon/Oxygen": {
+   "n_in": 0,
+   "n_ext": 2,
+   "dois_in": 0,
+   "dois_ext": 1,
+   "cov10_in": null,
+   "cov10_ext": 1.0,
+   "cov1000_in": null,
+   "cov1000_ext": 1.0
+  },
+  "Acetylene/Methane": {
+   "n_in": 0,
+   "n_ext": 1,
+   "dois_in": 0,
+   "dois_ext": 1,
+   "cov10_in": null,
+   "cov10_ext": 1.0,
+   "cov1000_in": null,
+   "cov1000_ext": 1.0
+  }
+ },
+ "kept": [
+  "Carbon Dioxide/Methane",
+  "Methane/Nitrogen",
+  "Carbon Dioxide/Nitrogen",
+  "Carbon Dioxide/Ethene",
+  "N-propane/Ethene",
+  "Ethane/Methane",
+  "Oxygen/Nitrogen",
+  "Propene/Ethene",
+  "Carbon Dioxide/N-propane",
+  "Carbon Dioxide/Propene",
+  "Ethene/Ethane"
+ ],
+ "pooled_gap_st10": {
+  "est": 0.15715685341621177,
+  "ci": [
+   0.07138487238447991,
+   0.24884249568028244
+  ]
+ },
+ "pooled_gap_st1000": {
+  "est": 0.155627270306167,
+  "ci": [
+   0.09251224111084876,
+   0.22427206177224002
+  ]
+ }
+}

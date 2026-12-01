@@ -1,0 +1,144 @@
+{
+ "n_points": 19914,
+ "categories": {
+  "unstated": 903,
+  "excess": 145,
+  "absolute": 23
+ },
+ "by_category_regime": {
+  "absolute|Pmax<=10": {
+   "points": 99,
+   "isotherms": 8,
+   "cov": 0.9191919191919192
+  },
+  "absolute|Pmax>10": {
+   "points": 611,
+   "isotherms": 15,
+   "cov": 0.9983633387888707
+  },
+  "excess|Pmax<=10": {
+   "points": 633,
+   "isotherms": 23,
+   "cov": 0.8120063191153238
+  },
+  "excess|Pmax>10": {
+   "points": 2242,
+   "isotherms": 122,
+   "cov": 0.5535236396074933
+  },
+  "unstated|Pmax<=10": {
+   "points": 11670,
+   "isotherms": 576,
+   "cov": 0.9793487574978578
+  },
+  "unstated|Pmax>10": {
+   "points": 4659,
+   "isotherms": 327,
+   "cov": 0.9598626314659798
+  }
+ },
+ "by_hidden_pressure": {
+  "0-1": {
+   "points": 10940,
+   "isotherms": 574,
+   "cov": 0.9680073126142597
+  },
+  "1-3": {
+   "points": 1165,
+   "isotherms": 281,
+   "cov": 0.9776824034334763
+  },
+  "3-10": {
+   "points": 2300,
+   "isotherms": 443,
+   "cov": 0.9769565217391304
+  },
+  "10-30": {
+   "points": 3111,
+   "isotherms": 397,
+   "cov": 0.8592092574734812
+  },
+  "30-100": {
+   "points": 2028,
+   "isotherms": 247,
+   "cov": 0.7080867850098619
+  },
+  "100-1e+09": {
+   "points": 370,
+   "isotherms": 56,
+   "cov": 0.7351351351351352
+  }
+ },
+ "by_hidden_pressure_category": {
+  "excess|0-1": {
+   "points": 574,
+   "isotherms": 23,
+   "cov": 0.8118466898954704
+  },
+  "excess|1-3": {
+   "points": 81,
+   "isotherms": 27,
+   "cov": 0.8641975308641975
+  },
+  "excess|3-10": {
+   "points": 390,
+   "isotherms": 116,
+   "cov": 0.9923076923076923
+  },
+  "excess|10-30": {
+   "points": 930,
+   "isotherms": 116,
+   "cov": 0.5913978494623656
+  },
+  "excess|30-100": {
+   "points": 829,
+   "isotherms": 93,
+   "cov": 0.33172496984318456
+  },
+  "excess|100-1e+09": {
+   "points": 71,
+   "isotherms": 7,
+   "cov": 0.09859154929577464
+  },
+  "absolute|0-1": {
+   "points": 51,
+   "isotherms": 4,
+   "cov": 0.8431372549019608
+  },
+  "absolute|1-3": {
+   "points": 39,
+   "isotherms": 7,
+   "cov": 1.0
+  },
+  "absolute|3-10": {
+   "points": 142,
+   "isotherms": 17,
+   "cov": 0.9929577464788732
+  },
+  "absolute|10-30": {
+   "points": 202,
+   "isotherms": 12,
+   "cov": 1.0
+  },
+  "absolute|30-100": {
+   "points": 259,
+   "isotherms": 10,
+   "cov": 1.0
+  },
+  "absolute|100-1e+09": {
+   "points": 17,
+   "isotherms": 1,
+   "cov": 1.0
+  }
+ },
+ "check_low": {
+  "points": 12402,
+  "isotherms": 607,
+  "cov": 0.9703273665537816
+ },
+ "check_high": {
+  "points": 7512,
+  "isotherms": 464,
+  "cov": 0.8417199148029819
+ }
+}

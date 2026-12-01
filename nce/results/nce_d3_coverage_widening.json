@@ -1,0 +1,30 @@
+{
+ "Pmax<=10": {
+  "C_L widened": 0.9703273665537816,
+  "C_L unwidened": 0.9630704725044348,
+  "relative e at hidden points (median)": 0.01915148272252626,
+  "C_h widened": 0.9890340267698758,
+  "C_h unwidened": 0.9844379938719562,
+  "ensemble widened": 0.6203838090630543,
+  "ensemble unwidened": 0.521528785679729,
+  "best fit within e": 0.19577487502015803,
+  "records": 607,
+  "hidden_points_total": 13929,
+  "points_in_1_10": 12402,
+  "points_beyond_10": 1527
+ },
+ "Pmax>10": {
+  "C_L widened": 0.8417199148029819,
+  "C_L unwidened": 0.818024494142705,
+  "relative e at hidden points (median)": 0.016149788559650526,
+  "C_h widened": 0.9864217252396166,
+  "C_h unwidened": 0.9845580404685836,
+  "ensemble widened": 0.4921458998935037,
+  "ensemble unwidened": 0.3793929712460064,
+  "best fit within e": 0.18463791267305643,
+  "records": 464,
+  "hidden_points_total": 8609,
+  "points_in_1_10": 7512,
+  "points_beyond_10": 1097
+ }
+}

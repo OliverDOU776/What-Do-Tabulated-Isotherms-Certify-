@@ -1,0 +1,40 @@
+{
+ "H3_alt": {
+  "n": 92,
+  "LS1_med": 0.9653672463917857,
+  "LW1_med": 1.0
+ },
+ "H3_as_run_share_S_narrower": 0.8152173913043478,
+ "H1_low_by_class": {
+  "Carbon Dioxide|ambient": {
+   "isotherms": 134,
+   "points": 1799,
+   "cov": 0.9822123401889938,
+   "papers": 16
+  },
+  "Methane|ambient": {
+   "isotherms": 24,
+   "points": 282,
+   "cov": 0.9822695035460993,
+   "papers": 5
+  },
+  "Nitrogen|ambient": {
+   "isotherms": 23,
+   "points": 284,
+   "cov": 0.9471830985915493,
+   "papers": 4
+  },
+  "Nitrogen|cryogenic": {
+   "isotherms": 28,
+   "points": 576,
+   "cov": 0.9722222222222222,
+   "papers": 5
+  },
+  "ambient": {
+   "isotherms": 181,
+   "points": 2365,
+   "cov": 0.9780126849894292,
+   "papers": 16
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "published_1": "MCM-41-aminopyridine",
+ "published_1_admitted": false,
+ "published_1_certified_first": false,
+ "n_top10_admitted": 4,
+ "adjacent": [
+  {
+   "upper": "MCM-41-aminopyridine",
+   "lower": "MCM-41-methylaminopyridine",
+   "status": "undecidable(inadmissible/missing)"
+  },
+  {
+   "upper": "MCM-41-methylaminopyridine",
+   "lower": "MOF-1M'-Li",
+   "status": "undecidable(inadmissible/missing)"
+  },
+  {
+   "upper": "MOF-1M'-Li",
+   "lower": "TPA-Activated at 90C",
+   "status": "reversible"
+  },
+  {
+   "upper": "TPA-Activated at 90C",
+   "lower": "MIL-53(Fe)",
+   "status": "undecidable(inadmissible/missing)"
+  },
+  {
+   "upper": "MIL-53(Fe)",
+   "lower": "TPA-Activated at 180C",
+   "status": "undecidable(inadmissible/missing)"
+  },
+  {
+   "upper": "TPA-Activated at 180C",
+   "lower": "CMS KP 407",
+   "status": "reversible"
+  },
+  {
+   "upper": "CMS KP 407",
+   "lower": "Amino-MIL-53(Al)",
+   "status": "undecidable(inadmissible/missing)"
+  },
+  {
+   "upper": "Amino-MIL-53(Al)",
+   "lower": "MIL-53",
+   "status": "undecidable(inadmissible/missing)"
+  },
+  {
+   "upper": "MIL-53",
+   "lower": "Cu(BDC) (60mL DMF 100W Microwave)",
+   "status": "undecidable(inadmissible/missing)"
+  }
+ ],
+ "n_adjacent_reversible": 2,
+ "admitted_top10_pairs": [
+  {
+   "upper": "MOF-1M'-Li",
+   "lower": "TPA-Activated at 90C",
+   "reversible": true
+  },
+  {
+   "upper": "MOF-1M'-Li",
+   "lower": "TPA-Activated at 180C",
+   "reversible": true
+  },
+  {
+   "upper": "MOF-1M'-Li",
+   "lower": "CMS KP 407",
+   "reversible": true
+  },
+  {
+   "upper": "TPA-Activated at 90C",
+   "lower": "TPA-Activated at 180C",
+   "reversible": true
+  },
+  {
+   "upper": "TPA-Activated at 90C",
+   "lower": "CMS KP 407",
+   "reversible": true
+  },
+  {
+   "upper": "TPA-Activated at 180C",
+   "lower": "CMS KP 407",
+   "reversible": true
+  }
+ ],
+ "n_admitted_pairs_reversible": 6,
+ "possible_first_among_admitted_top20": [
+  "MOF-1M'-Li",
+  "TPA-Activated at 90C",
+  "TPA-Activated at 180C",
+  "CMS KP 407"
+ ],
+ "criterion_i": false,
+ "criterion_ii": true,
+ "criterion_ii_reason": "published #1 inadmissible (outside the Langmuir-site class at 3%)",
+ "gate_pass_registered": true,
+ "R5_henry_no1_at_1bar": {
+  "base": {
+   "cms_S1bar_up": 33.884213204921444,
+   "certified_better": [
+    "310 \u03bcm NaX laminate",
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite LS-Ca-KFI",
+    "Zeolite NaX",
+    "binderless 5A zeolite"
+   ],
+   "n": 8
+  },
+  "k100": {
+   "cms_S1bar_up": 42.87289234285882,
+   "certified_better": [
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite LS-Ca-KFI",
+    "binderless 5A zeolite"
+   ],
+   "n": 6
+  },
+  "k1000": {
+   "cms_S1bar_up": 56.73498916578883,
+   "certified_better": [
+    "Rho-ZMOF",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite LS-Ca-KFI"
+   ],
+   "n": 4
+  },
+  "m2": {
+   "cms_S1bar_up": 24.91156195518827,
+   "certified_better": [
+    "310 \u03bcm NaX laminate",
+    "Cu(1,3-BDC)(H2O)",
+    "MOF-1M'-Li",
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite LS-Ca-KFI",
+    "Zeolite NaX",
+    "binderless 5A zeolite"
+   ],
+   "n": 10
+  }
+ }
+}

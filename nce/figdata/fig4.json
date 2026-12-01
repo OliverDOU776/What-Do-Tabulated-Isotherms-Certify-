@@ -1,0 +1,365 @@
+{
+ "screen": {
+  "reference": "Iacomi & Llewellyn, Chem. Mater. 32, 982 (2020)",
+  "pair": "CO2/CH4",
+  "T_window": [
+   293,
+   313
+  ],
+  "swing_bar": [
+   1,
+   5
+  ],
+  "score": "PSA = (K_CO2/K_CH4) x (WC_CO2/WC_CH4), WC = q(5 bar) - q(1 bar); Henry constants held at the authors' fitted values"
+ },
+ "top10": [
+  {
+   "rank": 1,
+   "material": "MCM-41-aminopyridine",
+   "PSA_published": 7814.52395539616,
+   "SH_published": 40.181089958878005,
+   "WC_co2": 0.16577442503756956,
+   "WC_ch4": 0.0008523868022333268,
+   "in_class": false,
+   "class_interval_witnessed": null,
+   "class_free_interval_1pct": [
+    818.9183057657583,
+    Infinity
+   ],
+   "class_free_interval_2pct": [
+    291.87655088037235,
+    Infinity
+   ],
+   "in_window_interval_1pct": null,
+   "read_outside_window": true,
+   "class_status": "outside_class",
+   "class_free_evaluable": true
+  },
+  {
+   "rank": 2,
+   "material": "MCM-41-methylaminopyridine",
+   "PSA_published": 1696.912533326006,
+   "SH_published": 60.11725246359396,
+   "WC_co2": 0.5506878922568403,
+   "WC_ch4": 0.019509457557344057,
+   "in_class": false,
+   "class_interval_witnessed": null,
+   "class_free_interval_1pct": [
+    647.9295130818235,
+    18368.782219135697
+   ],
+   "class_free_interval_2pct": [
+    466.53157017626194,
+    Infinity
+   ],
+   "in_window_interval_1pct": null,
+   "read_outside_window": true,
+   "class_status": "outside_class",
+   "class_free_evaluable": true
+  },
+  {
+   "rank": 3,
+   "material": "MOF-1M'-Li",
+   "PSA_published": 1332.2004124500916,
+   "SH_published": 440.3279475399162,
+   "WC_co2": 0.9186800310880555,
+   "WC_ch4": 0.30364837659143457,
+   "in_class": true,
+   "class_interval_witnessed": [
+    770.5982797959254,
+    1884.3795878813576
+   ],
+   "class_free_interval_1pct": [
+    462.6032758287088,
+    4316.444315033303
+   ],
+   "class_free_interval_2pct": [
+    391.3981646261248,
+    5439.753195487938
+   ],
+   "in_window_interval_1pct": [
+    462.6032758287088,
+    4316.444315033303
+   ],
+   "read_outside_window": false,
+   "class_status": "in_class",
+   "class_free_evaluable": true
+  },
+  {
+   "rank": 4,
+   "material": "TPA-Activated at 90C",
+   "PSA_published": 1228.9023571856962,
+   "SH_published": 498.1627021511388,
+   "WC_co2": 0.6528972751322268,
+   "WC_ch4": 0.26466632511946436,
+   "in_class": true,
+   "class_interval_witnessed": [
+    713.0230708263184,
+    1932.500436213533
+   ],
+   "class_free_interval_1pct": [
+    534.1520665941028,
+    2239.2360133131974
+   ],
+   "class_free_interval_2pct": [
+    444.85212031884885,
+    2543.225666594201
+   ],
+   "in_window_interval_1pct": [
+    534.1520665941028,
+    2239.2360133131974
+   ],
+   "read_outside_window": false,
+   "class_status": "in_class",
+   "class_free_evaluable": true
+  },
+  {
+   "rank": 5,
+   "material": "MIL-53(Fe)",
+   "PSA_published": 1026.7275346285462,
+   "SH_published": 54.80437623323798,
+   "WC_co2": 1.3003683873432548,
+   "WC_ch4": 0.06941070141607875,
+   "in_class": false,
+   "class_interval_witnessed": null,
+   "class_free_interval_1pct": [
+    192.34770186043448,
+    Infinity
+   ],
+   "class_free_interval_2pct": [
+    139.20710978665238,
+    Infinity
+   ],
+   "in_window_interval_1pct": null,
+   "read_outside_window": true,
+   "class_status": "outside_class",
+   "class_free_evaluable": true
+  },
+  {
+   "rank": 6,
+   "material": "TPA-Activated at 180C",
+   "PSA_published": 690.7464790059161,
+   "SH_published": 149.1212452084492,
+   "WC_co2": 0.9196943118716197,
+   "WC_ch4": 0.19854746302116022,
+   "in_class": true,
+   "class_interval_witnessed": [
+    491.79399575750216,
+    1009.7991378132626
+   ],
+   "class_free_interval_1pct": [
+    243.12115649245396,
+    1067.2223852146183
+   ],
+   "class_free_interval_2pct": [
+    195.1824970715684,
+    1199.9242784005567
+   ],
+   "in_window_interval_1pct": [
+    243.12115649245396,
+    1067.2223852146183
+   ],
+   "read_outside_window": false,
+   "class_status": "in_class",
+   "class_free_evaluable": true
+  },
+  {
+   "rank": 7,
+   "material": "CMS KP 407",
+   "PSA_published": 598.3487802780479,
+   "SH_published": 564.259251622012,
+   "WC_co2": 1.1515027997342022,
+   "WC_ch4": 1.085898608695652,
+   "in_class": true,
+   "class_interval_witnessed": [
+    445.82366380199306,
+    1157.7358731829574
+   ],
+   "class_free_interval_1pct": [
+    432.9461872455818,
+    766.7462168922934
+   ],
+   "class_free_interval_2pct": [
+    383.32159296007177,
+    866.1842770255014
+   ],
+   "in_window_interval_1pct": [
+    432.9461872455818,
+    766.7462168922934
+   ],
+   "read_outside_window": false,
+   "class_status": "in_class",
+   "class_free_evaluable": true
+  },
+  {
+   "rank": 8,
+   "material": "Amino-MIL-53(Al)",
+   "PSA_published": 477.5382175950237,
+   "SH_published": 115.4559873938532,
+   "WC_co2": 0.40354457200586946,
+   "WC_ch4": 0.09756630003984224,
+   "in_class": false,
+   "class_interval_witnessed": null,
+   "class_free_interval_1pct": [
+    13.791960212773464,
+    Infinity
+   ],
+   "class_free_interval_2pct": [
+    0.0,
+    Infinity
+   ],
+   "in_window_interval_1pct": [
+    13.791960212773464,
+    Infinity
+   ],
+   "read_outside_window": false,
+   "class_status": "outside_class",
+   "class_free_evaluable": true
+  },
+  {
+   "rank": 9,
+   "material": "MIL-53",
+   "PSA_published": 461.56090186505946,
+   "SH_published": 61.700219011439344,
+   "WC_co2": 0.7771287418576932,
+   "WC_ch4": 0.1038844784706704,
+   "in_class": false,
+   "class_interval_witnessed": null,
+   "class_free_interval_1pct": null,
+   "class_free_interval_2pct": null,
+   "in_window_interval_1pct": null,
+   "read_outside_window": true,
+   "class_status": "outside_class",
+   "class_free_evaluable": false
+  },
+  {
+   "rank": 10,
+   "material": "Cu(BDC) (60mL DMF 100W Microwave)",
+   "PSA_published": 417.937346876649,
+   "SH_published": 28.441286728758136,
+   "WC_co2": 0.5607066242572455,
+   "WC_ch4": 0.03815695819096318,
+   "in_class": false,
+   "class_interval_witnessed": null,
+   "class_free_interval_1pct": null,
+   "class_free_interval_2pct": null,
+   "in_window_interval_1pct": null,
+   "read_outside_window": true,
+   "class_status": "record_missing",
+   "class_free_evaluable": false
+  }
+ ],
+ "adjacent": {
+  "prespecified_class_based": [
+   "undecidable(inadmissible/missing)",
+   "undecidable(inadmissible/missing)",
+   "reversible",
+   "undecidable(inadmissible/missing)",
+   "undecidable(inadmissible/missing)",
+   "reversible",
+   "undecidable(inadmissible/missing)",
+   "undecidable(inadmissible/missing)",
+   "undecidable(inadmissible/missing)"
+  ],
+  "class_free_1pct": [
+   "reversible",
+   "reversible",
+   "reversible",
+   "reversible",
+   "reversible",
+   "reversible",
+   "reversible",
+   "undecidable",
+   "undecidable"
+  ],
+  "in_window_1pct": [
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable"
+  ]
+ },
+ "first_ranked_CH4_record": {
+  "material": "MCM-41-aminopyridine",
+  "source": "dos Santos et al., PCCP 17, 11095 (2015), Fig. 6",
+  "p": [
+   1.92894,
+   3.85788,
+   5.83759,
+   7.66501,
+   9.49217,
+   13.299,
+   17.1056,
+   20.9627,
+   24.8192,
+   28.6753
+  ],
+  "q": [
+   0.000411,
+   0.000822,
+   0.001244,
+   0.001634,
+   0.010765,
+   0.022741,
+   0.047505,
+   0.085046,
+   0.154557,
+   0.243249
+  ],
+  "mmol_per_pixel": 0.006172839426952497,
+  "WC_ch4": 0.0008523868022333268,
+  "PSA_lower_one_pixel": 504.6949499162312,
+  "rank_range_one_pixel": [
+   1,
+   7
+  ]
+ },
+ "henry_first_at_1bar": {
+  "material": "CMS KP 407",
+  "SH_published": 564.259251622012,
+  "y_CO2": 0.5,
+  "P_bar": 1.0,
+  "certified_upper": {
+   "base": 33.884213204921444,
+   "k100": 42.87289234285882,
+   "k1000": 56.73498916578883,
+   "m2": 24.91156195518827
+  },
+  "beat_all": {
+   "base": [
+    "310 \u03bcm NaX laminate",
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite NaX"
+   ],
+   "k100": [
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C"
+   ],
+   "k1000": [
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C"
+   ],
+   "m2": [
+    "310 \u03bcm NaX laminate",
+    "Cu(1,3-BDC)(H2O)",
+    "MOF-1M'-Li",
+    "Rho-ZMOF",
+    "TBA-Activated at 180C",
+    "TPA-Activated at 180C",
+    "TPA-Activated at 90C",
+    "Zeolite NaX"
+   ]
+  },
+  "caveat": "source paper reports weak equilibrium separation and strong kinetic selectivity for this carbon molecular sieve"
+ }
+}

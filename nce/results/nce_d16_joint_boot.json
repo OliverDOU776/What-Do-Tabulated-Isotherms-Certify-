@@ -1,0 +1,20 @@
+{
+ "isodb": {
+  "records": 607,
+  "joint": 458,
+  "share": 0.7545304777594728,
+  "lo": 0.7066246056782335,
+  "hi": 0.8023275793175098,
+  "publications": 235,
+  "publications_all_joint": 148
+ },
+ "external": {
+  "records": 209,
+  "joint": 153,
+  "share": 0.7320574162679426,
+  "lo": 0.6033046622349982,
+  "hi": 0.8491896453858332,
+  "publications": 16,
+  "publications_all_joint": 5
+ }
+}

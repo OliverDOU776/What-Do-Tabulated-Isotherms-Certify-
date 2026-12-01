@@ -1,0 +1,79 @@
+{
+ "Carbon Dioxide/Methane": {
+  "n_pairs": 404,
+  "n_materials_hashkey": 347,
+  "possible_pairs": 33,
+  "possible_materials": 24,
+  "share_materials": 0.069164265129683
+ },
+ "Methane/Nitrogen": {
+  "n_pairs": 202,
+  "n_materials_hashkey": 156,
+  "possible_pairs": 38,
+  "possible_materials": 34,
+  "share_materials": 0.21794871794871795
+ },
+ "Carbon Dioxide/Nitrogen": {
+  "n_pairs": 185,
+  "n_materials_hashkey": 153,
+  "possible_pairs": 35,
+  "possible_materials": 25,
+  "share_materials": 0.16339869281045752
+ },
+ "Ethene/Ethane": {
+  "n_pairs": 81,
+  "n_materials_hashkey": 70,
+  "possible_pairs": 9,
+  "possible_materials": 9,
+  "share_materials": 0.12857142857142856
+ },
+ "Ethane/Methane": {
+  "n_pairs": 49,
+  "n_materials_hashkey": 43,
+  "possible_pairs": 1,
+  "possible_materials": 1,
+  "share_materials": 0.023255813953488372
+ },
+ "Oxygen/Nitrogen": {
+  "n_pairs": 47,
+  "n_materials_hashkey": 30,
+  "possible_pairs": 16,
+  "possible_materials": 13,
+  "share_materials": 0.43333333333333335
+ },
+ "Acetylene/Ethene": {
+  "n_pairs": 33,
+  "n_materials_hashkey": 30,
+  "possible_pairs": 7,
+  "possible_materials": 6,
+  "share_materials": 0.2
+ },
+ "Carbon Dioxide/Carbon monoxide": {
+  "n_pairs": 32,
+  "n_materials_hashkey": 23,
+  "possible_pairs": 6,
+  "possible_materials": 5,
+  "share_materials": 0.21739130434782608
+ },
+ "Propene/N-propane": {
+  "n_pairs": 31,
+  "n_materials_hashkey": 29,
+  "possible_pairs": 9,
+  "possible_materials": 9,
+  "share_materials": 0.3103448275862069
+ },
+ "Acetylene/Carbon Dioxide": {
+  "n_pairs": 29,
+  "n_materials_hashkey": 29,
+  "possible_pairs": 2,
+  "possible_materials": 2,
+  "share_materials": 0.06896551724137931
+ },
+ "Carbon Dioxide/Hydrogen": {
+  "n_pairs": 25,
+  "n_materials_hashkey": 23,
+  "possible_pairs": 3,
+  "possible_materials": 3,
+  "share_materials": 0.13043478260869565
+ }
+}

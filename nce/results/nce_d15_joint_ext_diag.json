@@ -1,0 +1,461 @@
+{
+ "summary": {
+  "n": 56,
+  "full_admitted": 25,
+  "eps_full_quantiles": [
+   0.013525406035274178,
+   0.086045726428641,
+   0.2571482639083033
+  ],
+  "by_study": [
+   [
+    "10.1021/acs.energyfuels.4c01368",
+    15
+   ],
+   [
+    "10.1021/acs.chemmater.4c01815",
+    12
+   ],
+   [
+    "10.1038/s41467-023-41227-4",
+    7
+   ],
+   [
+    "10.1038/s41467-025-63537-5",
+    6
+   ],
+   [
+    "10.1038/s41467-025-58426-w",
+    5
+   ],
+   [
+    "10.1038/s41467-025-66346-y",
+    3
+   ],
+   [
+    "10.1021/acs.jced.3c00401",
+    3
+   ],
+   [
+    "10.1021/acs.jced.3c00368",
+    2
+   ]
+  ],
+  "by_T": [
+   [
+    77,
+    21
+   ],
+   [
+    298,
+    15
+   ],
+   [
+    273,
+    6
+   ],
+   [
+    78,
+    4
+   ],
+   [
+    393,
+    2
+   ]
+  ]
+ },
+ "records": [
+  {
+   "filename": "10.1038/s41467-023-41227-4|r2kcha e-field pre-activated|Nitrogen|77|unstated",
+   "doi": "10.1038/s41467-023-41227-4",
+   "gas": "Nitrogen",
+   "T": 77.0,
+   "eps_full": 0.2961704264255707
+  },
+  {
+   "filename": "10.1038/s41467-023-41227-4|r2kcha|Nitrogen|77|unstated",
+   "doi": "10.1038/s41467-023-41227-4",
+   "gas": "Nitrogen",
+   "T": 77.0,
+   "eps_full": 0.3519001652813359
+  },
+  {
+   "filename": "10.1038/s41467-025-66346-y|zn2(datrz)2co3-200|Nitrogen|298|unstated",
+   "doi": "10.1038/s41467-025-66346-y",
+   "gas": "Nitrogen",
+   "T": 298.0,
+   "eps_full": 0.004515158893890343
+  },
+  {
+   "filename": "10.1038/s41467-025-66346-y|zn2(datrz)2co3-220|Nitrogen|298|unstated",
+   "doi": "10.1038/s41467-025-66346-y",
+   "gas": "Nitrogen",
+   "T": 298.0,
+   "eps_full": 0.02371770116256084
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 pellet|Carbon Dioxide|273|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Carbon Dioxide",
+   "T": 273.15,
+   "eps_full": 0.01641559955638439
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5|Nitrogen|78|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.51,
+   "eps_full": 0.2763823567861173
+  },
+  {
+   "filename": "10.1021/acs.jced.3c00401|lewatit vp oc 1065|Carbon Dioxide|393|unstated",
+   "doi": "10.1021/acs.jced.3c00401",
+   "gas": "Carbon Dioxide",
+   "T": 393.15,
+   "eps_full": 0.015529088638821176
+  },
+  {
+   "filename": "10.1021/acs.jced.3c00401|purolite a110|Carbon Dioxide|393|unstated",
+   "doi": "10.1021/acs.jced.3c00401",
+   "gas": "Carbon Dioxide",
+   "T": 393.15,
+   "eps_full": 0.007514358224633184
+  },
+  {
+   "filename": "10.1038/s41467-025-66346-y|zn2(datrz)2co3-180|Nitrogen|298|unstated",
+   "doi": "10.1038/s41467-025-66346-y",
+   "gas": "Nitrogen",
+   "T": 298.0,
+   "eps_full": 0.01683953223755204
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|2-amino-zif-7|Carbon Dioxide|298|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Carbon Dioxide",
+   "T": 298.0,
+   "eps_full": 0.10095230019224186
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|benzotriazole-zif-7|Carbon Dioxide|298|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Carbon Dioxide",
+   "T": 298.0,
+   "eps_full": 0.02097860401814726
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 ground powder|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.428,
+   "eps_full": 0.3069547910848334
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 pellet (cycling study, as synthesized)|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.312,
+   "eps_full": 0.3288138375236911
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 1|Nitrogen|78|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.584,
+   "eps_full": 0.3182399422318668
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 2|Nitrogen|78|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.618,
+   "eps_full": 0.30357274094506104
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 3|Nitrogen|78|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.672,
+   "eps_full": 0.3273624559138742
+  },
+  {
+   "filename": "10.1021/acs.jced.3c00401|purolite a110|Carbon Dioxide|353|unstated",
+   "doi": "10.1021/acs.jced.3c00401",
+   "gas": "Carbon Dioxide",
+   "T": 353.15,
+   "eps_full": 0.005650850704279308
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|2-amino-zif-7|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Nitrogen",
+   "T": 77.35,
+   "eps_full": 0.2012249496304337
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (10%)|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Nitrogen",
+   "T": 77.35,
+   "eps_full": 0.2545657450551641
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (6.5%)|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Nitrogen",
+   "T": 77.35,
+   "eps_full": 0.26536407442138843
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|benzotriazole-zif-7|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Nitrogen",
+   "T": 77.35,
+   "eps_full": 0.28239851627544604
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|zif-7|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Nitrogen",
+   "T": 77.35,
+   "eps_full": 0.26489582046772087
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 after h2o to 48% rh|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.406,
+   "eps_full": 0.32253696412083355
+  },
+  {
+   "filename": "10.1039/d5ta04831a|zif-8|Carbon Dioxide|299|unstated",
+   "doi": "10.1039/d5ta04831a",
+   "gas": "Carbon Dioxide",
+   "T": 299.0,
+   "eps_full": 0.007005316137035858
+  },
+  {
+   "filename": "10.5281/zenodo.18207966|k-uzm-9|Nitrogen|77|unstated",
+   "doi": "10.5281/zenodo.18207966",
+   "gas": "Nitrogen",
+   "T": 77.3,
+   "eps_full": 0.06665230330849002
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (24%)|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Nitrogen",
+   "T": 77.35,
+   "eps_full": 0.16661022730354422
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 after h2o to 77% rh|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.391,
+   "eps_full": 0.2315928662996394
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 pellet|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.43,
+   "eps_full": 0.3653287120555607
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (10%)|Carbon Dioxide|298|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Carbon Dioxide",
+   "T": 298.0,
+   "eps_full": 0.0891915281592776
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 3 after 90% rh air (40 \u00b0c, 14 days)|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.296,
+   "eps_full": 0.19949432599734915
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 4|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.326,
+   "eps_full": 0.3509318328395099
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 5 pellet (cycling study, postcyclic)|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.311,
+   "eps_full": 0.15104693336091857
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|zif-7|Carbon Dioxide|298|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Carbon Dioxide",
+   "T": 298.0,
+   "eps_full": 0.11719473002261785
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 3 after 75% rh air (40 \u00b0c, 14 days)|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.28,
+   "eps_full": 0.16461768777766544
+  },
+  {
+   "filename": "10.1021/acs.jced.3c00368|c569|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.jced.3c00368",
+   "gas": "Nitrogen",
+   "T": 77.35,
+   "eps_full": 0.23232070052135864
+  },
+  {
+   "filename": "10.1021/acs.jced.3c00368|c564|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.jced.3c00368",
+   "gas": "Nitrogen",
+   "T": 77.35,
+   "eps_full": 0.21008850379215355
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (24%)|Carbon Dioxide|298|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Carbon Dioxide",
+   "T": 298.0,
+   "eps_full": 0.05195005905054073
+  },
+  {
+   "filename": "10.1021/acs.chemmater.4c01815|5-aza-zif-7 (6.5%)|Carbon Dioxide|298|unstated",
+   "doi": "10.1021/acs.chemmater.4c01815",
+   "gas": "Carbon Dioxide",
+   "T": 298.0,
+   "eps_full": 0.11729900886454654
+  },
+  {
+   "filename": "10.1038/s41467-023-41227-4|zsm-25-na|Carbon Dioxide|294|unstated",
+   "doi": "10.1038/s41467-023-41227-4",
+   "gas": "Carbon Dioxide",
+   "T": 294.0,
+   "eps_full": 0.02216636918427613
+  },
+  {
+   "filename": "10.1021/acs.jpcc.2c06518|pristine mil-125-nh2(ti)|Carbon Dioxide|299|unstated",
+   "doi": "10.1021/acs.jpcc.2c06518",
+   "gas": "Carbon Dioxide",
+   "T": 299.0,
+   "eps_full": 0.0026242379121799424
+  },
+  {
+   "filename": "10.1038/s41467-025-58426-w|tamof1(syn)|Nitrogen|298|unstated",
+   "doi": "10.1038/s41467-025-58426-w",
+   "gas": "Nitrogen",
+   "T": 298.0,
+   "eps_full": 0.0018368103852922301
+  },
+  {
+   "filename": "10.5281/zenodo.13126536|tamof-4 run 2|Nitrogen|298|excess",
+   "doi": "10.1038/s41467-025-58426-w",
+   "gas": "Nitrogen",
+   "T": 298.15,
+   "eps_full": 0.002597063653318413
+  },
+  {
+   "filename": "10.5281/zenodo.13126536|tamof-4|Nitrogen|298|excess",
+   "doi": "10.1038/s41467-025-58426-w",
+   "gas": "Nitrogen",
+   "T": 298.15,
+   "eps_full": 0.0019717852777589094
+  },
+  {
+   "filename": "10.5281/zenodo.13126536|tamof-4|Nitrogen|303|excess",
+   "doi": "10.1038/s41467-025-58426-w",
+   "gas": "Nitrogen",
+   "T": 303.15,
+   "eps_full": 0.0029991775205284606
+  },
+  {
+   "filename": "10.5281/zenodo.13126536|tamof-4|Nitrogen|323|excess",
+   "doi": "10.1038/s41467-025-58426-w",
+   "gas": "Nitrogen",
+   "T": 323.15,
+   "eps_full": 0.004475250593243844
+  },
+  {
+   "filename": "10.1038/s41467-023-41227-4|zsm-25-na e-field pre-activated|Carbon Dioxide|294|unstated",
+   "doi": "10.1038/s41467-023-41227-4",
+   "gas": "Carbon Dioxide",
+   "T": 294.0,
+   "eps_full": 0.024484905085341402
+  },
+  {
+   "filename": "10.1038/s41467-023-41227-4|zsm-25-na|Carbon Dioxide|273|unstated",
+   "doi": "10.1038/s41467-023-41227-4",
+   "gas": "Carbon Dioxide",
+   "T": 273.0,
+   "eps_full": 0.02505083972574927
+  },
+  {
+   "filename": "10.1038/s41467-023-41227-4|r2kcha e-field pre-activated|Methane|323|unstated",
+   "doi": "10.1038/s41467-023-41227-4",
+   "gas": "Methane",
+   "T": 323.0,
+   "eps_full": 0.017782200776879642
+  },
+  {
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-190|Nitrogen|298|unstated",
+   "doi": "10.1038/s41467-025-63537-5",
+   "gas": "Nitrogen",
+   "T": 298.0,
+   "eps_full": 0.003322972712331485
+  },
+  {
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-250|Nitrogen|298|unstated",
+   "doi": "10.1038/s41467-025-63537-5",
+   "gas": "Nitrogen",
+   "T": 298.0,
+   "eps_full": 0.004436542853959001
+  },
+  {
+   "filename": "10.1038/s41467-023-41227-4|r2kcha e-field pre-activated repeat 1|Methane|273|unstated",
+   "doi": "10.1038/s41467-023-41227-4",
+   "gas": "Methane",
+   "T": 273.0,
+   "eps_full": 0.027505409108536456
+  },
+  {
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-150|Nitrogen|273|unstated",
+   "doi": "10.1038/s41467-025-63537-5",
+   "gas": "Nitrogen",
+   "T": 273.0,
+   "eps_full": 0.01945500574913275
+  },
+  {
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-190|Methane|273|unstated",
+   "doi": "10.1038/s41467-025-63537-5",
+   "gas": "Methane",
+   "T": 273.0,
+   "eps_full": 0.0828999246980044
+  },
+  {
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-im|Nitrogen|273|unstated",
+   "doi": "10.1038/s41467-025-63537-5",
+   "gas": "Nitrogen",
+   "T": 273.0,
+   "eps_full": 0.003526934973250177
+  },
+  {
+   "filename": "10.1038/s41467-025-63537-5|mor-cu-im|Nitrogen|298|unstated",
+   "doi": "10.1038/s41467-025-63537-5",
+   "gas": "Nitrogen",
+   "T": 298.0,
+   "eps_full": 0.004380495705325273
+  },
+  {
+   "filename": "10.1021/acs.energyfuels.4c01368|tifsix-3-ni batch 3 after 6 months ambient air|Nitrogen|77|unstated",
+   "doi": "10.1021/acs.energyfuels.4c01368",
+   "gas": "Nitrogen",
+   "T": 77.281,
+   "eps_full": 0.17249306678096005
+  }
+ ]
+}

@@ -1,0 +1,3050 @@
+{
+ "summary": {
+  "n": 607,
+  "whole_admitted": 576,
+  "whole_admitted_share": 0.9489291598023064,
+  "feasible_n": 458,
+  "feasible_whole_admitted": 455,
+  "infeasible_n": 149,
+  "infeasible_whole_admitted": 121,
+  "eps_full_median_feasible": 0.007202871085654103,
+  "eps_full_median_infeasible": 0.01472837529019298
+ },
+ "records": [
+  {
+   "filename": "10.1002adfm.200800058.Isotherm76",
+   "eps_full": 0.03656595518436699,
+   "joint": false
+  },
+  {
+   "filename": "10.1002adfm.200600944.Isotherm53",
+   "eps_full": 0.011131123377726117,
+   "joint": true
+  },
+  {
+   "filename": "10.1002adma.201605826.Isotherm6",
+   "eps_full": 0.0020699997030568093,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.690470520.Isotherm1",
+   "eps_full": 0.0063326947849926705,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.690470520.Isotherm2",
+   "eps_full": 0.00569044993380235,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.690470520.Isotherm5",
+   "eps_full": 0.03845214732913678,
+   "joint": false
+  },
+  {
+   "filename": "10.1002aic.15561.Isotherm12",
+   "eps_full": 0.003403594000893892,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.15561.Isotherm10",
+   "eps_full": 0.005785790070956008,
+   "joint": true
+  },
+  {
+   "filename": "10.1002adfm.200800058.Isotherm73",
+   "eps_full": 0.029027303960615387,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.690470520.Isotherm15",
+   "eps_full": 0.023217344834517168,
+   "joint": false
+  },
+  {
+   "filename": "10.1002aic.690470520.Isotherm6",
+   "eps_full": 0.006555149524381342,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.690470520.Isotherm7",
+   "eps_full": 0.00921708426412785,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201105966.Isotherm2",
+   "eps_full": 0.007123863931973468,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201105966.Isotherm3",
+   "eps_full": 0.009630718000188962,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201105966.Isotherm4",
+   "eps_full": 0.00965739295602511,
+   "joint": false
+  },
+  {
+   "filename": "10.1002aic.15561.Isotherm16",
+   "eps_full": 0.001031694658159735,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.15561.Isotherm17",
+   "eps_full": 0.0024700136853210127,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.15561.Isotherm8",
+   "eps_full": 0.0034435809528061832,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201506345.Isotherm15",
+   "eps_full": 0.009353340323043349,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201607745.Isotherm11",
+   "eps_full": 0.005253801027607078,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201506345.Isotherm21",
+   "eps_full": 0.007149160710203716,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201506345.Isotherm23",
+   "eps_full": 0.009653257511909765,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.15561.Isotherm9",
+   "eps_full": 0.00557906729375544,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201607745.Isotherm9",
+   "eps_full": 0.003144449139582357,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201607745.Isotherm3",
+   "eps_full": 0.006103774859699853,
+   "joint": false
+  },
+  {
+   "filename": "10.1002anie.201607745.Isotherm4",
+   "eps_full": 0.00546417639568869,
+   "joint": false
+  },
+  {
+   "filename": "10.1002anie.202012504.Isotherm5",
+   "eps_full": 0.007330568505873383,
+   "joint": true
+  },
+  {
+   "filename": "10.1002asia.200800112.Isotherm29",
+   "eps_full": 0.004324594379873838,
+   "joint": true
+  },
+  {
+   "filename": "10.1002asia.200800112.Isotherm19",
+   "eps_full": 0.008455356590569821,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201100958.Isotherm19",
+   "eps_full": 0.004427622312822184,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201905591.Isotherm4",
+   "eps_full": 0.021773859764169068,
+   "joint": false
+  },
+  {
+   "filename": "10.1002anie.201905591.Isotherm6",
+   "eps_full": 0.0020945123382064917,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.202012504.Isotherm7",
+   "eps_full": 0.004440601450272975,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.202012504.Isotherm9",
+   "eps_full": 0.0032718615059829114,
+   "joint": true
+  },
+  {
+   "filename": "10.1002anie.201905591.Isotherm9",
+   "eps_full": 0.0028646350586543088,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.15837.Isotherm9",
+   "eps_full": 0.009274073762018149,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.690320805.Isotherm11",
+   "eps_full": 0.010778768472989878,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.690320805.Isotherm7",
+   "eps_full": 0.010778768472989878,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm16",
+   "eps_full": 0.016574001138666,
+   "joint": false
+  },
+  {
+   "filename": "10.1002aic.15837.Isotherm4",
+   "eps_full": 0.002741863383270499,
+   "joint": true
+  },
+  {
+   "filename": "10.1002aic.15837.Isotherm7",
+   "eps_full": 0.00476418122975899,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm9",
+   "eps_full": 0.007721555509109883,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm12",
+   "eps_full": 0.0100999096867361,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm13",
+   "eps_full": 0.00589140929094764,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm15",
+   "eps_full": 0.00889652486067885,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201100958.Isotherm21",
+   "eps_full": 0.009248487673700068,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201100958.Isotherm25",
+   "eps_full": 0.005454380380857691,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm4",
+   "eps_full": 0.010395861893840333,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm7",
+   "eps_full": 0.00910479628450945,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm27",
+   "eps_full": 0.008906849795048093,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201402287.Isotherm1",
+   "eps_full": 0.006693727707285721,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm64",
+   "eps_full": 0.012010559464944512,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm66",
+   "eps_full": 0.016370108213782833,
+   "joint": false
+  },
+  {
+   "filename": "10.1002chem.201502615.Isotherm12",
+   "eps_full": 0.005426230875872261,
+   "joint": false
+  },
+  {
+   "filename": "10.1002chem.201502615.Isotherm15",
+   "eps_full": 0.00906399184262158,
+   "joint": false
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm56",
+   "eps_full": 0.0055179257246989,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm57",
+   "eps_full": 0.011597121393841938,
+   "joint": false
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm59",
+   "eps_full": 0.0074007474244779685,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201502615.Isotherm18",
+   "eps_full": 0.0020505991415780468,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm22",
+   "eps_full": 0.01792650122273443,
+   "joint": false
+  },
+  {
+   "filename": "10.1002chem.201102734.Isotherm23",
+   "eps_full": 0.005746243519101902,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm60",
+   "eps_full": 0.006978128398781259,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm62",
+   "eps_full": 0.00908858053967409,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm63",
+   "eps_full": 0.008696062212299448,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm53",
+   "eps_full": 0.008525142708100062,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm54",
+   "eps_full": 0.009292218937937254,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201103927.Isotherm55",
+   "eps_full": 0.007523776733407121,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201503078.Isotherm17",
+   "eps_full": 0.0039813543647104314,
+   "joint": false
+  },
+  {
+   "filename": "10.1002chem.201503078.Isotherm32",
+   "eps_full": 0.01260005247932514,
+   "joint": false
+  },
+  {
+   "filename": "10.1002cplu.201600259.Isotherm2",
+   "eps_full": 0.011749839130402045,
+   "joint": true
+  },
+  {
+   "filename": "10.1002cplu.201600259.Isotherm3",
+   "eps_full": 0.015495177240914638,
+   "joint": true
+  },
+  {
+   "filename": "10.1002cssc.201200907.isotherm12",
+   "eps_full": 0.013039747894920342,
+   "joint": true
+  },
+  {
+   "filename": "10.1002cssc.201402206.Isotherm7",
+   "eps_full": 0.02025555143738164,
+   "joint": true
+  },
+  {
+   "filename": "10.1002cplu.201600259.Isotherm6",
+   "eps_full": 0.06706499232839803,
+   "joint": false
+  },
+  {
+   "filename": "10.1002cjce.5450730515.Isotherm3",
+   "eps_full": 0.007263608820712291,
+   "joint": true
+  },
+  {
+   "filename": "10.1002cssc.201403230.Isotherm11",
+   "eps_full": 0.009234910825281297,
+   "joint": false
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm18",
+   "eps_full": 0.005209417285268878,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm105",
+   "eps_full": 0.004140195577893975,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm33",
+   "eps_full": 0.05176404909389823,
+   "joint": false
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm20",
+   "eps_full": 0.010715271900661568,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm22",
+   "eps_full": 0.01161235541928253,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm81",
+   "eps_full": 0.02337825821220349,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm4",
+   "eps_full": 0.002100374631340513,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm70",
+   "eps_full": 0.012010025200336194,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201503078.Isotherm28",
+   "eps_full": 0.010363011701436279,
+   "joint": false
+  },
+  {
+   "filename": "10.1002chem.201503078.Isotherm29",
+   "eps_full": 0.00452266235025023,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm93",
+   "eps_full": 0.01850216934061646,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm96",
+   "eps_full": 0.002341292351339135,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm87",
+   "eps_full": 0.007944130224191376,
+   "joint": true
+  },
+  {
+   "filename": "10.1002slct.201601095.Isotherm89",
+   "eps_full": 0.006816471212149455,
+   "joint": true
+  },
+  {
+   "filename": "10.1002cssc.201403230.Isotherm13",
+   "eps_full": 0.012975762323066976,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm10",
+   "eps_full": 0.004644269130867122,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm16",
+   "eps_full": 0.003238795108456271,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm9",
+   "eps_full": 0.025716326684270728,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm45",
+   "eps_full": 0.011907884782247507,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm47",
+   "eps_full": 0.016432848618077353,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm8",
+   "eps_full": 0.002414051924784044,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm32",
+   "eps_full": 0.020996471883606396,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm34",
+   "eps_full": 0.14092553766063856,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm35",
+   "eps_full": 0.01263872582486887,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm21",
+   "eps_full": 0.00432092558366141,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm22",
+   "eps_full": 0.009657568095438773,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450-007-9101-x.Isotherm23",
+   "eps_full": 0.004756778357548484,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-018-00004-2.Isotherm4",
+   "eps_full": 0.0018195656437742104,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-018-00004-2.Isotherm7",
+   "eps_full": 0.0007749518870004664,
+   "joint": true
+  },
+  {
+   "filename": "10.1002chem.201503078.Isotherm37",
+   "eps_full": 0.03469398820468291,
+   "joint": false
+  },
+  {
+   "filename": "10.1002chem.201503078.Isotherm38",
+   "eps_full": 0.016497378318497114,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450-018-00004-2.Isotherm11",
+   "eps_full": 0.006807145217825577,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450-018-00004-2.Isotherm12",
+   "eps_full": 0.009295759055671286,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001596588.Isotherm1",
+   "eps_full": 0.01510725916924207,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001596512.Isotherm6",
+   "eps_full": 0.005704682587054988,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001294231.Isotherm20",
+   "eps_full": 0.016221944464938118,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001294231.Isotherm21",
+   "eps_full": 0.01736032793209084,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001294231.Isotherm22",
+   "eps_full": 0.01736032793209084,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001596588.Isotherm2",
+   "eps_full": 0.01233203285054912,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001596588.Isotherm30",
+   "eps_full": 0.00934543192969427,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001596588.Isotherm37",
+   "eps_full": 0.005879458057103863,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s104500079101x.Isotherm70",
+   "eps_full": 0.011859176563275791,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s104500079101x.Isotherm73",
+   "eps_full": 0.024960081998939194,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001596588.Isotherm4",
+   "eps_full": 0.0237362660768234,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s1045001596588.Isotherm44",
+   "eps_full": 0.009955191828901219,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s104500079101x.Isotherm75",
+   "eps_full": 0.008514082543955805,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s104500079101x.Isotherm78",
+   "eps_full": 0.018644075427336634,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s104500079101x.Isotherm79",
+   "eps_full": 0.00769756291023473,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001698505.Isotherm20",
+   "eps_full": 0.0049949177884592855,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s1045001899434.Isotherm15",
+   "eps_full": 0.004478497429355865,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001798718.Isotherm13",
+   "eps_full": 0.007734486912523021,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001798718.Isotherm5",
+   "eps_full": 0.005173374277330273,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001698452.Isotherm9",
+   "eps_full": 0.009482800751891358,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s1045001798629.Isotherm25",
+   "eps_full": 0.010273578298260231,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001899621.Isotherm4",
+   "eps_full": 0.01193121293444732,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001899621.Isotherm7",
+   "eps_full": 0.016819208555160167,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001899434.Isotherm33",
+   "eps_full": 0.006540952247066879,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001799279.Isotherm8",
+   "eps_full": 0.01045620323037778,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045001900162x.Isotherm5",
+   "eps_full": 0.005662133314701472,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s1045001900162x.Isotherm6",
+   "eps_full": 0.0014556660556541933,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450020002829.Isotherm20",
+   "eps_full": 0.022854314211002407,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s1045001899434.Isotherm34",
+   "eps_full": 0.0032181532568247326,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450020002058.Isotherm11",
+   "eps_full": 0.015724357723389856,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450020002829.Isotherm9",
+   "eps_full": 0.029398176893915905,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450020002058.Isotherm2",
+   "eps_full": 0.013487097229337976,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450020002058.Isotherm3",
+   "eps_full": 0.013786750222868634,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s1045002100322y.Isotherm9",
+   "eps_full": 0.013261080465014365,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s10450020002963.Isotherm4",
+   "eps_full": 0.005665939597390392,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10450020002963.Isotherm2",
+   "eps_full": 0.007141126408196765,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045002200361z.Isotherm1",
+   "eps_full": 0.0013539973474696312,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1045002200362y.Isotherm5",
+   "eps_full": 0.01027198302017057,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s10934-014-9823-6.Isotherm1",
+   "eps_full": 0.1509690771655304,
+   "joint": false
+  },
+  {
+   "filename": "10.1007s11224-012-0120-1.isotherm33",
+   "eps_full": 0.002424337930004141,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s1376201609890.Isotherm10",
+   "eps_full": 0.004753917033248765,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s11224-012-0120-1.isotherm35",
+   "eps_full": 0.006975840996698373,
+   "joint": true
+  },
+  {
+   "filename": "10.1007s11224-012-0120-1.isotherm36",
+   "eps_full": 0.011757991376660854,
+   "joint": false
+  },
+  {
+   "filename": "10.1016S0009-2509(00)00531-5.Isotherm6",
+   "eps_full": 0.013621101122664332,
+   "joint": false
+  },
+  {
+   "filename": "10.1016S0009-2509(00)00531-5.Isotherm7",
+   "eps_full": 0.009447673836816673,
+   "joint": false
+  },
+  {
+   "filename": "10.1016S0009-2509(00)00531-5.Isotherm12",
+   "eps_full": 0.0014637966580132973,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0009-2509(00)00531-5.Isotherm13",
+   "eps_full": 0.0038411565857273838,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0009-2509(00)00531-5.Isotherm4",
+   "eps_full": 0.00663160619693402,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.apsusc.2009.12.090.isotherm1",
+   "eps_full": 0.0014857247092615903,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S1387-1811(01)00355-9.Isotherm7",
+   "eps_full": 0.01687846324970676,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0040-6031(03)00133-3.Isotherm3",
+   "eps_full": 0.03351524691462719,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.apsusc.2009.12.090.isotherm2",
+   "eps_full": 0.003405515220681442,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0008-6223(03)00304-X.Isotherm2-1",
+   "eps_full": 0.010364905935119675,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0008-6223(03)00304-X.Isotherm2-2",
+   "eps_full": 0.013290804472188715,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0008-6223(03)00304-X.Isotherm3-1",
+   "eps_full": 0.014710639086076435,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0008-6223(03)00304-X.Isotherm3-2",
+   "eps_full": 0.00959519315056649,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.carbon.2013.10.081.Isotherm11",
+   "eps_full": 0.013301350498672124,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.carbon.2014.11.014.Isotherm7",
+   "eps_full": 0.003811661624845642,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.carbon.2013.10.081.Isotherm8",
+   "eps_full": 0.007021490306834033,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.carbon.2013.10.081.Isotherm9",
+   "eps_full": 0.007996857908672703,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0008-6223(03)00304-X.Isotherm5-1",
+   "eps_full": 0.00676309745662808,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0008-6223(03)00304-X.Isotherm5-2",
+   "eps_full": 0.01661820167289305,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0008-6223(03)00304-X.Isotherm6-1",
+   "eps_full": 0.004435041077419823,
+   "joint": true
+  },
+  {
+   "filename": "10.1016S0008-6223(03)00304-X.Isotherm6-2",
+   "eps_full": 0.010730579510673778,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.cej.2014.09.123.Isotherm12",
+   "eps_full": 0.005220729018179447,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.cej.2018.11.118.Isotherm5",
+   "eps_full": 0.056923707858723104,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.cej.2017.07.044.Isotherm5",
+   "eps_full": 0.009680057193515513,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.cej.2019.121931.Isotherm3",
+   "eps_full": 0.002845535452210171,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.cej.2010.04.024.Isotherm22-1",
+   "eps_full": 0.0036446636413251026,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.cej.2010.04.024.Isotherm23-1",
+   "eps_full": 0.0026868374012289703,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ces.2014.06.048.Isotherm1",
+   "eps_full": 0.012569742035239579,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-9",
+   "eps_full": 0.0644214500634848,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.cej.2018.07.104.Isotherm3",
+   "eps_full": 0.009505624735643536,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.ces.2009.04.010.Isotherm6-1",
+   "eps_full": 0.014167349678084591,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ces.2009.04.010.Isotherm7-1",
+   "eps_full": 0.006975972396965329,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ces.2014.06.048.Isotherm2",
+   "eps_full": 0.012569742035239579,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ces.2014.06.048.Isotherm5",
+   "eps_full": 0.017645864763102256,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ces.2014.06.048.Isotherm8",
+   "eps_full": 0.01569380063587057,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ces.2014.06.048.Isotherm9",
+   "eps_full": 0.02228367402767063,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.fluid.2010.01.016.isotherm2",
+   "eps_full": 0.005245823085237789,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-12",
+   "eps_full": 0.06730049278559709,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-13",
+   "eps_full": 0.0327367277459971,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.ces.2009.04.010.Isotherm12-15",
+   "eps_full": 0.05037242746252639,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.fuproc.2015.10.038.Isotherm2",
+   "eps_full": 0.007578915512022677,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.fuproc.2015.10.038.Isotherm1",
+   "eps_full": 0.006883391361708796,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ijggc.2013.01.009.Isotherm13",
+   "eps_full": 0.004992211736103086,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.fuproc.2015.10.038.Isotherm5",
+   "eps_full": 0.008783100083120752,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.fuproc.2015.10.038.Isotherm8",
+   "eps_full": 0.003567129802093883,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ijggc.2013.08.013.Isotherm1",
+   "eps_full": 0.0040838033052455185,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jaap.2010.03.005.Isotherm2",
+   "eps_full": 0.006114772368088082,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ijggc.2013.08.013.Isotherm4",
+   "eps_full": 0.004832421096454378,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.ijggc.2013.01.009.Isotherm3",
+   "eps_full": 0.017436611140598753,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jallcom.2007.11.058.Isotherm18",
+   "eps_full": 0.011293225696919675,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jallcom.2007.11.058.Isotherm14",
+   "eps_full": 0.014086821090237194,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jallcom.2007.11.058.Isotherm34",
+   "eps_full": 0.015144582119092016,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jallcom.2007.11.058.Isotherm24",
+   "eps_full": 0.011086195786999818,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jcis.2015.06.036.Isotherm10",
+   "eps_full": 0.0030596237407728563,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jcou.2017.05.003.Isotherm3",
+   "eps_full": 0.0157544016184625,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.jssc.2014.03.005.Isotherm4",
+   "eps_full": 0.0115585694438618,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jcis.2014.05.021.Isotherm5",
+   "eps_full": 0.015280951223967327,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jcis.2014.05.021.Isotherm6",
+   "eps_full": 0.007969012735157642,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jssc.2013.05.004.Isotherm8",
+   "eps_full": 0.0038450310789798423,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jssc.2013.05.004.Isotherm9",
+   "eps_full": 0.003643012443575718,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jssc.2015.09.005.Isotherm1",
+   "eps_full": 0.004557325604400164,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2008.09.029.isotherm9",
+   "eps_full": 0.0044626289557964365,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jcis.2015.06.036.Isotherm9",
+   "eps_full": 0.0030938487377295755,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.jcis.2016.09.026.Isotherm1",
+   "eps_full": 0.25248008411479533,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.micromeso.2011.06.024.Isotherm10",
+   "eps_full": 0.01632699370500416,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.memsci.2007.02.037.isotherm3",
+   "eps_full": 0.00574696385427645,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2011.06.024.Isotherm37",
+   "eps_full": 0.026229338489115864,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jaap.2010.03.005.Isotherm3",
+   "eps_full": 0.004659480338685598,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jaap.2010.03.005.Isotherm4",
+   "eps_full": 0.0053998136569568195,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jaap.2010.03.005.Isotherm5",
+   "eps_full": 0.003268130812680235,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.jallcom.2007.11.058.Isotherm12",
+   "eps_full": 0.012515015212475807,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2013.06.023.Isotherm13",
+   "eps_full": 0.010722251728062975,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2013.06.023.Isotherm15",
+   "eps_full": 0.01871502000992796,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2013.06.023.Isotherm9",
+   "eps_full": 0.012445176053818651,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2012.04.042.Isotherm27",
+   "eps_full": 0.0005829201327092149,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2014.08.022.Isotherm6",
+   "eps_full": 0.008807273149251402,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.micromeso.2011.12.043.Isotherm30",
+   "eps_full": 0.005095195602426529,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2015.05.025.Isotherm8",
+   "eps_full": 0.009483071402985283,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2011.12.043.Isotherm23",
+   "eps_full": 0.009097802981185215,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2011.12.043.Isotherm28",
+   "eps_full": 0.010672023041889599,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.micromeso.2015.05.044.Isotherm10",
+   "eps_full": 0.003284240323271715,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2018.12.002.Isotherm15",
+   "eps_full": 0.010909109065183883,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2016.01.030.Isotherm20",
+   "eps_full": 0.0064516129034736785,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.poly.2015.01.031.Isotherm7",
+   "eps_full": 0.02561625142179661,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.scitotenv.2022.157395.Isotherm1",
+   "eps_full": 0.013903559655366509,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.scitotenv.2022.157395.Isotherm12",
+   "eps_full": 0.0150942389382875,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.scitotenv.2022.157395.Isotherm7",
+   "eps_full": 0.009734188117927462,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.poly.2015.01.031.Isotherm5",
+   "eps_full": 0.010768428764131973,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2018.12.002.Isotherm16",
+   "eps_full": 0.009660612482105712,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2018.12.002.Isotherm8",
+   "eps_full": 0.010909109065183883,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2015.05.036.Isotherm5",
+   "eps_full": 0.00554682698337836,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2015.05.044.Isotherm12",
+   "eps_full": 0.0036011830593374017,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2015.05.044.Isotherm15",
+   "eps_full": 0.0021602187464448254,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.seppur.2015.06.012.Isotherm1",
+   "eps_full": 0.01442008699326752,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.micromeso.2013.12.005.Isotherm5",
+   "eps_full": 0.009130537126067114,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2013.12.005.Isotherm6",
+   "eps_full": 0.013819264041262706,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.seppur.2012.02.023.Isotherm6",
+   "eps_full": 0.011910045459583149,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.seppur.2012.02.023.Isotherm8",
+   "eps_full": 0.014346579017398844,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.seppur.2021.119917.Isotherm1",
+   "eps_full": 0.0030365879505774036,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.seppur.2021.119917.Isotherm2",
+   "eps_full": 0.012829675372671831,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.seppur.2017.03.036.Isotherm2",
+   "eps_full": 0.008435937292455203,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.seppur.2017.03.036.Isotherm3",
+   "eps_full": 0.006422853069656702,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.seppur.2017.03.036.Isotherm7",
+   "eps_full": 0.008028820093893205,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.micromeso.2015.05.030.Isotherm11",
+   "eps_full": 0.025147254300048313,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.micromeso.2015.05.030.Isotherm12",
+   "eps_full": 0.047348952171960744,
+   "joint": false
+  },
+  {
+   "filename": "10.1016j.supflu.2016.01.008.Isotherm3",
+   "eps_full": 0.005025046884003619,
+   "joint": true
+  },
+  {
+   "filename": "10.1016j.supflu.2016.01.008.Isotherm4",
+   "eps_full": 0.004620574033166354,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Cg100078b.Isotherm1",
+   "eps_full": 0.006292864395471581,
+   "joint": false
+  },
+  {
+   "filename": "10.1016s1383586603001916.Isotherm10",
+   "eps_full": 0.004531584682095139,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Cg3013574.Isotherm6",
+   "eps_full": 0.0071664548848566385,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Ic0611948.Isotherm5",
+   "eps_full": 0.01381964743980043,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Cm301726k.Isotherm1",
+   "eps_full": 0.005186232026011206,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Cm301726k.Isotherm6",
+   "eps_full": 0.006155013467238592,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Cg401802s.Isotherm3",
+   "eps_full": 0.006654930186904893,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ic4020256.Isotherm6",
+   "eps_full": 0.008101434826066964,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Cm303072n.Isotherm19",
+   "eps_full": 0.009341632602005998,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ic1010083.Isotherm5",
+   "eps_full": 0.009050496686985121,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ic1010083.Isotherm6",
+   "eps_full": 0.00801080079626939,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ic5020829.Isotherm5",
+   "eps_full": 0.006986416983617812,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Cm303072n.Isotherm7",
+   "eps_full": 0.0038217964264184202,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Cm303072n.Isotherm8",
+   "eps_full": 0.003960247719189682,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ic5020829.Isotherm1",
+   "eps_full": 0.013540325401393483,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Ie303343m.isotherm1",
+   "eps_full": 0.013641807023279409,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ic5009895.Isotherm8",
+   "eps_full": 0.008218508383684393,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ic5020829.Isotherm11",
+   "eps_full": 0.0042208445464369,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ic5020829.Isotherm12",
+   "eps_full": 0.004489673434041445,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Cm303072n.Isotherm10",
+   "eps_full": 0.007985870213755677,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Cm303072n.Isotherm12",
+   "eps_full": 0.008149463216768722,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ie500310c.Isotherm7",
+   "eps_full": 0.018677071281728484,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Ie500310c.Isotherm15",
+   "eps_full": 0.01975147712533185,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Ie500310c.Isotherm18",
+   "eps_full": 0.023253963390956166,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Ie500310c.Isotherm48",
+   "eps_full": 0.009878588995118422,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ie500310c.Isotherm49",
+   "eps_full": 0.017266099290969745,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ie500310c.Isotherm55",
+   "eps_full": 0.03450741861624395,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ie500310c.Isotherm69",
+   "eps_full": 0.041110383718829545,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Ja200553m.Isotherm2",
+   "eps_full": 0.005748607250376166,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ja401429x.Isotherm5",
+   "eps_full": 0.010538448339169247,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ja401429x.Isotherm6",
+   "eps_full": 0.018857646574744976,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ie500310c.Isotherm13",
+   "eps_full": 0.06507132694704815,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Ie500310c.Isotherm14",
+   "eps_full": 0.0387595421692469,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Ja302071t.Isotherm15",
+   "eps_full": 0.008333041627314271,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ja403008j.isotherm1",
+   "eps_full": 0.0056951679831569344,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ja302380x.Isotherm21",
+   "eps_full": 0.008399256075911105,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ja506357n.Isotherm2",
+   "eps_full": 0.012626023515158381,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ja1042935.Isotherm20",
+   "eps_full": 0.011815991195132682,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ja1042935.Isotherm21",
+   "eps_full": 0.015680408882364865,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Ja803899q.Isotherm2",
+   "eps_full": 0.020886889181774646,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm10",
+   "eps_full": 0.015293377399626652,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm11",
+   "eps_full": 0.01381309889013062,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Jp101744k.isotherm12",
+   "eps_full": 0.009525640451125948,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp101744k.isotherm17",
+   "eps_full": 0.00865919885904355,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm21",
+   "eps_full": 0.00550453894675348,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm27",
+   "eps_full": 0.006086794020822053,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm29",
+   "eps_full": 0.012392853711931759,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp101744k.isotherm19",
+   "eps_full": 0.024966538822047173,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp101744k.isotherm4",
+   "eps_full": 0.006641897300408539,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp101744k.isotherm6",
+   "eps_full": 0.017983742523286692,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm8",
+   "eps_full": 0.0024030288586006,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm9",
+   "eps_full": 0.0038606787885268907,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp101744k.isotherm8",
+   "eps_full": 0.0127784875783047,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm5",
+   "eps_full": 0.006200007733586054,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm50",
+   "eps_full": 0.0013575287986369107,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm6",
+   "eps_full": 0.002838263302579906,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm7",
+   "eps_full": 0.010532524665731183,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm12",
+   "eps_full": 0.006871102413604937,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm13",
+   "eps_full": 0.012729106027102442,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm44",
+   "eps_full": 0.0023736762481179207,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm48",
+   "eps_full": 0.0047262491591719274,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm31",
+   "eps_full": 0.014911649305312502,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm33",
+   "eps_full": 0.0038783817087511474,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm35",
+   "eps_full": 0.003311303046234488,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Je800900a.Isotherm37",
+   "eps_full": 0.005199574505686878,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp3046356.Isotherm10",
+   "eps_full": 0.009557631305064141,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Jp102212w.Isotherm4",
+   "eps_full": 0.03877874589111534,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp3062527.Isotherm1-1",
+   "eps_full": 0.008265037466466243,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp3046356.Isotherm9",
+   "eps_full": 0.02004798250641845,
+   "joint": false
+  },
+  {
+   "filename": "10.1021Jp3062527.Isotherm2",
+   "eps_full": 0.008646771571612725,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp3099768.Isotherm18",
+   "eps_full": 0.016865162808750753,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp3099768.Isotherm6",
+   "eps_full": 0.0069703185807160435,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp3052938.Isotherm14",
+   "eps_full": 0.005715644109110493,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jp3099768.Isotherm100",
+   "eps_full": 0.00746648456922104,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jz300855a.Isotherm8",
+   "eps_full": 0.007730768652328707,
+   "joint": true
+  },
+  {
+   "filename": "10.1021La400352r.isotherm55",
+   "eps_full": 0.006402972581657848,
+   "joint": true
+  },
+  {
+   "filename": "10.1021La102359q.Isotherm20",
+   "eps_full": 0.012709283193364075,
+   "joint": true
+  },
+  {
+   "filename": "10.1021La102359q.Isotherm22",
+   "eps_full": 0.011604417581663301,
+   "joint": true
+  },
+  {
+   "filename": "10.1021La803788u.Isotherm9",
+   "eps_full": 0.012642753771381852,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.chemmater.0c03218.Isotherm4",
+   "eps_full": 0.009625729667110842,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.chemmater.9b02322.Isotherm3",
+   "eps_full": 0.005898199238935833,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.0c05067.Isotherm2",
+   "eps_full": 0.006102831727697331,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.cgd.5b00675.Isotherm8",
+   "eps_full": 0.00679766306677121,
+   "joint": true
+  },
+  {
+   "filename": "10.1021La205152f.Isotherm4",
+   "eps_full": 0.008891857757783712,
+   "joint": false
+  },
+  {
+   "filename": "10.1021La102359q.Isotherm6",
+   "eps_full": 0.011096756704006297,
+   "joint": true
+  },
+  {
+   "filename": "10.1021Jz3008485.Isotherm37",
+   "eps_full": 0.01475422774281618,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.iecr.5b03509.Isotherm4",
+   "eps_full": 0.0029900356532127797,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.5b03509.Isotherm3",
+   "eps_full": 0.007565140801753075,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.6b04270.Isotherm3",
+   "eps_full": 0.0037667499122088434,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.chemmater.8b04683.Isotherm4",
+   "eps_full": 0.0114201294866367,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.chemmater.9b02322.Isotherm2",
+   "eps_full": 0.005630771397775972,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.6b03887.Isotherm3",
+   "eps_full": 0.012306249277349019,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.6b03887.Isotherm4",
+   "eps_full": 0.00944237829032114,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.6b03887.Isotherm5",
+   "eps_full": 0.017888242718137874,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.6b03887.Isotherm1",
+   "eps_full": 0.005097078659106076,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.6b03887.Isotherm10",
+   "eps_full": 0.017888242718137874,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.6b03887.Isotherm6",
+   "eps_full": 0.005097078659106076,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm35",
+   "eps_full": 0.01928840607758927,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.5b04061.Isotherm15",
+   "eps_full": 0.003981010094280175,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.5b04061.Isotherm16",
+   "eps_full": 0.003340257394970696,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.5b04061.Isotherm17",
+   "eps_full": 0.006763854225137103,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm31",
+   "eps_full": 0.008496705385562379,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm38",
+   "eps_full": 0.05143402419651789,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm41",
+   "eps_full": 0.006001983760874611,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm13",
+   "eps_full": 0.004643426849855473,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b00517.Isotherm2",
+   "eps_full": 0.0028430899289264224,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm26",
+   "eps_full": 0.005174184413165106,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm28",
+   "eps_full": 0.0054980033131527585,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.inorgchem.5b00316.Isotherm5",
+   "eps_full": 0.022877885921924457,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm9",
+   "eps_full": 0.01310407203278438,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b04391.Isotherm3",
+   "eps_full": 0.005385052634325328,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b05260.Isotherm3",
+   "eps_full": 0.0015236889100291007,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm19",
+   "eps_full": 0.0460851601056324,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm20",
+   "eps_full": 0.0069224770349476,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm25",
+   "eps_full": 0.019219697372929077,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.inorgchem.6b02332.Isotherm13",
+   "eps_full": 0.012771095427218604,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm50",
+   "eps_full": 0.0034505154289418867,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.inorgchem.5b00435.Isotherm23",
+   "eps_full": 0.00848365931549392,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm46",
+   "eps_full": 0.0062427907231099285,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.iecr.7b03341.Isotherm47",
+   "eps_full": 0.009989403046028104,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.inorgchem.5b00435.Isotherm22",
+   "eps_full": 0.018714285607889163,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.jced.1c00904.Isotherm3",
+   "eps_full": 0.0013104996620907007,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.jced.1c00787.Isotherm1",
+   "eps_full": 0.015341221239726536,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.jced.6b00604.Isotherm4",
+   "eps_full": 0.00883418068920605,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.inorgchem.5b00435.Isotherm33",
+   "eps_full": 0.04098922851788091,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.jced.1c00787.Isotherm7",
+   "eps_full": 0.0024365673144639585,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.jced.1c00904.Isotherm5",
+   "eps_full": 0.0018611350058098173,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.jced.1c00904.Isotherm6",
+   "eps_full": 0.003780320619007873,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.jpcc.5b03700.Isotherm51",
+   "eps_full": 0.025011776619767733,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.jpcc.5b03700.Isotherm49",
+   "eps_full": 0.028236567671775233,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.jpcc.5b03700.Isotherm50",
+   "eps_full": 0.028236567671775233,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.jpcc.7b08239.Isotherm1",
+   "eps_full": 0.013423596158535517,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.jpcc.6b10751.Isotherm57",
+   "eps_full": 0.004708034512620194,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.jpcc.6b10751.Isotherm43",
+   "eps_full": 0.008574688769186177,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.jpcc.6b10751.Isotherm46",
+   "eps_full": 0.009117167055718602,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.langmuir.5b01171.Isotherm4",
+   "eps_full": 0.004421202849075995,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.jpcc.6b11808.Isotherm16",
+   "eps_full": 0.008271482487523072,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.jpcc.6b11808.Isotherm19",
+   "eps_full": 0.009423216661187787,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.langmuir.5b02390.Isotherm17",
+   "eps_full": 0.005926341940740449,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.langmuir.5b02390.Isotherm32",
+   "eps_full": 0.005541336836588165,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.langmuir.5b02390.Isotherm35",
+   "eps_full": 0.004665191560824996,
+   "joint": true
+  },
+  {
+   "filename": "10.1021cm5042293.Isotherm15",
+   "eps_full": 0.005742545358779598,
+   "joint": true
+  },
+  {
+   "filename": "10.1021cm5042293.Isotherm19",
+   "eps_full": 0.005501803745485842,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acsami.5b04842.Isotherm28",
+   "eps_full": 0.0018852518402094464,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.jced.1c00787.Isotherm3",
+   "eps_full": 0.00666725103327332,
+   "joint": false
+  },
+  {
+   "filename": "10.1021acs.jced.1c00787.Isotherm5",
+   "eps_full": 0.0035909439188222094,
+   "joint": true
+  },
+  {
+   "filename": "10.1021cm5042293.Isotherm39",
+   "eps_full": 0.004047803807435406,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.langmuir.5b02390.Isotherm20",
+   "eps_full": 0.0048463015774852635,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acsami.5b04842.Isotherm21",
+   "eps_full": 0.003907778772493949,
+   "joint": true
+  },
+  {
+   "filename": "10.1021cm5042293.Isotherm47",
+   "eps_full": 0.005647709126782967,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.langmuir.5b02390.Isotherm6",
+   "eps_full": 0.008914711711743215,
+   "joint": true
+  },
+  {
+   "filename": "10.1021acs.langmuir.5b02390.Isotherm7",
+   "eps_full": 0.004620882304524574,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ic502116k.Isotherm9",
+   "eps_full": 0.03526484433578256,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ie00065a013.Isotherm5",
+   "eps_full": 0.01618343494697344,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie00103a063.Isotherm10",
+   "eps_full": 0.014034139398230547,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie5046044.Isotherm8",
+   "eps_full": 0.008633230923262344,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ie020133o.Isotherm4",
+   "eps_full": 0.0020080466909865344,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie020133o.Isotherm5",
+   "eps_full": 0.0020080466909865344,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie020133o.Isotherm6",
+   "eps_full": 0.0093538032075726,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ic502116k.Isotherm11",
+   "eps_full": 0.002733368780006292,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ic502116k.Isotherm12",
+   "eps_full": 0.002733368780006292,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ic502116k.Isotherm4",
+   "eps_full": 0.004574555126276475,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ic502116k.Isotherm5",
+   "eps_full": 0.0022675266402996325,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ic502116k.Isotherm6",
+   "eps_full": 0.00389236729228739,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie401831u.Isotherm24",
+   "eps_full": 0.0021620932552380845,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie5046044.Isotherm1",
+   "eps_full": 0.013008339913596893,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ie5046044.Isotherm2",
+   "eps_full": 0.018966570798340403,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie5046044.Isotherm3",
+   "eps_full": 0.015790424441304237,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ie020133o.Isotherm7",
+   "eps_full": 0.0093538032075726,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ie400380w.isotherm11",
+   "eps_full": 0.00543533888899724,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ja408121p.Isotherm15",
+   "eps_full": 0.023411270465558357,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ie9705867.Isotherm6",
+   "eps_full": 0.0026626226528627395,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie5046044.Isotherm5",
+   "eps_full": 0.00812116687027153,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ie5046044.Isotherm7",
+   "eps_full": 0.01733443680851651,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ie401831u.Isotherm11",
+   "eps_full": 0.0009891146808707868,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie401831u.Isotherm14",
+   "eps_full": 0.0033319691304324783,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie401831u.Isotherm21",
+   "eps_full": 0.0031232439047739952,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.6b10316.Isotherm8",
+   "eps_full": 0.013646987654277852,
+   "joint": false
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm1",
+   "eps_full": 0.0077699253017567485,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ja409033p.Isotherm7",
+   "eps_full": 0.003844474588526485,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ie9705867.Isotherm4",
+   "eps_full": 0.0014551638197513414,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.9b02800.Isotherm6",
+   "eps_full": 0.0036897012444866897,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm15",
+   "eps_full": 0.0016822824271120476,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm16",
+   "eps_full": 0.0042957251051055426,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm2",
+   "eps_full": 0.006034623866709655,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.9b00913.Isotherm2",
+   "eps_full": 0.004242725863005554,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.9b00913.Isotherm3",
+   "eps_full": 0.004581101144349199,
+   "joint": false
+  },
+  {
+   "filename": "10.1021je00002a020.Isotherm40",
+   "eps_full": 0.0030705934917519095,
+   "joint": true
+  },
+  {
+   "filename": "10.1021ja408121p.Isotherm10",
+   "eps_full": 0.01716094750604717,
+   "joint": false
+  },
+  {
+   "filename": "10.1021ja408121p.Isotherm11",
+   "eps_full": 0.008579932795730685,
+   "joint": true
+  },
+  {
+   "filename": "10.1021je5008235.Isotherm5",
+   "eps_full": 0.003155380089061432,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm10",
+   "eps_full": 0.02156306390229978,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm12",
+   "eps_full": 0.01883044638996017,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm13",
+   "eps_full": 0.0071317292744874205,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm3",
+   "eps_full": 0.005134557445146764,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm4",
+   "eps_full": 0.007322339078440295,
+   "joint": true
+  },
+  {
+   "filename": "10.1021je00028a029.Isotherm10",
+   "eps_full": 0.013558904225918687,
+   "joint": true
+  },
+  {
+   "filename": "10.1021je00028a029.Isotherm12",
+   "eps_full": 0.013558904225918687,
+   "joint": true
+  },
+  {
+   "filename": "10.1021je00028a029.Isotherm17",
+   "eps_full": 0.03851987482116115,
+   "joint": false
+  },
+  {
+   "filename": "10.1021je00028a029.Isotherm19",
+   "eps_full": 0.010841012841335733,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jp304631m.Isotherm25",
+   "eps_full": 0.013328372403244691,
+   "joint": false
+  },
+  {
+   "filename": "10.1021la034766z.Isotherm6",
+   "eps_full": 0.01255779109836464,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm7",
+   "eps_full": 0.018249179484970984,
+   "joint": false
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm8",
+   "eps_full": 0.013616794579784854,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jacs.7b06397.Isotherm9",
+   "eps_full": 0.016495229073693655,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jp3046356.Isotherm62",
+   "eps_full": 0.019833782474576088,
+   "joint": false
+  },
+  {
+   "filename": "10.1021jp3046356.Isotherm63",
+   "eps_full": 0.020118243388368283,
+   "joint": false
+  },
+  {
+   "filename": "10.1038Ncomms1405.Isotherm4",
+   "eps_full": 0.005546241081319388,
+   "joint": true
+  },
+  {
+   "filename": "10.1038Ncomms1405.Isotherm14",
+   "eps_full": 0.005760009620687587,
+   "joint": true
+  },
+  {
+   "filename": "10.1038Ncomms1405.Isotherm15",
+   "eps_full": 0.01006014618058908,
+   "joint": true
+  },
+  {
+   "filename": "10.1038Ncomms8575.Isotherm2",
+   "eps_full": 0.012047638100902217,
+   "joint": true
+  },
+  {
+   "filename": "10.1021la036430v.Isotherm12",
+   "eps_full": 0.0035781191643974525,
+   "joint": true
+  },
+  {
+   "filename": "10.1021jp304631m.Isotherm9",
+   "eps_full": 0.015194336556658911,
+   "joint": true
+  },
+  {
+   "filename": "10.1038nmat4113.Isotherm9",
+   "eps_full": 0.01651253295744058,
+   "joint": true
+  },
+  {
+   "filename": "10.1038s41598017105184.Isotherm1",
+   "eps_full": 0.015190871794549388,
+   "joint": true
+  },
+  {
+   "filename": "10.1038ncomms8328.Isotherm2",
+   "eps_full": 0.01947587405298039,
+   "joint": true
+  },
+  {
+   "filename": "10.1039B911481e.Isotherm1",
+   "eps_full": 0.017309378643007342,
+   "joint": true
+  },
+  {
+   "filename": "10.1038ncomms8328.Isotherm6",
+   "eps_full": 0.007104579371592036,
+   "joint": true
+  },
+  {
+   "filename": "10.1038ncomms8328.Isotherm7",
+   "eps_full": 0.004548690125366917,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C0cc04089d.Isotherm9",
+   "eps_full": 0.013401511512048766,
+   "joint": false
+  },
+  {
+   "filename": "10.1038ncomms9697.Isotherm4",
+   "eps_full": 0.01573342360029094,
+   "joint": true
+  },
+  {
+   "filename": "10.1038ncomms9697.Isotherm5",
+   "eps_full": 0.008491428848827138,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C1cc12278a.Isotherm1",
+   "eps_full": 0.0247268550480779,
+   "joint": false
+  },
+  {
+   "filename": "10.1039C1sc00354b.Isotherm18",
+   "eps_full": 0.0038137745465062125,
+   "joint": false
+  },
+  {
+   "filename": "10.1039C0cc04089d.Isotherm1",
+   "eps_full": 0.00911756197799404,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C0cc04089d.Isotherm3",
+   "eps_full": 0.003495067489617055,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C1sc00354b.Isotherm14",
+   "eps_full": 0.010252647159687444,
+   "joint": false
+  },
+  {
+   "filename": "10.1039C1sc00354b.Isotherm16",
+   "eps_full": 0.004795870004321032,
+   "joint": false
+  },
+  {
+   "filename": "10.1038ncomms9697.Isotherm2",
+   "eps_full": 0.01420240205062492,
+   "joint": true
+  },
+  {
+   "filename": "10.1038ncomms9697.Isotherm3",
+   "eps_full": 0.009592986371517329,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C1sc00354b.Isotherm25",
+   "eps_full": 0.009470228297534342,
+   "joint": false
+  },
+  {
+   "filename": "10.1039C1sc00354b.Isotherm22",
+   "eps_full": 0.004223336893464805,
+   "joint": false
+  },
+  {
+   "filename": "10.1039C2cc31792c.Isotherm21",
+   "eps_full": 0.005568717188363891,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C2cc31792c.Isotherm27",
+   "eps_full": 0.008145190743154439,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C2cc31792c.Isotherm8",
+   "eps_full": 0.010135562237564498,
+   "joint": false
+  },
+  {
+   "filename": "10.1039C2cc31792c.Isotherm9",
+   "eps_full": 0.010953175855851486,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C2ce26701b.Isotherm1",
+   "eps_full": 0.008855942985109444,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C2cc31792c.Isotherm25",
+   "eps_full": 0.008033379037078492,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C2cc31792c.Isotherm16",
+   "eps_full": 0.010206885364437987,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C2cc31792c.Isotherm17",
+   "eps_full": 0.005622883492376381,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C2cc31792c.Isotherm18",
+   "eps_full": 0.010773026584536712,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C2cc31792c.Isotherm14",
+   "eps_full": 0.010906835007223241,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C3cc46597g.isotherm13",
+   "eps_full": 0.014229393606620445,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C3cc46597g.isotherm2",
+   "eps_full": 0.021831135519594782,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C3ee42394h.Isotherm1",
+   "eps_full": 0.0031411106339840835,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C3cc46597g.isotherm1",
+   "eps_full": 0.01897999815199134,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C3cc46597g.isotherm11",
+   "eps_full": 0.021846604712980222,
+   "joint": false
+  },
+  {
+   "filename": "10.1039C3cc46597g.isotherm12",
+   "eps_full": 0.017899339378090618,
+   "joint": false
+  },
+  {
+   "filename": "10.1039C3sc52348a.Isotherm3",
+   "eps_full": 0.03531205424279035,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C4cc00375f.Isotherm9",
+   "eps_full": 0.007201318357632097,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C4ee00143e.Isotherm41",
+   "eps_full": 0.011483092574580706,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c2cc37174j.Isotherm1-2",
+   "eps_full": 0.005980739119077611,
+   "joint": true
+  },
+  {
+   "filename": "10.1039C4ee00143e.Isotherm56",
+   "eps_full": 0.01105127225073569,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c3ce41428k.Isotherm2",
+   "eps_full": 0.0028853565791612727,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c3sc52348a.Isotherm30",
+   "eps_full": 0.03453689935430208,
+   "joint": false
+  },
+  {
+   "filename": "10.1039C4ra07128j.Isotherm1",
+   "eps_full": 0.007204423813676109,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c4cc09999k.Isotherm1",
+   "eps_full": 0.01296641365432416,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c4cc09999k.Isotherm2",
+   "eps_full": 0.02489636243729979,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c4dt03594a.Isotherm5",
+   "eps_full": 0.019076076711504908,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c3py00647f.Isotherm15",
+   "eps_full": 0.0018806592249707846,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c4cc09679g.Isotherm5",
+   "eps_full": 0.007621341720488199,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c4ce01400f.Isotherm1",
+   "eps_full": 0.004101959943385426,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c4ta07115h.Isotherm3",
+   "eps_full": 0.019690465581011393,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c4ta06496h.Isotherm1",
+   "eps_full": 0.01992205858879815,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c3ra46240d.Isotherm18",
+   "eps_full": 0.00432267130788078,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c4ta07115h.Isotherm15",
+   "eps_full": 0.010678585774581988,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c5ce01047k.Isotherm3",
+   "eps_full": 0.004127831316161183,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ce01047k.Isotherm4",
+   "eps_full": 0.036205832420601367,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c4ta07115h.Isotherm11",
+   "eps_full": 0.028345366394862032,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c4ta07115h.Isotherm12",
+   "eps_full": 0.028345366394862032,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c4ta07115h.Isotherm13",
+   "eps_full": 0.0036285341893968364,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c4ta07115h.Isotherm14",
+   "eps_full": 0.0036285341893968364,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5dt03137k.Isotherm1",
+   "eps_full": 0.00983499025488171,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5dt03137k.Isotherm11",
+   "eps_full": 0.016103168969124396,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c3ra46240d.Isotherm13",
+   "eps_full": 0.0025522569533516994,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c3ra46240d.Isotherm14",
+   "eps_full": 0.0023543291968934105,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5dt02089a.Isotherm7",
+   "eps_full": 0.009190466219221427,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ra12700a.Isotherm6",
+   "eps_full": 0.026508150854112816,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c5dt00421g.Isotherm6",
+   "eps_full": 0.017164241446956788,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c5dt00909j.Isotherm1",
+   "eps_full": 0.012967176832819744,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm27",
+   "eps_full": 0.008171221154615587,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5dt03137k.Isotherm2",
+   "eps_full": 0.003970929290434753,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm16",
+   "eps_full": 0.009781210302510413,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm19",
+   "eps_full": 0.0032675086766492116,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c6ra01717g.Isotherm2",
+   "eps_full": 0.009205820160868806,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm20",
+   "eps_full": 0.0031167940469341367,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm21",
+   "eps_full": 0.0030970462599612873,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm36",
+   "eps_full": 0.014196704151299578,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm37",
+   "eps_full": 0.006088010373711568,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm39",
+   "eps_full": 0.0035438806233133208,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm29",
+   "eps_full": 0.0051487270743754265,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm30",
+   "eps_full": 0.0034935023135987783,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm31",
+   "eps_full": 0.003967054947293616,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c6ra04859e.Isotherm21",
+   "eps_full": 0.0040898710552756635,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm32",
+   "eps_full": 0.007986813037211615,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm33",
+   "eps_full": 0.0021914598447478656,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c6ra04859e.Isotherm69",
+   "eps_full": 0.02795981359998972,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c5ta05997f.Isotherm1",
+   "eps_full": 0.004970444386422362,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c5ta05997f.Isotherm2",
+   "eps_full": 0.009418642532513712,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta05997f.Isotherm4",
+   "eps_full": 0.014729626210310232,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c6ra04859e.Isotherm26",
+   "eps_full": 0.0036554679795737363,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm40",
+   "eps_full": 0.0025967178643906694,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm7",
+   "eps_full": 0.0064011903573573115,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm8",
+   "eps_full": 0.011333442990653135,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c5ta08436a.Isotherm9",
+   "eps_full": 0.009749154780909493,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c6cc06637b.Isotherm7",
+   "eps_full": 0.008262956971722552,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c6cc09906h.Isotherm5",
+   "eps_full": 0.003995679884472187,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c8ce01397g.Isotherm33",
+   "eps_full": 0.01472837529019298,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c8ce01397g.Isotherm34",
+   "eps_full": 0.010999599126827016,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c6ra04859e.Isotherm15",
+   "eps_full": 0.0060771087989930864,
+   "joint": true
+  },
+  {
+   "filename": "10.108001496395.2010.513360.Isotherm4",
+   "eps_full": 0.01433490688240259,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c7ta01179b.Isotherm5",
+   "eps_full": 0.006216962331911009,
+   "joint": true
+  },
+  {
+   "filename": "10.108008927020902865923.isotherm3",
+   "eps_full": 0.021319265870488015,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c8ce01397g.Isotherm49",
+   "eps_full": 0.01472837529019298,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c6ra04859e.Isotherm33",
+   "eps_full": 0.0054169068173598725,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c6ra04859e.Isotherm34",
+   "eps_full": 0.00848799126644889,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c6ra04859e.Isotherm35",
+   "eps_full": 0.005565019500767222,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c8ce01397g.Isotherm39",
+   "eps_full": 0.006123502338301567,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c8ce01397g.Isotherm40",
+   "eps_full": 0.005063491341811787,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c8ce01397g.Isotherm41",
+   "eps_full": 0.01792719138527253,
+   "joint": false
+  },
+  {
+   "filename": "10.1107S2052520615022295.Isotherm1",
+   "eps_full": 0.010184385484521533,
+   "joint": true
+  },
+  {
+   "filename": "10.108008927020902865923.isotherm8",
+   "eps_full": 0.008578987361523654,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c9ta07510k.Isotherm3",
+   "eps_full": 0.004101754734032682,
+   "joint": true
+  },
+  {
+   "filename": "10.1039c8ce01397g.Isotherm36",
+   "eps_full": 0.007325824412329515,
+   "joint": false
+  },
+  {
+   "filename": "10.1039c8ce01397g.Isotherm37",
+   "eps_full": 0.018859987097324525,
+   "joint": false
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm26",
+   "eps_full": 0.024052515266544436,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1194237.Isotherm1",
+   "eps_full": 0.011038642648037045,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm40",
+   "eps_full": 0.02592960884328636,
+   "joint": false
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm11",
+   "eps_full": 0.004197315917403232,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm12",
+   "eps_full": 0.005131564420791595,
+   "joint": true
+  },
+  {
+   "filename": "10.1166jnn.2010.1395.Isotherm21",
+   "eps_full": 0.009542772306203031,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm18",
+   "eps_full": 0.009813209602718743,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm19",
+   "eps_full": 0.004254846987760585,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm20",
+   "eps_full": 0.009575653416836713,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm37",
+   "eps_full": 0.013268824862552837,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm38",
+   "eps_full": 0.007500189585291167,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm39",
+   "eps_full": 0.036586502630748335,
+   "joint": false
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm9",
+   "eps_full": 0.003250828216630902,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm15",
+   "eps_full": 0.006351119280702315,
+   "joint": true
+  },
+  {
+   "filename": "10.1126science.1217544.Isotherm17",
+   "eps_full": 0.00790727582219195,
+   "joint": true
+  },
+  {
+   "filename": "10.126002636174.33.2.223.Isotherm12",
+   "eps_full": 0.01576637748226459,
+   "joint": true
+  },
+  {
+   "filename": "10.2533chimia.2015.248.Isotherm6",
+   "eps_full": 0.015343569367070736,
+   "joint": true
+  },
+  {
+   "filename": "10.3390molecules23040889.Isotherm3",
+   "eps_full": 0.006532193659326824,
+   "joint": true
+  },
+  {
+   "filename": "10.3390en9030189.Isotherm18",
+   "eps_full": 0.006092381734947153,
+   "joint": true
+  },
+  {
+   "filename": "10.1126sciadv.ade1473.Isotherm8",
+   "eps_full": 0.07495913608996495,
+   "joint": false
+  },
+  {
+   "filename": "10.8888Ja909263x.Isotherm2",
+   "eps_full": 0.013142693310308996,
+   "joint": false
+  },
+  {
+   "filename": "10.1126sciadv.ade1473.Isotherm3",
+   "eps_full": 0.03646041301541899,
+   "joint": false
+  },
+  {
+   "filename": "10.11770263617415619541.Isotherm2",
+   "eps_full": 0.0009984704769297192,
+   "joint": true
+  }
+ ]
+}

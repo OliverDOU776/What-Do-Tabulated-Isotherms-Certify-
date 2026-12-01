@@ -4,15 +4,12 @@ These MP4s show actual interactions with the [public isotherm certifier](https:/
 
 | Recording | User workflow | Practical value and source |
 |---|---|---|
-| [Screen materials](screen-materials.mp4) | Ask whether CO₂/N₂ selectivity reaches 50 at 1 bar and 15% CO₂, run the query over 90 real pairs, filter the undetermined ones, inspect one material, loosen the Henry cap and export the CSV. | A shortlist that holds for every isotherm consistent with the tables, and the materials a best-fit screen would have passed without support. The browser performs lookups in envelope tables compiled by the Python package. |
+| [Screen materials](screen-materials.mp4) | Ask whether CO₂/N₂ selectivity reaches 50 at 1 bar and 15% CO₂, run the check over 90 real pairs, filter the undetermined ones, inspect one material, loosen the Henry bound and export the CSV. | Certified yes, certified no and undetermined calls under the stated tolerance and Henry bound, and the materials a best-fit screen would have passed without certification. The browser performs lookups in envelope tables compiled by the Python package. |
 | [Trust an extrapolation](trust-extrapolation.mp4) | Pick a real record whose upper 90% is hidden, compare six fits with the certified band, reveal the hidden measurements, and repeat on a record where the band misses some points. | See how far a single isotherm supports conclusions beyond its last point. Bands and fits were computed from the visible points only; records are a random sample of the paper's held-out test set (records measured up to at most 10 bar). |
-| [Plan a measurement](plan-measurement.mp4) | Start from two zeolite 13X records cut at 1 bar and an undetermined target, read the lookahead advice, add the real CO₂ points and then the real N₂ points above 1 bar. | Learn which measurement decides a query before making it. The added points are the real ones from the source record; intervals after each extension were compiled by the Python package. |
+| [Add measurements](plan-measurement.mp4) | Start from two zeolite 13X records cut at 1 bar and an undetermined check, read the suggested measurement, add the real CO₂ points and then the real N₂ points above 1 bar. | See how the certified interval responds to added points; the suggestion is a heuristic, not a certified resolution. The added points are the real ones from the source record; intervals after each extension were compiled by the Python package. |
 
-Certified answers are relative to IAST, the isotherm class, the tolerance and the Henry cap. They are not predictions for real mixtures. `../explorer/data/reference.json` holds values from the Python engine that `tests/test_explorer.mjs` compares with the browser engine.
+Certified calls are relative to IAST, the isotherm class, the tolerance and the Henry bound. They are not predictions for real mixtures. `../explorer/data/reference.json` holds values from the Python engine that `tests/test_explorer.mjs` compares with the browser engine.
 
-## Opening cartoon
-
-`hero.mp4` / `hero.gif` is the sixteen-second looping summary at the top of the project page and the README: flue gas meets a zeolite that keeps CO₂ and lets N₂ pass, two isotherm tables are measured up to 1 bar, fitted models disagree, IsoCert certifies an interval and names the measurement that settles the question. The drawing is schematic and was authored as a CSS-animated SVG by Gemini 4 Argon from a written brief (`scripts/hero_story.html`); every number in it is computed from the zeolite 13X records shown in the planning view. Render it again with `python scripts/render_hero.py` (headless Chromium, frame-accurate seeking, FFmpeg).
 
 ## Repeat the workflow
 
@@ -23,7 +20,6 @@ To rebuild the explorer data from ISODB records (about three CPU-hours; download
 ```sh
 python -m pip install -e '.[demo]'
 python scripts/build_explorer_data.py --raw isodb_cache --only screen,extrapolate,measure,reference
-python scripts/build_figures.py
 ```
 
 To record and encode the clips again (FFmpeg with libx264 required):

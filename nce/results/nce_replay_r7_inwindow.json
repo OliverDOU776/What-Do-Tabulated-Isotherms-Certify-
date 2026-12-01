@@ -1,0 +1,562 @@
+{
+ "0.01_inwin_any": {
+  "intervals": {
+   "MCM-41-aminopyridine": null,
+   "MCM-41-methylaminopyridine": null,
+   "MOF-1M'-Li": [
+    462.6032758287088,
+    4316.444315033303
+   ],
+   "TPA-Activated at 90C": [
+    534.1520665941028,
+    2239.2360133131974
+   ],
+   "MIL-53(Fe)": null,
+   "TPA-Activated at 180C": [
+    243.12115649245396,
+    1067.2223852146183
+   ],
+   "CMS KP 407": [
+    432.9461872455818,
+    766.7462168922934
+   ],
+   "Amino-MIL-53(Al)": [
+    13.791960212773464,
+    Infinity
+   ],
+   "MIL-53": null,
+   "Cu(BDC) (60mL DMF 100W Microwave)": null
+  },
+  "info": {
+   "MCM-41-aminopyridine": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "MCM-41-methylaminopyridine": {
+    "co2": {
+     "n_records": 2,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "MOF-1M'-Li": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "TPA-Activated at 90C": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "MIL-53(Fe)": {
+    "co2": {
+     "n_records": 2,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "TPA-Activated at 180C": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "CMS KP 407": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "Amino-MIL-53(Al)": {
+    "co2": {
+     "n_records": 4,
+     "n_inwin": 2,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "MIL-53": {
+    "co2": {
+     "n_records": 3,
+     "n_inwin": 1,
+     "n_missing": 1
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "Cu(BDC) (60mL DMF 100W Microwave)": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   }
+  },
+  "adjacent": [
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable"
+  ],
+  "n_rev": 3,
+  "n_eval": 3
+ },
+ "0.01_inwin_all": {
+  "intervals": {
+   "MCM-41-aminopyridine": null,
+   "MCM-41-methylaminopyridine": null,
+   "MOF-1M'-Li": [
+    462.6032758287088,
+    4316.444315033303
+   ],
+   "TPA-Activated at 90C": [
+    534.1520665941028,
+    2239.2360133131974
+   ],
+   "MIL-53(Fe)": null,
+   "TPA-Activated at 180C": [
+    243.12115649245396,
+    1067.2223852146183
+   ],
+   "CMS KP 407": [
+    432.9461872455818,
+    766.7462168922934
+   ],
+   "Amino-MIL-53(Al)": null,
+   "MIL-53": null,
+   "Cu(BDC) (60mL DMF 100W Microwave)": null
+  },
+  "info": {
+   "MCM-41-aminopyridine": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "MCM-41-methylaminopyridine": {
+    "co2": {
+     "n_records": 2,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "MOF-1M'-Li": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "TPA-Activated at 90C": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "MIL-53(Fe)": {
+    "co2": {
+     "n_records": 2,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "TPA-Activated at 180C": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "CMS KP 407": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "Amino-MIL-53(Al)": {
+    "co2": {
+     "n_records": 4,
+     "n_inwin": 2,
+     "n_missing": 0
+    }
+   },
+   "MIL-53": {
+    "co2": {
+     "n_records": 3,
+     "n_inwin": 1,
+     "n_missing": 1
+    }
+   },
+   "Cu(BDC) (60mL DMF 100W Microwave)": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   }
+  },
+  "adjacent": [
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable",
+   "not_evaluable"
+  ],
+  "n_rev": 2,
+  "n_eval": 2
+ },
+ "0.02_inwin_any": {
+  "intervals": {
+   "MCM-41-aminopyridine": null,
+   "MCM-41-methylaminopyridine": null,
+   "MOF-1M'-Li": [
+    391.3981646261248,
+    5439.753195487938
+   ],
+   "TPA-Activated at 90C": [
+    444.85212031884885,
+    2543.225666594201
+   ],
+   "MIL-53(Fe)": null,
+   "TPA-Activated at 180C": [
+    195.1824970715684,
+    1199.9242784005567
+   ],
+   "CMS KP 407": [
+    383.32159296007177,
+    866.1842770255014
+   ],
+   "Amino-MIL-53(Al)": [
+    0.0,
+    Infinity
+   ],
+   "MIL-53": null,
+   "Cu(BDC) (60mL DMF 100W Microwave)": null
+  },
+  "info": {
+   "MCM-41-aminopyridine": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "MCM-41-methylaminopyridine": {
+    "co2": {
+     "n_records": 2,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "MOF-1M'-Li": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "TPA-Activated at 90C": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "MIL-53(Fe)": {
+    "co2": {
+     "n_records": 2,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "TPA-Activated at 180C": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "CMS KP 407": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "Amino-MIL-53(Al)": {
+    "co2": {
+     "n_records": 4,
+     "n_inwin": 2,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "MIL-53": {
+    "co2": {
+     "n_records": 3,
+     "n_inwin": 1,
+     "n_missing": 1
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "Cu(BDC) (60mL DMF 100W Microwave)": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   }
+  },
+  "adjacent": [
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable"
+  ],
+  "n_rev": 3,
+  "n_eval": 3
+ },
+ "0.02_inwin_all": {
+  "intervals": {
+   "MCM-41-aminopyridine": null,
+   "MCM-41-methylaminopyridine": null,
+   "MOF-1M'-Li": [
+    391.3981646261248,
+    5439.753195487938
+   ],
+   "TPA-Activated at 90C": [
+    444.85212031884885,
+    2543.225666594201
+   ],
+   "MIL-53(Fe)": null,
+   "TPA-Activated at 180C": [
+    195.1824970715684,
+    1199.9242784005567
+   ],
+   "CMS KP 407": [
+    383.32159296007177,
+    866.1842770255014
+   ],
+   "Amino-MIL-53(Al)": null,
+   "MIL-53": null,
+   "Cu(BDC) (60mL DMF 100W Microwave)": null
+  },
+  "info": {
+   "MCM-41-aminopyridine": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "MCM-41-methylaminopyridine": {
+    "co2": {
+     "n_records": 2,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   },
+   "MOF-1M'-Li": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "TPA-Activated at 90C": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "MIL-53(Fe)": {
+    "co2": {
+     "n_records": 2,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "TPA-Activated at 180C": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "CMS KP 407": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    },
+    "ch4": {
+     "n_records": 1,
+     "n_inwin": 1,
+     "n_missing": 0
+    }
+   },
+   "Amino-MIL-53(Al)": {
+    "co2": {
+     "n_records": 4,
+     "n_inwin": 2,
+     "n_missing": 0
+    }
+   },
+   "MIL-53": {
+    "co2": {
+     "n_records": 3,
+     "n_inwin": 1,
+     "n_missing": 1
+    }
+   },
+   "Cu(BDC) (60mL DMF 100W Microwave)": {
+    "co2": {
+     "n_records": 1,
+     "n_inwin": 0,
+     "n_missing": 0
+    }
+   }
+  },
+  "adjacent": [
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable",
+   "reversible",
+   "not_evaluable",
+   "not_evaluable",
+   "not_evaluable"
+  ],
+  "n_rev": 2,
+  "n_eval": 2
+ }
+}

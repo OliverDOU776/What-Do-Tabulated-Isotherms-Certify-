@@ -1,0 +1,44 @@
+{
+ "key": "13X",
+ "kind": "13X_full",
+ "fileA": "10.1016j.micromeso.2015.05.044.Isotherm12",
+ "fileB": "10.1016j.micromeso.2015.05.044.Isotherm13",
+ "y": 0.15,
+ "res": {
+  "outer": [
+   6.046563183073653,
+   7.937756572966231
+  ],
+  "inner": [
+   6.046620403532637,
+   7.937699352507247
+  ],
+  "w_up": {
+   "lnS": 7.93770573893387,
+   "checkA": {
+    "node_violation_over_qmax": 1.6679005377650657e-16,
+    "henry_over_H": 1.0000000000000002
+   },
+   "checkB": {
+    "node_violation_over_qmax": 9.523972024970705e-17,
+    "henry_over_H": 0.10961010402048266
+   },
+   "rA_over_rcap": 1.5030347288817802e-06,
+   "rB_over_rcap": 0.004222531372128596
+  },
+  "w_lo": {
+   "lnS": 6.046598189083204,
+   "checkA": {
+    "node_violation_over_qmax": 1.6679005377650657e-16,
+    "henry_over_H": 0.09977838876455268
+   },
+   "checkB": {
+    "node_violation_over_qmax": 2.0408511482080082e-16,
+    "henry_over_H": 1.0
+   },
+   "rA_over_rcap": 1.5201096749277194e-06,
+   "rB_over_rcap": 0.0006444565473327185
+  }
+ },
+ "t": 1.4552395343780518
+}

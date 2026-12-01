@@ -1,0 +1,158 @@
+{
+ "kappa10": {
+  "Langmuir": {
+   "tasks": 154,
+   "capok": 154,
+   "decided": 404,
+   "wrong": 0,
+   "wrong_capok": 0
+  },
+  "Sips": {
+   "tasks": 211,
+   "capok": 0,
+   "decided": 457,
+   "wrong": 10,
+   "wrong_outcap": 10
+  },
+  "DSL": {
+   "tasks": 225,
+   "capok": 166,
+   "decided": 536,
+   "wrong": 44,
+   "wrong_outcap": 44,
+   "wrong_capok": 0
+  },
+  "Toth": {
+   "tasks": 210,
+   "capok": 164,
+   "decided": 471,
+   "wrong": 6,
+   "wrong_capok": 0,
+   "wrong_outcap": 6
+  },
+  "UNILAN": {
+   "tasks": 190,
+   "capok": 186,
+   "decided": 448,
+   "wrong": 2,
+   "wrong_capok": 0,
+   "wrong_outcap": 2
+  }
+ },
+ "kappa100": {
+  "Langmuir": {
+   "tasks": 154,
+   "capok": 154,
+   "decided": 339,
+   "wrong": 0,
+   "wrong_capok": 0
+  },
+  "Sips": {
+   "tasks": 211,
+   "capok": 0,
+   "decided": 348,
+   "wrong": 3,
+   "wrong_outcap": 3
+  },
+  "DSL": {
+   "tasks": 225,
+   "capok": 168,
+   "decided": 464,
+   "wrong": 41,
+   "wrong_outcap": 41,
+   "wrong_capok": 0
+  },
+  "Toth": {
+   "tasks": 210,
+   "capok": 179,
+   "decided": 358,
+   "wrong": 0,
+   "wrong_capok": 0,
+   "wrong_outcap": 0
+  },
+  "UNILAN": {
+   "tasks": 190,
+   "capok": 186,
+   "decided": 361,
+   "wrong": 0,
+   "wrong_capok": 0
+  }
+ },
+ "kappa1000": {
+  "Langmuir": {
+   "tasks": 154,
+   "capok": 154,
+   "decided": 295,
+   "wrong": 0,
+   "wrong_capok": 0
+  },
+  "Sips": {
+   "tasks": 211,
+   "capok": 0,
+   "decided": 274,
+   "wrong": 1,
+   "wrong_outcap": 1
+  },
+  "DSL": {
+   "tasks": 225,
+   "capok": 169,
+   "decided": 385,
+   "wrong": 35,
+   "wrong_outcap": 35,
+   "wrong_capok": 0
+  },
+  "Toth": {
+   "tasks": 210,
+   "capok": 186,
+   "decided": 301,
+   "wrong": 0,
+   "wrong_capok": 0,
+   "wrong_outcap": 0
+  },
+  "UNILAN": {
+   "tasks": 190,
+   "capok": 189,
+   "decided": 309,
+   "wrong": 0,
+   "wrong_capok": 0
+  }
+ },
+ "outcap_kappa10": {
+  "Sips": {
+   "n": 211,
+   "ratio_median": Infinity,
+   "ratio_q90": NaN,
+   "ratio_max": Infinity,
+   "gas_B_share": 0.0,
+   "frac_ratio_le_10": 0.0,
+   "frac_ratio_le_100": 0.0
+  },
+  "DSL": {
+   "n": 59,
+   "ratio_median": 49676267341.36739,
+   "ratio_q90": 1.3669967352791341e+21,
+   "ratio_max": 6.619475941806327e+22,
+   "gas_B_share": 0.7457627118644068,
+   "frac_ratio_le_10": 0.03389830508474576,
+   "frac_ratio_le_100": 0.05084745762711865
+  },
+  "Toth": {
+   "n": 46,
+   "ratio_median": 114.5857133883853,
+   "ratio_q90": 185168362.6064579,
+   "ratio_max": 3.371066473780417e+26,
+   "gas_B_share": 0.43478260869565216,
+   "frac_ratio_le_10": 0.32608695652173914,
+   "frac_ratio_le_100": 0.4782608695652174
+  },
+  "UNILAN": {
+   "n": 4,
+   "ratio_median": 16.65527099092707,
+   "ratio_q90": 685.6826629742756,
+   "ratio_max": 972.0102882731018,
+   "gas_B_share": 0.25,
+   "frac_ratio_le_10": 0.0,
+   "frac_ratio_le_100": 0.75
+  }
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "lost_ambient": 22,
+ "finite": 7,
+ "bracket": 15,
+ "flagged": 6,
+ "by_pair": {
+  "Carbon Dioxide/Nitrogen": 8,
+  "Carbon Dioxide/Methane": 6,
+  "Methane/Nitrogen": 6,
+  "Propene/N-propane": 1,
+  "Carbon Dioxide/Hydrogen": 1
+ },
+ "rows": [
+  {
+   "pair": "Carbon Dioxide/Nitrogen",
+   "adsorbent": "13X zeolite with Si/Al = 1.4",
+   "T": 313.0,
+   "lo": 5.554638897184981,
+   "up": 21.356640850309983,
+   "cl_finite": true,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Nitrogen",
+   "adsorbent": "13X zeolite with Si/Al = 1.4",
+   "T": 298.0,
+   "lo": 5.255261455778731,
+   "up": 10.817090069059981,
+   "cl_finite": true,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Nitrogen",
+   "adsorbent": "FIR-2-ht",
+   "T": 298.0,
+   "lo": 11.109143291716231,
+   "up": Infinity,
+   "cl_finite": false,
+   "flags": [
+    "Nitrogen record constant or below 0.001 mmol/g",
+    "Nitrogen record 100-fold below the same material"
+   ]
+  },
+  {
+   "pair": "Carbon Dioxide/Nitrogen",
+   "adsorbent": "Cu-hfipbb",
+   "T": 303.0,
+   "lo": -Infinity,
+   "up": 14.911328350309981,
+   "cl_finite": false,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Nitrogen",
+   "adsorbent": "ZIF-90",
+   "T": 303.0,
+   "lo": -Infinity,
+   "up": Infinity,
+   "cl_finite": false,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Nitrogen",
+   "adsorbent": "CuBTTri-mmen",
+   "T": 308.0,
+   "lo": 5.321179424528731,
+   "up": 14.322644268278731,
+   "cl_finite": true,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Nitrogen",
+   "adsorbent": "CuBTC/VACNT",
+   "T": 298.0,
+   "lo": 1.7835817682787314,
+   "up": 11.232739483122481,
+   "cl_finite": true,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Nitrogen",
+   "adsorbent": "Zeolite 5A",
+   "T": 303.0,
+   "lo": 5.230542217497481,
+   "up": 9.761487041716231,
+   "cl_finite": true,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Methane",
+   "adsorbent": "Zn-MOF",
+   "T": 298.0,
+   "lo": -Infinity,
+   "up": -6.999664306640625,
+   "cl_finite": false,
+   "flags": [
+    "Carbon Dioxide record 100-fold below the same material"
+   ]
+  },
+  {
+   "pair": "Carbon Dioxide/Methane",
+   "adsorbent": "RF-ACX",
+   "T": 303.0,
+   "lo": 10.976715087890625,
+   "up": Infinity,
+   "cl_finite": false,
+   "flags": [
+    "Methane record 100-fold below the same material"
+   ]
+  },
+  {
+   "pair": "Carbon Dioxide/Methane",
+   "adsorbent": "Zeolite KX@KA core-shell",
+   "T": 298.0,
+   "lo": -Infinity,
+   "up": 9.247283935546875,
+   "cl_finite": false,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Methane",
+   "adsorbent": "Cu-hfipbb",
+   "T": 303.0,
+   "lo": -Infinity,
+   "up": Infinity,
+   "cl_finite": false,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Methane",
+   "adsorbent": "ZIF-90",
+   "T": 303.0,
+   "lo": -Infinity,
+   "up": Infinity,
+   "cl_finite": false,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Methane",
+   "adsorbent": "MOF-205-OBn",
+   "T": 298.0,
+   "lo": -5.045013427734375,
+   "up": -3.106842041015625,
+   "cl_finite": true,
+   "flags": []
+  },
+  {
+   "pair": "Methane/Nitrogen",
+   "adsorbent": "RF-ACX",
+   "T": 303.0,
+   "lo": -Infinity,
+   "up": -8.269500732421875,
+   "cl_finite": false,
+   "flags": [
+    "Methane record 100-fold below the same material"
+   ]
+  },
+  {
+   "pair": "Methane/Nitrogen",
+   "adsorbent": "FIR-2-ht",
+   "T": 298.0,
+   "lo": 9.904632568359375,
+   "up": Infinity,
+   "cl_finite": false,
+   "flags": [
+    "Nitrogen record constant or below 0.001 mmol/g",
+    "Nitrogen record 100-fold below the same material"
+   ]
+  },
+  {
+   "pair": "Methane/Nitrogen",
+   "adsorbent": "Mn3(HCOO)6",
+   "T": 298.0,
+   "lo": 6.537322998046875,
+   "up": Infinity,
+   "cl_finite": false,
+   "flags": [
+    "Methane record above 40 mmol/g at or below 1 bar"
+   ]
+  },
+  {
+   "pair": "Methane/Nitrogen",
+   "adsorbent": "MIL-53(Cr)",
+   "T": 303.0,
+   "lo": -Infinity,
+   "up": -7.210235595703125,
+   "cl_finite": false,
+   "flags": []
+  },
+  {
+   "pair": "Methane/Nitrogen",
+   "adsorbent": "ZIF-90",
+   "T": 303.0,
+   "lo": -Infinity,
+   "up": Infinity,
+   "cl_finite": false,
+   "flags": []
+  },
+  {
+   "pair": "Methane/Nitrogen",
+   "adsorbent": "Cu-hfipbb",
+   "T": 303.0,
+   "lo": -Infinity,
+   "up": Infinity,
+   "cl_finite": false,
+   "flags": []
+  },
+  {
+   "pair": "Propene/N-propane",
+   "adsorbent": "Carbon Nanotube",
+   "T": 298.0,
+   "lo": -Infinity,
+   "up": -12.236480712890625,
+   "cl_finite": false,
+   "flags": []
+  },
+  {
+   "pair": "Carbon Dioxide/Hydrogen",
+   "adsorbent": "BPL Activated Carbon",
+   "T": 313.0,
+   "lo": 4.545321460729266,
+   "up": 8.012423511510516,
+   "cl_finite": true,
+   "flags": []
+  }
+ ],
+ "base": {
+  "Carbon Dioxide/Methane": {
+   "contention": 24,
+   "materials": 347
+  },
+  "Methane/Nitrogen": {
+   "contention": 34,
+   "materials": 156
+  },
+  "Carbon Dioxide/Nitrogen": {
+   "contention": 25,
+   "materials": 153
+  },
+  "Ethene/Ethane": {
+   "contention": 9,
+   "materials": 70
+  },
+  "Ethane/Methane": {
+   "contention": 1,
+   "materials": 43
+  },
+  "Oxygen/Nitrogen": {
+   "contention": 13,
+   "materials": 30
+  },
+  "Acetylene/Ethene": {
+   "contention": 6,
+   "materials": 30
+  },
+  "Carbon Dioxide/Carbon monoxide": {
+   "contention": 5,
+   "materials": 23
+  },
+  "Propene/N-propane": {
+   "contention": 9,
+   "materials": 29
+  },
+  "Acetylene/Carbon Dioxide": {
+   "contention": 2,
+   "materials": 29
+  },
+  "Carbon Dioxide/Hydrogen": {
+   "contention": 3,
+   "materials": 23
+  }
+ },
+ "carry_finite": {
+  "Acetylene/Carbon Dioxide": {
+   "contention": 2,
+   "materials": 29,
+   "largest_lo": 1.988525390625
+  },
+  "Acetylene/Ethene": {
+   "contention": 6,
+   "materials": 30,
+   "largest_lo": 2.21649169921875
+  },
+  "Carbon Dioxide/Carbon monoxide": {
+   "contention": 5,
+   "materials": 23,
+   "largest_lo": 3.9532470703125
+  },
+  "Carbon Dioxide/Hydrogen": {
+   "contention": 4,
+   "materials": 24,
+   "largest_lo": 6.739382740026141
+  },
+  "Carbon Dioxide/Methane": {
+   "contention": 24,
+   "materials": 348,
+   "largest_lo": 5.89874267578125
+  },
+  "Carbon Dioxide/Nitrogen": {
+   "contention": 28,
+   "materials": 156,
+   "largest_lo": 6.216107403044356
+  },
+  "Ethane/Methane": {
+   "contention": 1,
+   "materials": 43,
+   "largest_lo": 9.16900634765625
+  },
+  "Ethene/Ethane": {
+   "contention": 9,
+   "materials": 70,
+   "largest_lo": 2.78961181640625
+  },
+  "Methane/Nitrogen": {
+   "contention": 34,
+   "materials": 156,
+   "largest_lo": 2.57080078125
+  },
+  "Oxygen/Nitrogen": {
+   "contention": 13,
+   "materials": 30,
+   "largest_lo": 0.2876329342748487
+  },
+  "Propene/N-propane": {
+   "contention": 9,
+   "materials": 29,
+   "largest_lo": 2.9754638671875
+  }
+ },
+ "carry_unflagged": {
+  "Acetylene/Carbon Dioxide": {
+   "contention": 2,
+   "materials": 29,
+   "largest_lo": 1.988525390625
+  },
+  "Acetylene/Ethene": {
+   "contention": 6,
+   "materials": 30,
+   "largest_lo": 2.21649169921875
+  },
+  "Carbon Dioxide/Carbon monoxide": {
+   "contention": 5,
+   "materials": 23,
+   "largest_lo": 3.9532470703125
+  },
+  "Carbon Dioxide/Hydrogen": {
+   "contention": 4,
+   "materials": 24,
+   "largest_lo": 6.739382740026141
+  },
+  "Carbon Dioxide/Methane": {
+   "contention": 27,
+   "materials": 351,
+   "largest_lo": 5.89874267578125
+  },
+  "Carbon Dioxide/Nitrogen": {
+   "contention": 30,
+   "materials": 158,
+   "largest_lo": 6.216107403044356
+  },
+  "Ethane/Methane": {
+   "contention": 1,
+   "materials": 43,
+   "largest_lo": 9.16900634765625
+  },
+  "Ethene/Ethane": {
+   "contention": 9,
+   "materials": 70,
+   "largest_lo": 2.78961181640625
+  },
+  "Methane/Nitrogen": {
+   "contention": 36,
+   "materials": 158,
+   "largest_lo": 2.57080078125
+  },
+  "Oxygen/Nitrogen": {
+   "contention": 13,
+   "materials": 30,
+   "largest_lo": 0.2876329342748487
+  },
+  "Propene/N-propane": {
+   "contention": 9,
+   "materials": 30,
+   "largest_lo": 2.9754638671875
+  }
+ },
+ "carry_all": {
+  "Acetylene/Carbon Dioxide": {
+   "contention": 2,
+   "materials": 29,
+   "largest_lo": 1.988525390625
+  },
+  "Acetylene/Ethene": {
+   "contention": 6,
+   "materials": 30,
+   "largest_lo": 2.21649169921875
+  },
+  "Carbon Dioxide/Carbon monoxide": {
+   "contention": 5,
+   "materials": 23,
+   "largest_lo": 3.9532470703125
+  },
+  "Carbon Dioxide/Hydrogen": {
+   "contention": 4,
+   "materials": 24,
+   "largest_lo": 6.739382740026141
+  },
+  "Carbon Dioxide/Methane": {
+   "contention": 4,
+   "materials": 352,
+   "largest_lo": 10.976715087890625
+  },
+  "Carbon Dioxide/Nitrogen": {
+   "contention": 9,
+   "materials": 159,
+   "largest_lo": 11.109143291716231
+  },
+  "Ethane/Methane": {
+   "contention": 1,
+   "materials": 43,
+   "largest_lo": 9.16900634765625
+  },
+  "Ethene/Ethane": {
+   "contention": 9,
+   "materials": 70,
+   "largest_lo": 2.78961181640625
+  },
+  "Methane/Nitrogen": {
+   "contention": 4,
+   "materials": 160,
+   "largest_lo": 9.904632568359375
+  },
+  "Oxygen/Nitrogen": {
+   "contention": 13,
+   "materials": 30,
+   "largest_lo": 0.2876329342748487
+  },
+  "Propene/N-propane": {
+   "contention": 9,
+   "materials": 30,
+   "largest_lo": 2.9754638671875
+  }
+ }
+}

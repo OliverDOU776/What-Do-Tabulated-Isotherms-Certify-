@@ -19,6 +19,13 @@ no NIST endorsement is implied. A record will be removed on request of its sourc
 The Python package does not bundle isotherm data. `isocert.isodb.fetch_isotherm` downloads records from the public
 API on the user's request; acquire and use such data under the original terms and attribution requirements.
 
+## Paper data in `nce/`
+
+`nce/results/`, `nce/figdata/` and `nce/generated/` hold quantities that this project computed from ISODB records
+(identified by ISODB filename and source DOI), from records extracted from open-access publications and data deposits
+(identified by DOI) and, for the replay of an archived ranking, from the public release of Iacomi and Llewellyn (2020).
+They retain the terms of those sources; no license over the source data is granted or implied here.
+
 ## Other material
 
 `scripts/render_demos.py` and the page layout follow the authors' companion project

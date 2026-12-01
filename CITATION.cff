@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite the manuscript when using this research software."
+message: "Please cite the preprint when using this research software."
 type: software
-title: "What Do Tabulated Isotherms Certify? Sharp Certain Answers to Mixture-Adsorption Screening Queries"
+title: "Bounds on what tabulated isotherms certify for adsorptive separation screening"
 authors:
   - family-names: Wang
     given-names: Zijia
@@ -23,7 +23,7 @@ date-released: 2026-11-09
 repository-code: "https://github.com/OliverDOU776/What-Do-Tabulated-Isotherms-Certify-"
 preferred-citation:
   type: unpublished
-  title: "What Do Tabulated Isotherms Certify? Sharp Certain Answers to Mixture-Adsorption Screening Queries"
+  title: "Bounds on what tabulated isotherms certify for adsorptive separation screening"
   authors:
     - family-names: Wang
       given-names: Zijia
@@ -46,4 +46,4 @@ preferred-citation:
       affiliation: "University of Oxford, United Kingdom"
       email: "binjian.nie@eng.ox.ac.uk"
   year: 2026
-  url: "https://github.com/OliverDOU776/What-Do-Tabulated-Isotherms-Certify-"
+  url: "https://oliverdou776.github.io/What-Do-Tabulated-Isotherms-Certify-/"

@@ -1,0 +1,83 @@
+{
+ "admission": {
+  "unstated": {
+   "not_admitted": 1418,
+   "ok": 1310,
+   "infeasible": 2
+  },
+  "excess": {
+   "ok": 197,
+   "not_admitted": 68
+  },
+  "absolute": {
+   "not_admitted": 21,
+   "ok": 35
+  }
+ },
+ "high": {
+  "excess": {
+   "points": 1830,
+   "isotherms": 119,
+   "publications": 16,
+   "cov": 0.4546448087431694,
+   "misses": 998,
+   "below": 998,
+   "above": 0,
+   "descending": 97,
+   "descending_among_misses": 89,
+   "largest_pub": "10.1007/s10450-020-00253-0",
+   "largest_pub_misses": 850,
+   "largest_pub_points": 1031,
+   "largest_pub_isotherms": 60,
+   "cov_without_largest_pub": 0.8147684605757196
+  },
+  "absolute": {
+   "points": 478,
+   "isotherms": 13,
+   "publications": 7,
+   "cov": 1.0,
+   "misses": 0,
+   "below": 0,
+   "above": 0,
+   "descending": 13,
+   "descending_among_misses": 0,
+   "largest_pub": null,
+   "largest_pub_misses": 0,
+   "largest_pub_points": 0,
+   "largest_pub_isotherms": 0,
+   "cov_without_largest_pub": 1.0
+  },
+  "unstated": {
+   "points": 3201,
+   "isotherms": 306,
+   "publications": 122,
+   "cov": 0.9593876913464542,
+   "misses": 130,
+   "below": 87,
+   "above": 43,
+   "descending": 77,
+   "descending_among_misses": 46,
+   "largest_pub": "10.1021/ef060318y",
+   "largest_pub_misses": 45,
+   "largest_pub_points": 79,
+   "largest_pub_isotherms": 2,
+   "cov_without_largest_pub": 0.9727738629083921
+  },
+  "all": {
+   "points": 5509,
+   "isotherms": 438,
+   "publications": 140,
+   "cov": 0.7952441459430024,
+   "misses": 1128,
+   "below": 1085,
+   "above": 43,
+   "descending": 187,
+   "descending_among_misses": 135,
+   "largest_pub": "10.1007/s10450-020-00253-0",
+   "largest_pub_misses": 850,
+   "largest_pub_points": 1031,
+   "largest_pub_isotherms": 60,
+   "cov_without_largest_pub": 0.9379187137114784
+  }
+ }
+}

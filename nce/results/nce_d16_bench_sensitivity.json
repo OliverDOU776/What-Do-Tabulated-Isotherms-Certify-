@@ -1,0 +1,154 @@
+{
+ "rows": 2512,
+ "rows_without_loadings": 0,
+ "records_with_uncertainty_words": {},
+ "records": 948,
+ "all": {
+  "checks": 14550,
+  "pubs": 109,
+  "cl_err": 0.052520476230684794,
+  "cl_decided": 11843,
+  "cb_err": 0.07848272366309031,
+  "cl_minus_cb": -0.025962247432405515,
+  "cl_disc": 0.037326177116369846,
+  "cb_disc": 0.04000975847767748,
+  "cl_disc_hun": 0.3780487804878049,
+  "positives_hun": 82,
+  "cl_disc_hun_n": 31,
+  "cb_disc_hun_n": 47,
+  "ce_disc_hun_n": 31,
+  "ce_pos_hun": 78,
+  "positives": 4099,
+  "cl_disc_n": 153,
+  "cl_wrong_n": 622
+ },
+ "loso_cl_err": [
+  0.049171974522292994,
+  0.05528209011737978
+ ],
+ "loso_cb_err": [
+  0.06601163788991701,
+  0.08184707752074873
+ ],
+ "loso_cl_minus_cb": [
+  -0.02787783080973525,
+  -0.010729547772537235
+ ],
+ "loso_cl_disc": [
+  0.030518819938962362,
+  0.039790575916230364
+ ],
+ "loso_cl_disc_hun": [
+  0.23880597014925373,
+  0.4696969696969697
+ ],
+ "loso_movers": [],
+ "flagged": {
+  "files": [
+   "10.1007s104500079101x.Isotherm81",
+   "10.1007s104500079101x.Isotherm82"
+  ],
+  "rows": 10,
+  "checks": 60,
+  "false_yes": 40,
+  "without": {
+   "checks": 14490,
+   "pubs": 109,
+   "cl_err": 0.04933457658726795,
+   "cl_decided": 11797,
+   "cb_err": 0.07535814190048318,
+   "cl_minus_cb": -0.02602356531321523,
+   "cl_disc": 0.037326177116369846,
+   "cb_disc": 0.04000975847767748,
+   "cl_disc_hun": 0.3780487804878049,
+   "positives_hun": 82,
+   "cl_disc_hun_n": 31,
+   "cb_disc_hun_n": 47,
+   "ce_disc_hun_n": 31,
+   "ce_pos_hun": 78,
+   "positives": 4099,
+   "cl_disc_n": 153,
+   "cl_wrong_n": 582
+  }
+ },
+ "weak_lt0.1": {
+  "checks": 4226,
+  "pubs": 68,
+  "cl_err": 0.08617594254937164,
+  "cl_decided": 3342,
+  "cb_err": 0.09439707673568819,
+  "cl_minus_cb": -0.00822113418631655,
+  "cl_disc": 0.0784431137724551,
+  "cb_disc": 0.0688622754491018,
+  "cl_disc_hun": 0.5849056603773585,
+  "positives_hun": 53,
+  "cl_disc_hun_n": 31,
+  "cb_disc_hun_n": 31,
+  "ce_disc_hun_n": 31,
+  "ce_pos_hun": 51,
+  "positives": 1670,
+  "cl_disc_n": 131,
+  "cl_wrong_n": 288
+ },
+ "weak_0.1to0.5": {
+  "checks": 6409,
+  "pubs": 96,
+  "cl_err": 0.04391255182811911,
+  "cl_decided": 5306,
+  "cb_err": 0.07369806354577928,
+  "cl_minus_cb": -0.029785511717660168,
+  "cl_disc": 0.013011152416356878,
+  "cb_disc": 0.017967781908302356,
+  "cl_disc_hun": 0.0,
+  "positives_hun": 11,
+  "cl_disc_hun_n": 0,
+  "cb_disc_hun_n": 2,
+  "ce_disc_hun_n": 0,
+  "ce_pos_hun": 11,
+  "positives": 1614,
+  "cl_disc_n": 21,
+  "cl_wrong_n": 233
+ },
+ "weak_ge0.5": {
+  "checks": 3915,
+  "pubs": 67,
+  "cl_err": 0.03161189358372457,
+  "cl_decided": 3195,
+  "cb_err": 0.07019171304885591,
+  "cl_minus_cb": -0.03857981946513134,
+  "cl_disc": 0.001226993865030675,
+  "cb_disc": 0.024539877300613498,
+  "cl_disc_hun": 0.0,
+  "positives_hun": 18,
+  "cl_disc_hun_n": 0,
+  "cb_disc_hun_n": 14,
+  "ce_disc_hun_n": 0,
+  "ce_pos_hun": 16,
+  "positives": 815,
+  "cl_disc_n": 1,
+  "cl_wrong_n": 101
+ },
+ "hun_discards": {
+  "n": 31,
+  "pubs": 6,
+  "by_pub": {
+   "10.1021/acs.energyfuels.7b02671": 15,
+   "10.1081/ss-120000320": 6,
+   "10.1021/je700183y": 4,
+   "10.1016/j.jct.2018.06.009": 4,
+   "10.1016/j.seppur.2006.11.004": 1,
+   "10.1080/01496398608058387": 1
+  },
+  "systems": {
+   "RF-700|Carbon Dioxide/Nitrogen": 15,
+   "Silicalite MOLSIV|Carbon Dioxide/Nitrogen": 4,
+   "UFZ-700|Carbon Dioxide/Nitrogen": 4,
+   "H-ZSM-5-30|Carbon Dioxide/Nitrogen": 4,
+   "H-ZSM-5-30|Methane/Nitrogen": 2,
+   "coconut AC|Methane/Hydrogen": 1,
+   "BPL Carbon|Carbon Dioxide/Methane": 1
+  },
+  "weak_loading_max": 0.092039,
+  "weak_loading_median": 0.021001
+ }
+}
