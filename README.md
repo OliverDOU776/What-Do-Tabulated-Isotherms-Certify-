@@ -27,6 +27,10 @@ Binjian Nie: [binjian.nie@eng.ox.ac.uk](mailto:binjian.nie@eng.ox.ac.uk)
 
 Isotherm fits that agree on the measured points can disagree on a mixture selectivity decision. This repository holds the preprint, the Python package that computes certified IAST selectivity intervals from pure-gas isotherm tables, the browser workbench, and the figure data, numbers and result files of the paper.
 
+![Animated schematic in six scenes: flue gas meets zeolite 13X, holding CO₂ while N₂ passes, asking if selectivity S reaches 300; loading charts show data up to 1 bar; an arrow shows IAST reading N₂ at 45.85 bar; fitted models give S from 217 to 2,018; certified 1 bar bounds span 179 to 15,481 (undetermined); 10 bar data narrow S to 423 to 2,801 (certified yes).](docs/media/hero.gif?v=20261204-1)
+
+<sub>The idea in twenty seconds. This schematic drawing shows how tabulated pure gas isotherms bound mixture selectivity, with every number taken from the paper's zeolite 13X example (NIST ISODB records of CO₂ and N₂ at 298 K), chosen for illustration.</sub>
+
 ![Figure 1 of the paper: on zeolite 13X, within-tolerance fits of the N2 table up to 1 bar fan out above 1 bar; 24 fit pairs give CO2/N2 selectivities of 217 to 2,018, the 1 bar tables certify 179 to 15,481 (S at least 300 undetermined) and the 10 bar tables certify 423 to 2,801 (certified yes); across 1,930 published pairs IAST can read the weaker gas above its last measured pressure in 59% of pairs](docs/assets/fig1.png)
 
 <sub>Figure 1 of the paper. CO₂ and N₂ on zeolite 13X at 298 K, 1 bar and 15:85 feed ([source record](https://doi.org/10.1016/j.micromeso.2015.05.044)), chosen for illustration. Intervals assume binary pressure-based IAST, the Langmuir-site class, the stated tolerance and a Henry bound H = 10 K_min.</sub>

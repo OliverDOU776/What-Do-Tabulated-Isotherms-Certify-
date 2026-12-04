@@ -11,6 +11,10 @@ These MP4s show actual interactions with the [public isotherm certifier](https:/
 Certified calls are relative to IAST, the isotherm class, the tolerance and the Henry bound. They are not predictions for real mixtures. `../explorer/data/reference.json` holds values from the Python engine that `tests/test_explorer.mjs` compares with the browser engine.
 
 
+## Opening cartoon
+
+`hero.mp4` and `hero.gif` show why screening zeolite 13X for CO₂/N₂ capture at S ≥ 300 cannot rely on fitted curves from 1 bar tables, and how certified bounds resolve the check once measurements reach 10 bar. The drawing is schematic and was authored as a CSS-animated SVG by Gemini 4 Carbon (High) from a written brief (`scripts/hero_story.html`), using exact numbers from the paper's Figure 1 example. To render the animations again, run `python scripts/render_hero.py`, which drives headless Chromium with frame-accurate seeking and encodes output through FFmpeg with libx264 (pass `--ffmpeg` or set `FFMPEG` if FFmpeg is not on the path).
+
 ## Repeat the workflow
 
 From the repository root, serve the page with `python -m http.server 8000 --directory docs` and open `http://localhost:8000/explorer/`. Operate the controls listed above.

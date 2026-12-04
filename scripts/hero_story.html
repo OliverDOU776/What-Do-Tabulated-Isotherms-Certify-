@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bounds on what tabulated isotherms certify</title>
+<style>
+  body { margin: 0; background: #ffffff; }
+  svg {
+    display: block;
+    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  /* Technical rule: every animated element uses 20s linear 0s infinite */
+  .anim {
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 0s;
+  }
+
+  /* ================= SCENE VISIBILITY & PROGRESS DOTS ================= */
+  /* Loop: 20 s total.
+     Scene 1:  0.0 -  3.2 s ( 0.0% - 16.0%)
+     Scene 2:  3.2 -  6.4 s (16.0% - 32.0%)
+     Scene 3:  6.4 -  9.6 s (32.0% - 48.0%)
+     Scene 4:  9.6 - 12.8 s (48.0% - 64.0%)
+     Scene 5: 12.8 - 16.0 s (64.0% - 80.0%)
+     Scene 6: 16.0 - 19.6 s (80.0% - 98.0%), then 0.4 s fade (98.0% - 100.0%) back to Scene 1 */
+
+  .scene1 { animation-name: kf-scene1; }
+  @keyframes kf-scene1 {
+    0%, 15.0% { opacity: 1; }
+    16.0%, 98.0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+
+  .scene2-6-base { animation-name: kf-scene2-6-base; }
+  @keyframes kf-scene2-6-base {
+    0%, 16.0% { opacity: 0; }
+    17.0%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  /* Keep charts vertically balanced in Scenes 2 & 3, then glide up at start of Scene 4 */
+  .charts-stage { animation-name: kf-charts-stage; }
+  @keyframes kf-charts-stage {
+    0%, 47.5% { transform: translateY(62px); }
+    49.5%, 100% { transform: translateY(0px); }
+  }
+
+  .scene2-only { animation-name: kf-scene2-only; }
+  @keyframes kf-scene2-only {
+    0%, 16.0% { opacity: 0; }
+    17.0%, 31.0% { opacity: 1; }
+    32.0%, 100% { opacity: 0; }
+  }
+
+  .scene3-only { animation-name: kf-scene3-only; }
+  @keyframes kf-scene3-only {
+    0%, 32.0% { opacity: 0; }
+    33.0%, 47.0% { opacity: 1; }
+    48.0%, 100% { opacity: 0; }
+  }
+
+  .scene3-6-base { animation-name: kf-scene3-6-base; }
+  @keyframes kf-scene3-6-base {
+    0%, 32.2% { opacity: 0; }
+    33.5%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  .scene4-6-base { animation-name: kf-scene4-6-base; }
+  @keyframes kf-scene4-6-base {
+    0%, 48.2% { opacity: 0; }
+    49.8%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  .scene4-only { animation-name: kf-scene4-only; }
+  @keyframes kf-scene4-only {
+    0%, 48.5% { opacity: 0; }
+    50.2%, 63.0% { opacity: 1; }
+    64.0%, 100% { opacity: 0; }
+  }
+
+  .scene5-only { animation-name: kf-scene5-only; }
+  @keyframes kf-scene5-only {
+    0%, 64.0% { opacity: 0; }
+    65.2%, 79.0% { opacity: 1; }
+    80.0%, 100% { opacity: 0; }
+  }
+
+  .scene5-6-base { animation-name: kf-scene5-6-base; }
+  @keyframes kf-scene5-6-base {
+    0%, 64.2% { opacity: 0; }
+    65.8%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  .scene6-only { animation-name: kf-scene6-only; }
+  @keyframes kf-scene6-only {
+    0%, 80.0% { opacity: 0; }
+    81.2%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  /* Six progress dots at top right */
+  .pdot1 { animation-name: kf-scene1; }
+  .pdot2 { animation-name: kf-scene2-only; }
+  .pdot3 { animation-name: kf-scene3-only; }
+  .pdot4 { animation-name: kf-scene4-only; }
+  .pdot5 { animation-name: kf-scene5-only; }
+  .pdot6 { animation-name: kf-scene6-only; }
+
+  /* ================= SCENE 1: MOLECULE MOTION ================= */
+  /* Row 1, Col 1 pore (568, 215) */
+  .co2-m1 { animation-name: kf-co2-m1; }
+  @keyframes kf-co2-m1 {
+    0% { opacity: 1; color: #000000; transform: translate(220px, 210px); }
+    2.8% { opacity: 1; transform: translate(355px, 213px); }
+    5.4% { opacity: 1; transform: translate(485px, 215px); }
+    6.8% { opacity: 1; transform: translate(552px, 215px); }
+    7.6%, 15.8% { opacity: 1; transform: translate(568px, 215px); }
+    16.1%, 97.9% { opacity: 0; transform: translate(220px, 210px); }
+    98.0%, 100% { opacity: 1; color: #000001; transform: translate(220px, 210px); }
+  }
+
+  /* Row 2, Col 2 pore (652, 280) */
+  .co2-m2 { animation-name: kf-co2-m2; }
+  @keyframes kf-co2-m2 {
+    0% { opacity: 1; color: #000000; transform: translate(275px, 276px); }
+    2.8% { opacity: 1; transform: translate(425px, 279px); }
+    5.4% { opacity: 1; transform: translate(565px, 280px); }
+    6.7% { opacity: 1; transform: translate(636px, 280px); }
+    7.5%, 15.8% { opacity: 1; transform: translate(652px, 280px); }
+    16.1%, 97.9% { opacity: 0; transform: translate(275px, 276px); }
+    98.0%, 100% { opacity: 1; color: #000001; transform: translate(275px, 276px); }
+  }
+
+  /* Row 3, Col 1 pore (568, 345) */
+  .co2-m3 { animation-name: kf-co2-m3; }
+  @keyframes kf-co2-m3 {
+    0% { opacity: 1; color: #000000; transform: translate(225px, 338px); }
+    2.8% { opacity: 1; transform: translate(355px, 342px); }
+    5.4% { opacity: 1; transform: translate(480px, 345px); }
+    6.9% { opacity: 1; transform: translate(552px, 345px); }
+    7.7%, 15.8% { opacity: 1; transform: translate(568px, 345px); }
+    16.1%, 97.9% { opacity: 0; transform: translate(225px, 338px); }
+    98.0%, 100% { opacity: 1; color: #000001; transform: translate(225px, 338px); }
+  }
+
+  /* Row 1, Col 3 pore (736, 215) */
+  .co2-m4 { animation-name: kf-co2-m4; }
+  @keyframes kf-co2-m4 {
+    0% { opacity: 1; color: #000000; transform: translate(365px, 215px); }
+    2.6% { opacity: 1; transform: translate(525px, 215px); }
+    5.0% { opacity: 1; transform: translate(670px, 215px); }
+    6.4% { opacity: 1; transform: translate(724px, 215px); }
+    7.2%, 15.8% { opacity: 1; transform: translate(736px, 215px); }
+    16.1%, 97.9% { opacity: 0; transform: translate(365px, 215px); }
+    98.0%, 100% { opacity: 1; color: #000001; transform: translate(365px, 215px); }
+  }
+
+  /* Row 3, Col 3 pore (736, 345) */
+  .co2-m5 { animation-name: kf-co2-m5; }
+  @keyframes kf-co2-m5 {
+    0% { opacity: 1; color: #000000; transform: translate(375px, 345px); }
+    2.6% { opacity: 1; transform: translate(535px, 345px); }
+    5.0% { opacity: 1; transform: translate(675px, 345px); }
+    6.4% { opacity: 1; transform: translate(724px, 345px); }
+    7.2%, 15.8% { opacity: 1; transform: translate(736px, 345px); }
+    16.1%, 97.9% { opacity: 0; transform: translate(375px, 345px); }
+    98.0%, 100% { opacity: 1; color: #000001; transform: translate(375px, 345px); }
+  }
+
+  /* N2 molecules pass through horizontal crystal channels (y=184, 248, 314) and exit right */
+  .n2-m1 { animation-name: kf-n2-m1; }
+  @keyframes kf-n2-m1 {
+    0% { opacity: 1; color: #000000; transform: translate(255px, 184px); }
+    4.6% { opacity: 1; transform: translate(535px, 184px); }
+    9.0% { opacity: 1; transform: translate(825px, 184px); }
+    10.5% { opacity: 1; transform: translate(895px, 238px); }
+    14.6% { opacity: 1; transform: translate(1155px, 238px); }
+    15.6%, 97.9% { opacity: 0; transform: translate(1205px, 238px); }
+    98.0%, 100% { opacity: 1; color: #000001; transform: translate(255px, 184px); }
+  }
+
+  .n2-m2 { animation-name: kf-n2-m2; }
+  @keyframes kf-n2-m2 {
+    0% { opacity: 1; color: #000000; transform: translate(355px, 248px); }
+    4.6% { opacity: 1; transform: translate(655px, 248px); }
+    7.5% { opacity: 1; transform: translate(845px, 248px); }
+    12.5% { opacity: 1; transform: translate(1155px, 248px); }
+    13.8%, 97.9% { opacity: 0; transform: translate(1210px, 248px); }
+    98.0%, 100% { opacity: 1; color: #000001; transform: translate(355px, 248px); }
+  }
+
+  .n2-m3 { animation-name: kf-n2-m3; }
+  @keyframes kf-n2-m3 {
+    0% { opacity: 0; color: #000000; transform: translate(215px, 248px); }
+    1.2% { opacity: 1; transform: translate(240px, 248px); }
+    6.2% { opacity: 1; transform: translate(555px, 248px); }
+    10.8% { opacity: 1; transform: translate(845px, 248px); }
+    15.0% { opacity: 1; transform: translate(1115px, 248px); }
+    15.8%, 100% { opacity: 0; color: #000001; transform: translate(1155px, 248px); }
+  }
+
+  .n2-m4 { animation-name: kf-n2-m4; }
+  @keyframes kf-n2-m4 {
+    0% { opacity: 1; color: #000000; transform: translate(295px, 314px); }
+    4.2% { opacity: 1; transform: translate(560px, 314px); }
+    8.4% { opacity: 1; transform: translate(825px, 314px); }
+    9.8% { opacity: 1; transform: translate(895px, 258px); }
+    14.2% { opacity: 1; transform: translate(1155px, 258px); }
+    15.4%, 97.9% { opacity: 0; transform: translate(1205px, 258px); }
+    98.0%, 100% { opacity: 1; color: #000001; transform: translate(295px, 314px); }
+  }
+
+  .n2-m5 { animation-name: kf-n2-m5; }
+  @keyframes kf-n2-m5 {
+    0% { opacity: 1; color: #000000; transform: translate(545px, 184px); }
+    4.2% { opacity: 1; transform: translate(825px, 184px); }
+    5.6% { opacity: 1; transform: translate(895px, 238px); }
+    10.4% { opacity: 1; transform: translate(1160px, 238px); }
+    11.6%, 97.9% { opacity: 0; transform: translate(1210px, 238px); }
+    98.0%, 100% { opacity: 1; color: #000001; transform: translate(545px, 184px); }
+  }
+
+  /* ================= SCENE 2: 7 DOTS UP TO 1 BAR APPEAR ONE BY ONE ================= */
+  .dot-1 { animation-name: kf-dot-1; }
+  @keyframes kf-dot-1 {
+    0%, 17.0% { opacity: 0; }
+    17.8%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .dot-2 { animation-name: kf-dot-2; }
+  @keyframes kf-dot-2 {
+    0%, 17.8% { opacity: 0; }
+    18.6%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .dot-3 { animation-name: kf-dot-3; }
+  @keyframes kf-dot-3 {
+    0%, 18.6% { opacity: 0; }
+    19.4%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .dot-4 { animation-name: kf-dot-4; }
+  @keyframes kf-dot-4 {
+    0%, 19.4% { opacity: 0; }
+    20.2%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .dot-5 { animation-name: kf-dot-5; }
+  @keyframes kf-dot-5 {
+    0%, 20.2% { opacity: 0; }
+    21.0%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .dot-6 { animation-name: kf-dot-6; }
+  @keyframes kf-dot-6 {
+    0%, 21.0% { opacity: 0; }
+    21.8%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .dot-7 { animation-name: kf-dot-7; }
+  @keyframes kf-dot-7 {
+    0%, 21.8% { opacity: 0; }
+    22.6%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  /* ================= SCENE 4: RED FITTED CURVES & RED TICKS ================= */
+  .red-ticks { animation-name: kf-red-ticks; }
+  @keyframes kf-red-ticks {
+    0%, 49.0% { opacity: 0; }
+    51.0%, 63.0% { opacity: 1; }
+    64.0%, 100% { opacity: 0; }
+  }
+
+  /* ================= SCENE 5: WIDE CERTIFIED BAND & BAR (179 TO 15,481) ================= */
+  .bar-cert-wide {
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation-name: kf-bar-cert-wide;
+  }
+  @keyframes kf-bar-cert-wide {
+    0%, 64.2% { opacity: 0; transform: translateX(0px) scaleX(0.05); }
+    65.2% { opacity: 1; transform: translateX(0px) scaleX(0.35); }
+    66.5% { opacity: 1; transform: translateX(0px) scaleX(0.75); }
+    67.8%, 80.5% { opacity: 1; transform: translateX(0px) scaleX(1); }
+    82.2% { opacity: 0.80; transform: translateX(52px) scaleX(0.72); }
+    83.8% { opacity: 0.35; transform: translateX(96px) scaleX(0.50); }
+    85.0%, 100% { opacity: 0; transform: translateX(112.04px) scaleX(0.42385); }
+  }
+
+  /* ================= SCENE 6: 10 BAR DOTS, NARROWED BAND & BAR (423 TO 2,801) ================= */
+  .new-dot-1 { animation-name: kf-new-dot-1; }
+  @keyframes kf-new-dot-1 {
+    0%, 80.4% { opacity: 0; }
+    81.2%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .new-dot-2 { animation-name: kf-new-dot-2; }
+  @keyframes kf-new-dot-2 {
+    0%, 81.2% { opacity: 0; }
+    82.0%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .new-dot-3 { animation-name: kf-new-dot-3; }
+  @keyframes kf-new-dot-3 {
+    0%, 82.0% { opacity: 0; }
+    82.8%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  .new-dot-4 { animation-name: kf-new-dot-4; }
+  @keyframes kf-new-dot-4 {
+    0%, 82.8% { opacity: 0; }
+    83.6%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  .bar-cert-narrow {
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation-name: kf-bar-cert-narrow;
+  }
+  @keyframes kf-bar-cert-narrow {
+    0%, 80.5% { opacity: 0; transform: translateX(-112.04px) scaleX(2.35962); }
+    82.2% { opacity: 0.40; transform: translateX(-60px) scaleX(1.70); }
+    83.8% { opacity: 0.85; transform: translateX(-16px) scaleX(1.18); }
+    85.0%, 98.0% { opacity: 1; transform: translateX(0px) scaleX(1); }
+    100% { opacity: 0; transform: translateX(0px) scaleX(1); }
+  }
+
+  .scene6-settled { animation-name: kf-scene6-settled; }
+  @keyframes kf-scene6-settled {
+    0%, 83.2% { opacity: 0; }
+    85.0%, 98.0% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1280 640" width="1280" height="640" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="1280" height="640" fill="#ffffff"/>
+
+  <defs>
+    <!-- Reusable CO2 molecule: 3 balls in a line (red O #c36464, dark grey C #465462, red O #c36464) -->
+    <g id="mol-co2">
+      <line x1="-16" y1="0" x2="16" y2="0" stroke="#30363d" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="-17" cy="0" r="9.5" fill="#c36464" stroke="#30363d" stroke-width="1.5"/>
+      <circle cx="-19.5" cy="-3" r="2.5" fill="#ffffff" opacity="0.45"/>
+      <circle cx="0" cy="0" r="10.5" fill="#465462" stroke="#30363d" stroke-width="1.5"/>
+      <circle cx="-2.5" cy="-3.5" r="2.5" fill="#ffffff" opacity="0.35"/>
+      <circle cx="17" cy="0" r="9.5" fill="#c36464" stroke="#30363d" stroke-width="1.5"/>
+      <circle cx="14.5" cy="-3" r="2.5" fill="#ffffff" opacity="0.45"/>
+    </g>
+
+    <!-- Reusable N2 molecule: 2 blue balls (#557aab) -->
+    <g id="mol-n2">
+      <circle cx="-8.5" cy="0" r="9.5" fill="#557aab" stroke="#30363d" stroke-width="1.5"/>
+      <circle cx="-11" cy="-3" r="2.5" fill="#ffffff" opacity="0.45"/>
+      <circle cx="8.5" cy="0" r="9.5" fill="#557aab" stroke="#30363d" stroke-width="1.5"/>
+      <circle cx="6" cy="-3" r="2.5" fill="#ffffff" opacity="0.45"/>
+    </g>
+
+    <!-- Reusable Zeolite Pore Cage Unit -->
+    <g id="pore-cage">
+      <rect x="-36" y="-22" width="72" height="44" rx="12" fill="#ffffff" stroke="#589e95" stroke-width="3.5"/>
+      <rect x="-30" y="-16" width="60" height="32" rx="9" fill="#eef7f6" stroke="#c1ddd8" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <!-- ==================== SIX PROGRESS DOTS (TOP RIGHT) ==================== -->
+  <g transform="translate(1111, 24)">
+    <circle cx="0" cy="0" r="6" fill="#dfe4e8"/>
+    <circle cx="24" cy="0" r="6" fill="#dfe4e8"/>
+    <circle cx="48" cy="0" r="6" fill="#dfe4e8"/>
+    <circle cx="72" cy="0" r="6" fill="#dfe4e8"/>
+    <circle cx="96" cy="0" r="6" fill="#dfe4e8"/>
+    <circle cx="120" cy="0" r="6" fill="#dfe4e8"/>
+
+    <circle class="anim pdot1" cx="0" cy="0" r="6" fill="#2973ac"/>
+    <circle class="anim pdot2" cx="24" cy="0" r="6" fill="#2973ac"/>
+    <circle class="anim pdot3" cx="48" cy="0" r="6" fill="#2973ac"/>
+    <circle class="anim pdot4" cx="72" cy="0" r="6" fill="#2973ac"/>
+    <circle class="anim pdot5" cx="96" cy="0" r="6" fill="#2973ac"/>
+    <circle class="anim pdot6" cx="120" cy="0" r="6" fill="#2973ac"/>
+  </g>
+
+  <!-- ==================== SCENE 1 (0.0 - 3.2 s) ==================== -->
+  <g class="anim scene1">
+    <!-- Molecule Legend Pill (Top Left) -->
+    <g transform="translate(75, 42)">
+      <rect x="0" y="0" width="320" height="52" rx="12" fill="#f7f9fb" stroke="#dfe4e8" stroke-width="2"/>
+      <use href="#mol-co2" x="45" y="26"/>
+      <text x="82" y="34" font-size="24" font-weight="bold" fill="#30363d">CO₂</text>
+      <use href="#mol-n2" x="195" y="26"/>
+      <text x="225" y="34" font-size="24" font-weight="bold" fill="#30363d">N₂</text>
+    </g>
+
+    <!-- Soft Round Flue-Gas Puffs -->
+    <g id="flue-gas-puffs">
+      <circle cx="222" cy="172" r="26" fill="#dfe4e8" opacity="0.65"/>
+      <circle cx="258" cy="166" r="34" fill="#eef3f6" opacity="0.88"/>
+      <circle cx="304" cy="172" r="38" fill="#eef3f6" opacity="0.85"/>
+      <circle cx="352" cy="186" r="36" fill="#eef3f6" opacity="0.75"/>
+      <circle cx="255" cy="212" r="36" fill="#eef3f6" opacity="0.82"/>
+      <circle cx="308" cy="224" r="44" fill="#eef3f6" opacity="0.80"/>
+      <circle cx="358" cy="236" r="38" fill="#eef3f6" opacity="0.72"/>
+      <circle cx="275" cy="268" r="38" fill="#eef3f6" opacity="0.75"/>
+      <circle cx="328" cy="282" r="40" fill="#eef3f6" opacity="0.70"/>
+      <circle cx="370" cy="292" r="30" fill="#eef3f6" opacity="0.58"/>
+      <circle cx="298" cy="326" r="34" fill="#eef3f6" opacity="0.62"/>
+      <circle cx="344" cy="334" r="28" fill="#eef3f6" opacity="0.52"/>
+      <text x="304" y="122" font-size="24" font-weight="bold" fill="#67727d" text-anchor="middle">flue gas</text>
+    </g>
+
+    <!-- Factory & Smokestack on the Left -->
+    <g transform="translate(75, 165)">
+      <polygon points="105,15 145,15 158,155 92,155" fill="#67727d" stroke="#30363d" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="100" y="8" width="50" height="12" rx="4" fill="#465462" stroke="#30363d" stroke-width="2.5"/>
+      <rect x="103" y="32" width="44" height="10" fill="#c0564b"/>
+      <rect x="101" y="54" width="48" height="10" fill="#dfe4e8"/>
+      <polygon points="0,155 45,120 45,155 90,120 90,155 168,155 168,265 0,265" fill="#7fb0d8" stroke="#30363d" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="0" y="155" width="168" height="110" rx="6" fill="#67727d" stroke="#30363d" stroke-width="3"/>
+      <rect x="20" y="180" width="32" height="36" rx="4" fill="#fbf3df" stroke="#30363d" stroke-width="2"/>
+      <rect x="68" y="180" width="32" height="36" rx="4" fill="#fbf3df" stroke="#30363d" stroke-width="2"/>
+      <rect x="116" y="180" width="32" height="36" rx="4" fill="#fbf3df" stroke="#30363d" stroke-width="2"/>
+      <line x1="-15" y1="265" x2="185" y2="265" stroke="#30363d" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Porous Crystal Framework: Zeolite 13X -->
+    <g transform="translate(472, 128)">
+      <text x="180" y="-18" font-size="28" font-weight="bold" fill="#30363d" text-anchor="middle">zeolite 13X</text>
+      <rect x="0" y="0" width="360" height="275" rx="28" fill="#c1ddd8" stroke="#589e95" stroke-width="5"/>
+
+      <line x1="96" y1="0" x2="96" y2="275" stroke="#589e95" stroke-width="10"/>
+      <line x1="180" y1="0" x2="180" y2="275" stroke="#589e95" stroke-width="10"/>
+      <line x1="264" y1="0" x2="264" y2="275" stroke="#589e95" stroke-width="10"/>
+
+      <rect x="-4" y="44" width="368" height="24" fill="#ffffff" opacity="0.9"/>
+      <rect x="-4" y="108" width="368" height="24" fill="#ffffff" opacity="0.9"/>
+      <rect x="-4" y="174" width="368" height="24" fill="#ffffff" opacity="0.9"/>
+
+      <use href="#pore-cage" x="96" y="87"/>
+      <use href="#pore-cage" x="180" y="87"/>
+      <use href="#pore-cage" x="264" y="87"/>
+      <use href="#pore-cage" x="96" y="152"/>
+      <use href="#pore-cage" x="180" y="152"/>
+      <use href="#pore-cage" x="264" y="152"/>
+      <use href="#pore-cage" x="96" y="217"/>
+      <use href="#pore-cage" x="180" y="217"/>
+      <use href="#pore-cage" x="264" y="217"/>
+    </g>
+
+    <!-- Question Badge in Scene 1: "Is S ≥ 300?" -->
+    <g transform="translate(524, 428)">
+      <rect x="0" y="0" width="256" height="62" rx="14" fill="#fbf3df" stroke="#b7791f" stroke-width="2.5"/>
+      <circle cx="36" cy="31" r="18" fill="#b7791f"/>
+      <!-- Vector question-mark icon inside circle -->
+      <path d="M 30.5 25 C 30.5 20.5, 41.5 20.5, 41.5 25.5 C 41.5 28.5, 36 29.5, 36 33" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="36" cy="39.5" r="2" fill="#ffffff"/>
+      <text x="148" y="40" font-size="26" font-weight="bold" fill="#b7791f" text-anchor="middle">Is S ≥ 300?</text>
+    </g>
+
+    <!-- Right-side Exit Stream Annotations -->
+    <g id="exit-annotations">
+      <path d="M 865 248 L 1150 248" stroke="#557aab" stroke-width="3" stroke-dasharray="8,6"/>
+      <polygon points="1150,240 1168,248 1150,256" fill="#557aab"/>
+      <text x="1025" y="192" font-size="24" font-weight="bold" fill="#557aab" text-anchor="middle">N₂ passes through</text>
+      <line x1="782" y1="352" x2="868" y2="378" stroke="#c0564b" stroke-width="2.5" stroke-dasharray="5,4"/>
+      <text x="985" y="388" font-size="24" font-weight="bold" fill="#c0564b" text-anchor="middle">CO₂ stays in pores</text>
+    </g>
+
+    <!-- Animated CO2 Molecules -->
+    <g class="anim co2-m1"><use href="#mol-co2"/></g>
+    <g class="anim co2-m2"><use href="#mol-co2"/></g>
+    <g class="anim co2-m3"><use href="#mol-co2"/></g>
+    <g class="anim co2-m4"><use href="#mol-co2"/></g>
+    <g class="anim co2-m5"><use href="#mol-co2"/></g>
+
+    <!-- Animated N2 Molecules -->
+    <g class="anim n2-m1"><use href="#mol-n2"/></g>
+    <g class="anim n2-m2"><use href="#mol-n2"/></g>
+    <g class="anim n2-m3"><use href="#mol-n2"/></g>
+    <g class="anim n2-m4"><use href="#mol-n2"/></g>
+    <g class="anim n2-m5"><use href="#mol-n2"/></g>
+  </g>
+
+  <!-- ==================== PERSISTENT STAGE FOR SCENES 2 - 6 (3.2 - 20.0 s) ==================== -->
+  <g class="anim scene2-6-base">
+
+    <!-- ==================== TOP CHARTS STAGE ==================== -->
+    <g class="anim charts-stage">
+
+      <!-- ==================== LEFT CHART: CO2 LOADING ==================== -->
+      <g id="chart-co2">
+        <rect x="85" y="62" width="465" height="202" rx="4" fill="#fafbfc" stroke="#dfe4e8" stroke-width="1.5"/>
+        <line x1="85" y1="112" x2="550" y2="112" stroke="#dfe4e8" stroke-width="1.5"/>
+        <line x1="85" y1="163" x2="550" y2="163" stroke="#dfe4e8" stroke-width="1.5"/>
+        <line x1="85" y1="213" x2="550" y2="213" stroke="#dfe4e8" stroke-width="1.5"/>
+
+        <text x="318" y="44" font-size="26" font-weight="bold" fill="#30363d" text-anchor="middle">CO₂ loading</text>
+
+        <!-- 1 bar Dashed Vertical Line -->
+        <line x1="340" y1="62" x2="340" y2="264" stroke="#67727d" stroke-width="2.2" stroke-dasharray="7,5"/>
+        <text x="340" y="290" font-size="19" font-weight="bold" fill="#30363d" text-anchor="middle">1 bar</text>
+
+        <!-- Axes -->
+        <line x1="85" y1="62" x2="85" y2="264" stroke="#30363d" stroke-width="3" stroke-linecap="round"/>
+        <line x1="85" y1="264" x2="550" y2="264" stroke="#30363d" stroke-width="3" stroke-linecap="round"/>
+        <text x="208" y="292" font-size="19" fill="#67727d" text-anchor="middle">Pressure</text>
+
+        <!-- Scene 4: Fitted Red CO2 Curve up to 1 bar -->
+        <path class="anim scene4-only" d="M 100 250 C 128 164, 195 118, 340 96" fill="none" stroke="#c0564b" stroke-width="3.5" stroke-linecap="round"/>
+
+        <!-- Scene 5: Certified Blue CO2 Band/Curve up to 1 bar -->
+        <path class="anim scene5-only" d="M 100 250 C 128 164, 195 118, 340 96" fill="none" stroke="#2973ac" stroke-width="3.5" stroke-linecap="round"/>
+
+        <!-- Scene 6: Certified Blue CO2 Curve extended through 10 bar -->
+        <path class="anim scene6-settled" d="M 100 250 C 128 164, 195 118, 340 96 C 395 88, 455 83, 515 80" fill="none" stroke="#2973ac" stroke-width="3.5" stroke-linecap="round"/>
+
+        <!-- 7 Black Dots on CO2 Chart up to 1 bar (Scenes 2-6) -->
+        <circle class="anim dot-1" cx="104" cy="238" r="6" fill="#30363d"/>
+        <circle class="anim dot-2" cx="128" cy="188" r="6" fill="#30363d"/>
+        <circle class="anim dot-3" cx="160" cy="151" r="6" fill="#30363d"/>
+        <circle class="anim dot-4" cx="198" cy="126" r="6" fill="#30363d"/>
+        <circle class="anim dot-5" cx="242" cy="111" r="6" fill="#30363d"/>
+        <circle class="anim dot-6" cx="290" cy="102" r="6" fill="#30363d"/>
+        <circle class="anim dot-7" cx="340" cy="96" r="6" fill="#30363d"/>
+
+        <!-- 4 New Black Dots on CO2 Chart up to 10 bar (Scene 6) -->
+        <circle class="anim new-dot-1" cx="384" cy="90" r="6.5" fill="#30363d" stroke="#ffffff" stroke-width="1.5"/>
+        <circle class="anim new-dot-2" cx="428" cy="86" r="6.5" fill="#30363d" stroke="#ffffff" stroke-width="1.5"/>
+        <circle class="anim new-dot-3" cx="472" cy="82" r="6.5" fill="#30363d" stroke="#ffffff" stroke-width="1.5"/>
+        <g class="anim new-dot-4">
+          <line x1="515" y1="64" x2="515" y2="264" stroke="#2973ac" stroke-width="2" stroke-dasharray="5,5"/>
+          <circle cx="515" cy="80" r="6.5" fill="#30363d" stroke="#ffffff" stroke-width="1.5"/>
+          <text x="515" y="290" font-size="19" font-weight="bold" fill="#2973ac" text-anchor="middle">10 bar</text>
+        </g>
+      </g>
+
+      <!-- ==================== RIGHT CHART: N2 LOADING (LOG PRESSURE AXIS) ==================== -->
+      <!-- Log-P mapping: x = 840 + 175 * log10(P)
+           0.1 -> 665, 1 -> 840, 10 -> 1015, 45.85 -> 1130.73, 100 -> 1190 -->
+      <g id="chart-n2">
+        <rect x="630" y="62" width="590" height="202" rx="4" fill="#fafbfc" stroke="#dfe4e8" stroke-width="1.5"/>
+        <line x1="630" y1="112" x2="1220" y2="112" stroke="#dfe4e8" stroke-width="1.5"/>
+        <line x1="630" y1="163" x2="1220" y2="163" stroke="#dfe4e8" stroke-width="1.5"/>
+        <line x1="630" y1="213" x2="1220" y2="213" stroke="#dfe4e8" stroke-width="1.5"/>
+
+        <text x="925" y="44" font-size="26" font-weight="bold" fill="#30363d" text-anchor="middle">N₂ loading</text>
+
+        <!-- 1 bar Dashed Vertical Line (at log10(1)=0 -> x=840) -->
+        <line x1="840" y1="62" x2="840" y2="264" stroke="#67727d" stroke-width="2.2" stroke-dasharray="7,5"/>
+
+        <!-- Axes -->
+        <line x1="630" y1="62" x2="630" y2="264" stroke="#30363d" stroke-width="3" stroke-linecap="round"/>
+        <line x1="630" y1="264" x2="1220" y2="264" stroke="#30363d" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- Logarithmic Pressure Ticks: 0.1 (665), 1 (840), 10 (1015), 100 (1190) -->
+        <line x1="665" y1="264" x2="665" y2="272" stroke="#30363d" stroke-width="2.5"/>
+        <text x="665" y="290" font-size="18" font-weight="bold" fill="#67727d" text-anchor="middle">0.1</text>
+
+        <line x1="840" y1="264" x2="840" y2="272" stroke="#30363d" stroke-width="2.5"/>
+        <text x="840" y="290" font-size="18" font-weight="bold" fill="#30363d" text-anchor="middle">1</text>
+
+        <line x1="1015" y1="264" x2="1015" y2="272" stroke="#30363d" stroke-width="2.5"/>
+        <text x="1015" y="290" font-size="18" font-weight="bold" fill="#67727d" text-anchor="middle">10</text>
+
+        <line x1="1190" y1="264" x2="1190" y2="272" stroke="#30363d" stroke-width="2.5"/>
+        <text x="1190" y="290" font-size="18" font-weight="bold" fill="#67727d" text-anchor="middle">100</text>
+
+        <text x="925" y="315" font-size="19" fill="#67727d" text-anchor="middle">Pressure</text>
+
+        <!-- Persistent Read-Point Vertical Line & Label at 45.85 bar (x = 1130.73, Scenes 3-6) -->
+        <g class="anim scene3-6-base">
+          <line x1="1130.73" y1="62" x2="1130.73" y2="296" stroke="#b7791f" stroke-width="2.3" stroke-dasharray="6,4"/>
+          <text x="1130.73" y="315" font-size="18" font-weight="bold" fill="#b7791f" text-anchor="middle">45.85 bar</text>
+        </g>
+
+        <!-- Scene 3: Arrow from Last Measured Point (840, 245) to Marker at 45.85 bar (1130.73, 185) + Callout -->
+        <g class="anim scene3-only">
+          <!-- Marker at 45.85 bar -->
+          <circle cx="1130.73" cy="185" r="10" fill="#fbf3df" stroke="#b7791f" stroke-width="3"/>
+          <circle cx="1130.73" cy="185" r="4" fill="#b7791f"/>
+          <!-- Arrow from last measured point (1 bar) to 45.85 bar marker -->
+          <path d="M 852 243 C 930 232, 1025 210, 1112 189" fill="none" stroke="#b7791f" stroke-width="3.5" stroke-linecap="round"/>
+          <polygon points="1108,182 1122,186 1111,196" fill="#b7791f"/>
+          <!-- Callout "IAST reads N2 here" -->
+          <rect x="849" y="80" width="236" height="38" rx="9" fill="#fbf3df" stroke="#b7791f" stroke-width="2"/>
+          <text x="967" y="106" font-size="20" font-weight="bold" fill="#b7791f" text-anchor="middle">IAST reads N₂ here</text>
+          <line x1="1085" y1="106" x2="1124" y2="173" stroke="#b7791f" stroke-width="2.2" stroke-dasharray="4,3"/>
+        </g>
+
+        <!-- Scene 4: Five-Curve Bundle + One Steep Curve Agreeing on 1-bar Points -->
+        <g class="anim scene4-only">
+          <!-- Shared fit through the 7 measured points up to 1 bar -->
+          <path d="M 657 257 C 725 255, 785 251, 840 245" fill="none" stroke="#c0564b" stroke-width="3.4" stroke-linecap="round"/>
+          <!-- Five saturating fits coinciding as one tight bundle (offset within ±2 px) -->
+          <path d="M 840 244.5 C 920 233.4, 1025 217.0, 1130.73 205.0" fill="none" stroke="#c0564b" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M 840 244.75 C 920 234.2, 1025 218.0, 1130.73 206.0" fill="none" stroke="#c0564b" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M 840 245.0 C 920 235.0, 1025 219.0, 1130.73 207.0" fill="none" stroke="#c0564b" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M 840 245.25 C 920 235.8, 1025 220.0, 1130.73 208.0" fill="none" stroke="#c0564b" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M 840 245.5 C 920 236.6, 1025 221.0, 1130.73 209.0" fill="none" stroke="#c0564b" stroke-width="1.3" stroke-linecap="round"/>
+          <!-- Sixth fit (Freundlich) rising much faster well above the bundle -->
+          <path d="M 840 245.0 C 915 232.0, 1015 168.0, 1130.73 82.0" fill="none" stroke="#c0564b" stroke-width="2.6" stroke-linecap="round"/>
+          <!-- Read-point intersections at 45.85 bar -->
+          <circle cx="1130.73" cy="82.0" r="4.0" fill="#c0564b"/>
+          <circle cx="1130.73" cy="207.0" r="4.8" fill="#c0564b"/>
+          <!-- Label: fitted models (pointing to both the steep curve and the bundle) -->
+          <text x="735" y="106" font-size="20" font-weight="bold" fill="#c0564b" text-anchor="middle">fitted models</text>
+          <line x1="809" y1="103" x2="1032" y2="148" stroke="#c0564b" stroke-width="2" stroke-dasharray="4,3"/>
+          <line x1="809" y1="103" x2="972" y2="224" stroke="#c0564b" stroke-width="2" stroke-dasharray="4,3"/>
+        </g>
+
+        <!-- Scene 5: Wide Blue Certified Band Enclosing Both the Bundle and the Steep Curve -->
+        <g class="anim scene5-only">
+          <path d="M 657 257 C 725 255, 785 251, 840 245" fill="none" stroke="#2973ac" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M 840 243 C 912 224, 1008 148, 1130.73 70 L 1130.73 221 C 1025 228, 920 239, 840 247 Z" fill="#7fb0d8" opacity="0.38"/>
+          <path d="M 840 243 C 912 224, 1008 148, 1130.73 70" fill="none" stroke="#2973ac" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 840 247 C 920 239, 1025 228, 1130.73 221" fill="none" stroke="#2973ac" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Bold Certified Band Bracket at 45.85 bar (y=70 above steep curve y=82; y=221 below bundle y=207) -->
+          <line x1="1130.73" y1="70" x2="1130.73" y2="221" stroke="#2973ac" stroke-width="7" stroke-linecap="round"/>
+          <line x1="1123" y1="70" x2="1138.5" y2="70" stroke="#2973ac" stroke-width="3" stroke-linecap="round"/>
+          <line x1="1123" y1="221" x2="1138.5" y2="221" stroke="#2973ac" stroke-width="3" stroke-linecap="round"/>
+          <!-- Label: certified -->
+          <text x="740" y="106" font-size="20" font-weight="bold" fill="#2973ac" text-anchor="middle">certified</text>
+          <line x1="790" y1="102" x2="1008" y2="148" stroke="#2973ac" stroke-width="2" stroke-dasharray="4,3"/>
+        </g>
+
+        <!-- Scene 6: Narrower Blue Certified Band Around Continuation of the Bundle at 45.85 bar -->
+        <g class="anim scene6-settled">
+          <!-- Tightly pinned curve along the bundle up to 10 bar (x=1015, y=222) -->
+          <path d="M 657 257 C 725 255, 785 251, 840 245 C 898 238, 956 230, 1015 222" fill="none" stroke="#2973ac" stroke-width="3.4" stroke-linecap="round"/>
+          <!-- Narrower certified band around bundle continuation (y=195..217 around y=207, well below steep y=82) -->
+          <path d="M 1015 220 C 1055 212, 1092 203, 1130.73 195 L 1130.73 217 C 1092 219, 1055 221, 1015 224 Z" fill="#2973ac" opacity="0.30"/>
+          <path d="M 1015 220 C 1055 212, 1092 203, 1130.73 195" fill="none" stroke="#1d5684" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 1015 224 C 1055 221, 1092 219, 1130.73 217" fill="none" stroke="#1d5684" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Narrowed Certified Band Bracket at 45.85 bar -->
+          <line x1="1130.73" y1="195" x2="1130.73" y2="217" stroke="#1d5684" stroke-width="7" stroke-linecap="round"/>
+          <line x1="1123" y1="195" x2="1138.5" y2="195" stroke="#1d5684" stroke-width="3" stroke-linecap="round"/>
+          <line x1="1123" y1="217" x2="1138.5" y2="217" stroke="#1d5684" stroke-width="3" stroke-linecap="round"/>
+          <!-- Label: certified -->
+          <text x="740" y="106" font-size="20" font-weight="bold" fill="#1d5684" text-anchor="middle">certified</text>
+          <line x1="790" y1="104" x2="1088" y2="203" stroke="#1d5684" stroke-width="2" stroke-dasharray="4,3"/>
+        </g>
+
+        <!-- 7 Black Dots on N2 Chart up to 1 bar (Scenes 2-6) -->
+        <circle class="anim dot-1" cx="657" cy="257" r="6" fill="#30363d"/>
+        <circle class="anim dot-2" cx="688" cy="256" r="6" fill="#30363d"/>
+        <circle class="anim dot-3" cx="718" cy="255" r="6" fill="#30363d"/>
+        <circle class="anim dot-4" cx="749" cy="253" r="6" fill="#30363d"/>
+        <circle class="anim dot-5" cx="779" cy="251" r="6" fill="#30363d"/>
+        <circle class="anim dot-6" cx="810" cy="248" r="6" fill="#30363d"/>
+        <circle class="anim dot-7" cx="840" cy="245" r="6" fill="#30363d"/>
+
+        <!-- 4 New Black Dots on N2 Chart above 1 bar up to 10 bar along the bundle (Scene 6) -->
+        <circle class="anim new-dot-1" cx="884" cy="240" r="6.5" fill="#30363d" stroke="#ffffff" stroke-width="1.5"/>
+        <circle class="anim new-dot-2" cx="928" cy="234" r="6.5" fill="#30363d" stroke="#ffffff" stroke-width="1.5"/>
+        <circle class="anim new-dot-3" cx="971" cy="228" r="6.5" fill="#30363d" stroke="#ffffff" stroke-width="1.5"/>
+        <g class="anim new-dot-4">
+          <line x1="1015" y1="64" x2="1015" y2="264" stroke="#2973ac" stroke-width="2" stroke-dasharray="5,5"/>
+          <circle cx="1015" cy="222" r="6.5" fill="#30363d" stroke="#ffffff" stroke-width="1.5"/>
+        </g>
+      </g>
+
+    </g>
+
+    <!-- ==================== SELECTIVITY AXIS (SCENES 4 - 6) ==================== -->
+    <!-- Exact log10 mapping: x = -370 + 300 * log10(S)
+         100    -> 230.00
+         179    -> 305.86
+         217    -> 330.94
+         300    -> 373.14
+         423    -> 417.90
+         1,000  -> 530.00
+         2,018  -> 621.48
+         2,801  -> 664.19
+         10,000 -> 830.00
+         15,481 -> 886.94 -->
+    <g class="anim scene4-6-base">
+      <!-- Axis Title on Left -->
+      <text x="112" y="444" font-size="24" font-weight="bold" fill="#30363d" text-anchor="middle">Selectivity S</text>
+      <text x="112" y="472" font-size="21" fill="#67727d" text-anchor="middle">(log scale)</text>
+
+      <!-- Main Horizontal Axis Line (205 to 955; both 100 and 15,481 well inside) -->
+      <line x1="205" y1="450" x2="955" y2="450" stroke="#30363d" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- Major Log-Scale Ticks: 100 (230), 1,000 (530), 10,000 (830) -->
+      <line x1="230" y1="440" x2="230" y2="464" stroke="#30363d" stroke-width="3"/>
+      <text x="230" y="492" font-size="22" font-weight="bold" fill="#67727d" text-anchor="middle">100</text>
+
+      <line x1="530" y1="440" x2="530" y2="464" stroke="#30363d" stroke-width="3"/>
+      <text x="530" y="492" font-size="22" font-weight="bold" fill="#67727d" text-anchor="middle">1,000</text>
+
+      <line x1="830" y1="440" x2="830" y2="464" stroke="#30363d" stroke-width="3"/>
+      <text x="830" y="492" font-size="22" font-weight="bold" fill="#67727d" text-anchor="middle">10,000</text>
+
+      <!-- Scene 5 Wide Certified Blue Bar: 179 (305.86) to 15,481 (886.94) -> width = 581.08 -->
+      <rect class="anim bar-cert-wide" x="305.86" y="434" width="581.08" height="32" rx="6" fill="#7fb0d8" stroke="#2973ac" stroke-width="2"/>
+
+      <!-- Scene 6 Narrow Certified Strong-Blue Bar: 423 (417.90) to 2,801 (664.19) -> width = 246.29 -->
+      <rect class="anim bar-cert-narrow" x="417.90" y="434" width="246.29" height="32" rx="6" fill="#2973ac" stroke="#1d5684" stroke-width="2"/>
+
+      <!-- Scene 4: 8 Real Fit-Pair Positions (4 thin 2-px ticks below 300; 4 heavy 5-px ticks above 300) -->
+      <g class="anim red-ticks" stroke="#c0564b" stroke-linecap="round">
+        <!-- Four single-pair ticks below S=300 (330.9, 339.1, 344.0, 356.0) -->
+        <line x1="330.94" y1="432" x2="330.94" y2="468" stroke-width="2"/>
+        <line x1="339.08" y1="432" x2="339.08" y2="468" stroke-width="2"/>
+        <line x1="344.06" y1="432" x2="344.06" y2="468" stroke-width="2"/>
+        <line x1="355.99" y1="432" x2="355.99" y2="468" stroke-width="2"/>
+        <!-- Four five-pair heavy ticks above S=300 (540.9, 565.8, 581.2, 621.5) -->
+        <line x1="540.87" y1="430" x2="540.87" y2="470" stroke-width="5"/>
+        <line x1="565.78" y1="430" x2="565.78" y2="470" stroke-width="5"/>
+        <line x1="581.25" y1="430" x2="581.25" y2="470" stroke-width="5"/>
+        <line x1="621.48" y1="430" x2="621.48" y2="470" stroke-width="5"/>
+      </g>
+
+      <!-- Scene 4 Endpoint Labels: 217 and 2,018 -->
+      <g class="anim scene4-only">
+        <text x="330.94" y="420" font-size="21" font-weight="bold" fill="#c0564b" text-anchor="middle">217</text>
+        <text x="621.48" y="420" font-size="21" font-weight="bold" fill="#c0564b" text-anchor="middle">2,018</text>
+      </g>
+
+      <!-- Scene 5 Endpoint Labels: 179 and 15,481 -->
+      <g class="anim scene5-only">
+        <text x="305.86" y="422" font-size="21" font-weight="bold" fill="#2973ac" text-anchor="middle">179</text>
+        <text x="886.94" y="422" font-size="21" font-weight="bold" fill="#2973ac" text-anchor="middle">15,481</text>
+      </g>
+
+      <!-- Scene 6 Endpoint Labels: 423 and 2,801 -->
+      <g class="anim scene6-settled">
+        <text x="417.90" y="422" font-size="22" font-weight="bold" fill="#1d5684" text-anchor="middle">423</text>
+        <text x="664.19" y="422" font-size="22" font-weight="bold" fill="#1d5684" text-anchor="middle">2,801</text>
+      </g>
+
+      <!-- Dashed Target Marker at S = 300 (x = 373.14) - Drawn on top of bars -->
+      <line x1="373.14" y1="378" x2="373.14" y2="476" stroke="#30363d" stroke-width="3" stroke-dasharray="6,5"/>
+      <rect x="270.14" y="342" width="206" height="34" rx="8" fill="#eef3f6" stroke="#30363d" stroke-width="1.8"/>
+      <text x="373.14" y="366" font-size="22" font-weight="bold" fill="#30363d" text-anchor="middle">target: S ≥ 300</text>
+    </g>
+
+    <!-- ==================== STATUS BADGES & ASSUMPTIONS (SCENES 5 & 6) ==================== -->
+
+    <!-- Scene 5 Grey/Amber Badge: "Undetermined" -->
+    <g class="anim scene5-only" transform="translate(978, 418)">
+      <rect x="0" y="0" width="264" height="62" rx="14" fill="#fbf3df" stroke="#b7791f" stroke-width="2.5"/>
+      <circle cx="32" cy="31" r="16" fill="#9a8b73"/>
+      <line x1="23.5" y1="31" x2="40.5" y2="31" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+      <text x="155" y="39" font-size="23.5" font-weight="bold" fill="#b7791f" text-anchor="middle">Undetermined</text>
+    </g>
+
+    <!-- Scene 6 Teal Badge: "Certified yes" -->
+    <g class="anim scene6-settled" transform="translate(978, 418)">
+      <rect x="0" y="0" width="264" height="62" rx="14" fill="#e3f1ee" stroke="#187f79" stroke-width="2.5"/>
+      <circle cx="32" cy="31" r="16.5" fill="#187f79"/>
+      <path d="M 23.5 31 L 29.5 37.5 L 41 24.5" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="155" y="39" font-size="24" font-weight="bold" fill="#187f79" text-anchor="middle">Certified yes</text>
+    </g>
+
+    <!-- Scene 6 Assumptions Line (12 px grey text) -->
+    <text class="anim scene6-settled" x="640" y="534" font-size="12" fill="#67727d" text-anchor="middle">Bounds assume binary IAST, Langmuir-site isotherms, the stated tolerance and a Henry bound.</text>
+
+  </g>
+
+  <!-- ==================== CAPTION BAND AT BOTTOM (y = 550..640, height = 90 px) ==================== -->
+  <rect x="0" y="550" width="1280" height="90" fill="#eef3f6"/>
+  <line x1="0" y1="550" x2="1280" y2="550" stroke="#dfe4e8" stroke-width="2"/>
+
+  <!-- Scene 1 Caption -->
+  <text class="anim scene1" x="640" y="603" font-size="21" font-weight="bold" fill="#293d49" text-anchor="middle">Carbon capture needs an adsorbent that holds CO₂ and lets N₂ pass. Is its selectivity S at least 300?</text>
+
+  <!-- Scene 2 Caption -->
+  <text class="anim scene2-only" x="640" y="603" font-size="22" font-weight="bold" fill="#293d49" text-anchor="middle">The lab measures each gas alone, up to 1 bar.</text>
+
+  <!-- Scene 3 Caption -->
+  <text class="anim scene3-only" x="640" y="603" font-size="22" font-weight="bold" fill="#293d49" text-anchor="middle">To answer, IAST reads N₂ at 45.85 bar, far above the last measured point.</text>
+
+  <!-- Scene 4 Caption -->
+  <text class="anim scene4-only" x="640" y="603" font-size="22" font-weight="bold" fill="#293d49" text-anchor="middle">Six model families fit the N₂ table within 1%. Paired up, 24 fits give S = 217 to 2,018.</text>
+
+  <!-- Scene 5 Caption -->
+  <text class="anim scene5-only" x="640" y="603" font-size="22" font-weight="bold" fill="#293d49" text-anchor="middle">Every isotherm the 1 bar tables allow gives S = 179 to 15,481. The check is undetermined.</text>
+
+  <!-- Scene 6 Caption -->
+  <text class="anim scene6-only" x="640" y="603" font-size="22" font-weight="bold" fill="#293d49" text-anchor="middle">With both tables measured up to 10 bar: S = 423 to 2,801. Certified yes.</text>
+
+</svg>
+</body>
+</html>
